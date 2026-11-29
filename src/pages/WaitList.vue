@@ -223,8 +223,8 @@
   const alreadyJoined = ref(false)
   const showChart = ref(true)
 
-  // hCaptcha (hardcoded for now)
-  const sitekey = ref('faf7b138-4fe8-4613-bd64-861007d6800c')
+  // hCaptcha: local dev overrides with hCaptcha's public test sitekey (pairs with the test secret)
+  const sitekey = ref(import.meta.env.VITE_HCAPTCHA_SITEKEY || 'faf7b138-4fe8-4613-bd64-861007d6800c') // gitleaks:allow public sitekey
   const captcha69 = ref<any>(null)
 
   const email = ref('')
