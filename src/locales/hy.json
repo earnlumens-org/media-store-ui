@@ -25,8 +25,13 @@
     "fieldAccent": "Շեշտադրման գույն (ըստ ցանկության)",
     "acceptTerms": "Ես ընդունում եմ արտոնության պայմանները, ներառյալ վերը նշված հանձնաժողովը:",
     "createCta": "Ստեղծեք իմ արտոնությունը",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Ձեր արտոնությունը ակտիվ է:",
     "savedOk": "Բրենդինգը թարմացվել է",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Պահպանել փոփոխությունները",
     "brandingTitle": "Խանութի բրենդինգ",
     "previewTitle": "Նախադիտում",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Այս շուկան չի առաջարկում արտոնություններ:",
       "franchises_paused": "Նոր արտոնությունների գրանցումները դադարեցված են հենց հիմա:",
       "user_banned": "Դուք չեք կարող արտոնություն ստեղծել այս շուկայում:",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Ընտրեք ցուցափեղկի հասցե:",
       "slug_format": "Օգտագործեք 3-30 փոքրատառ, թվեր կամ գծիկներ:",
       "slug_taken": "Այդ խանութի հասցեն արդեն վերցված է։",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Այս դրամապանակը դեռ ակտիվ չէ Stellar ցանցում: Ուղարկեք առնվազն 1 XLM այս հասցեին՝ այն ակտիվացնելու համար:"
     }
   },
+  "Reseller": {
+    "title": "Վաստակեք Lumens",
+    "cta": "ՎԱՍՏԱԿԵՔ LUMENS",
+    "intro": "Կիսվեք այս բովանդակությամբ ձեր լսարանի հետ և վաստակեք միջնորդավճար ամեն անգամ, երբ որևէ մեկը գնում է ձեր հղումով:",
+    "yourCommission": "Ձեր միջնորդավճարը",
+    "commissionOrientative": "Այս դրույքը կողմնորոշիչ է: Ձեր իրական միջնորդավճարը հաշվարկվում է յուրաքանչյուր վաճառքի պահին: Ընթացիկ արժեքը միշտ ցուցադրվում է Հաշիվ → Վերավաճառողներ բաժնում:",
+    "payoutWallet": "Վճարման դրամապանակ",
+    "walletHint": "Stellar դրամապանակը, ուր կուղարկվի ձեր միջնորդավճարը: Այն պետք է լինի ակտիվ հաշիվ:",
+    "walletLabel": "Stellar հանրային բանալի",
+    "connectWallet": "Միացնել դրամապանակը",
+    "walletVerified": "Դրամապանակը հաստատված է — ակտիվ է Stellar ցանցում:",
+    "walletNotActivated": "Այս դրամապանակը դեռ ակտիվ չէ Stellar ցանցում: Ուղարկեք առնվազն 1 XLM այս հասցեին այն ակտիվացնելու համար, ապա նորից փորձեք:",
+    "generateLink": "Ստեղծել հղում",
+    "linkReady": "Ձեր վերավաճառողի հղումը պատրաստ է: Կիսվեք դրանով ցանկացած տեղ:",
+    "manageHint": "Դուք կարող եք ցանկացած պահի գտնել և կառավարել ձեր բոլոր վերավաճառողի հղումները Հաշիվ → Վերավաճառողներ բաժնում:",
+    "ownContent": "Դուք չեք կարող ստեղծել վերավաճառողի հղում ձեր սեփական բովանդակության համար:",
+    "disabledForContent": "Ստեղծողն անջատել է այս բովանդակության վերավաճառքը, ուստի հղումն այս պահին հնարավոր չէ ստեղծել:",
+    "errors": {
+      "loadFailed": "Չհաջողվեց բեռնել վերավաճառողի մանրամասները: Փորձեք նորից:",
+      "connectFailed": "Չհաջողվեց միացնել ձեր դրամապանակը: Փորձեք նորից:",
+      "copyFailed": "Չհաջողվեց պատճենել հղումը: Պատճենեք այն ձեռքով:",
+      "generic": "Ինչ-որ բան սխալ գնաց: Փորձեք նորից:",
+      "verifyFailed": "Չհաջողվեց ստուգել դրամապանակը Stellar ցանցում: Փորձեք նորից:",
+      "wallet_format": "Մուտքագրեք վավեր Stellar հանրային բանալի (սկսվում է G-ով):",
+      "wallet_not_activated": "Այս դրամապանակը դեռ ակտիվ չէ Stellar ցանցում: Ուղարկեք առնվազն 1 XLM այս հասցեին այն ակտիվացնելու համար:",
+      "entry_not_found": "Այս բովանդակությունն այլևս գոյություն չունի:",
+      "entry_not_resellable": "Այս բովանդակությունը չի կարող վերավաճառվել:",
+      "own_content": "Դուք չեք կարող ստեղծել վերավաճառողի հղում ձեր սեփական բովանդակության համար:",
+      "not_found": "Վերավաճառողի հղումը չգտնվեց:",
+      "forbidden": "Շարունակելու համար մուտք գործեք:"
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Իմ վերավաճառողի հղումները",
+    "subtitle": "Բովանդակություն, որը դուք վերավաճառում եք: Կիսվեք այս հղումներով՝ յուրաքանչյուր վաճառքից միջնորդավճար վաստակելու համար:",
+    "empty": "Դուք դեռ չունեք վերավաճառողի հղումներ:",
+    "emptyHint": "Բացեք ցանկացած վճարովի բովանդակություն և հպեք «ՎԱՍՏԱԿԵՔ LUMENS»՝ ձեր առաջին հղումը ստեղծելու համար:",
+    "loginRequired": "Մուտք գործեք՝ ձեր վերավաճառողի հղումները տեսնելու համար:",
+    "commission": "Միջնորդավճար",
+    "payoutWallet": "Վճարման դրամապանակ",
+    "changeWallet": "Փոխել դրամապանակը",
+    "useConnected": "Օգտագործել միացված դրամապանակը",
+    "saveWallet": "Պահպանել",
+    "cancel": "Չեղարկել",
+    "copyLink": "Պատճենել հղումը",
+    "linkCopied": "Հղումը պատճենվեց",
+    "walletUpdated": "Վճարման դրամապանակը թարմացվեց",
+    "resaleDisabled": "Վերավաճառքն անջատված է",
+    "resaleDisabledHint": "Ստեղծողն անջատել է այս բովանդակության վերավաճառքը: Հղումը դեռ բացում է բովանդակությունը, բայց նոր վաճառքները միջնորդավճար չեն վաստակի:",
+    "openContent": "Բացել բովանդակությունը",
+    "loadError": "Չհաջողվեց բեռնել ձեր վերավաճառողի հղումները:",
+    "retry": "Փորձել նորից"
+  },
   "TenantNotFound": {
     "title": "Այս թենանտը գոյություն չունի",
     "body": "Ենթադոմեյնը, որին փորձում եք հասնել, չի համընկնում EarnLumens-ի որևէ ակտիվ շուկայի հետ:",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Գնալ earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens-ն օգտագործում է 3 հարվածային համակարգ, որը ոգեշնչված է ամենախոշոր վիդեո հարթակներից: Յուրաքանչյուր խախտում վերանայվում է մարդկային մոդերատորի կողմից նախքան գործադուլի գրանցումը:",
@@ -129,6 +222,10 @@
     "includeMulti": "Ներառեք առանց լեզվի բովանդակություն",
     "includeMultiHint": "Բովանդակություն առանց գերիշխող լեզվի՝ գործիքային երաժշտություն, աբստրակտ պատկերներ/արվեստ կամ նյութ, որը մոտավորապես հավասարաչափ խառնում է մի քանի լեզուներ: Առաջարկվում է.",
     "warnEmpty": "Եթե ​​ընտրված լեզուներ չկան, և առանց լեզվի բովանդակությունն անջատված է, ձեր հոսքը դատարկ կլինի: Ընտրեք առնվազն մեկ լեզու կամ միացրեք առանց լեզվի բովանդակությունը:",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} լեզու",
     "gridChipTooltip": "Այս ցանցը զտված է ըստ բովանդակության լեզվի: Սեղմեք՝ փոխելու համար:",
     "emptyByLanguageTitle": "Ձեր լեզուներով բովանդակություն չկա",
@@ -148,6 +245,8 @@
     "themes": "Թեմաներ",
     "close": "Փակել",
     "cancel": "Չեղարկել",
+    "copy": "Պատճենել",
+    "copied": "Պատճենվեց",
     "pleaseWait": "Խնդրում ենք սպասել",
     "operationFailedPleaseTryAgain": "Գործողությունը ձախողվեց: Խնդրում ենք կրկին փորձել",
     "save": "Պահպանել",
@@ -229,6 +328,8 @@
     "titleAZ": "Վերնագիր Ա-Z",
     "noItemsMatchFilters": "Ոչ մի տարր չի համապատասխանում ձեր զտիչներին",
     "collectionEmpty": "Այս հավաքածուն դատարկ է",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Մաքրել զտիչները",
     "aboutThisCollection": "Այս հավաքածուի մասին",
     "total": "ընդհանուր",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Հեռացված է ընտրյալներից",
     "linkCopied": "Հղումը պատճենվեց սեղմատախտակին",
     "tooManyRequests": "Չափազանց շատ խնդրանքներ: Խնդրում ենք սպասել մի պահ և նորից փորձել:",
-    "copy": "Պատճենել",
-    "copied": "Պատճենվեց",
     "installBannerTitle": "Տեղադրեք {name}-ը",
     "installBannerSubtitle": "Մուտք գործեք մեկ հպումով",
-    "installBannerCta": "Տեղադրել"
+    "installBannerCta": "Տեղադրել",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Թեմայի ընտրիչ",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Հիմնական թենանտի և ապագա ատյաններում բովանդակության հրապարակման կանոններ",
     "myFranchise": "Իմ արտոնությունը",
     "myFranchiseHint": "Բացեք և կառավարեք ձեր սեփական ցուցափեղկը այս շուկայում",
+    "myResellerLinks": "Վերավաճառողներ",
+    "myResellerLinksHint": "Կառավարեք ձեր վերավաճառվող բովանդակությունը և ձեր միջնորդավճարի հղումները",
     "badgeSection": "Կապույտ հավատարմագիր",
     "badgeActive": "Ձեր կապույտ հավատարմագիրը ակտիվ է",
     "badgeType": "Հավատարմագրերի տեսակը",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Ժամկետը չկա",
     "badgeNone": "Դուք դեռ չունեք ակտիվ կապույտ հավատարմագիր",
     "badgeNoneHint": "Ակտիվացրեք ձեր կապույտ հավատարմագիրը՝ թենանտի ստեղծում և առաջադեմ գործիքներ մուտք գործելու համար:",
-    "badgeGetAccess": "Ակտիվացրեք կապույտ հավատարմագիրը",
-    "myResellerLinks": "Վերավաճառողներ",
-    "myResellerLinksHint": "Կառավարեք ձեր վերավաճառվող բովանդակությունը և ձեր միջնորդավճարի հղումները"
+    "badgeGetAccess": "Ակտիվացրեք կապույտ հավատարմագիրը"
   },
   "AppBar": {
     "home": "Տուն",
@@ -604,6 +705,17 @@
       "goToWallet": "Գնացեք դրամապանակ",
       "addAnother": "Ավելացրեք ևս մեկ դրամապանակ"
     },
+    "reseller": {
+      "title": "Վերավաճառողներ",
+      "hint": "Թույլ տվեք ուրիշներին կիսվել ձեր բովանդակությամբ և յուրաքանչյուր վաճառքից վաստակել միջնորդավճար, որը վերցվում է ձեր բաժնից:",
+      "commissionLabel": "Վերավաճառողի միջնորդավճար",
+      "commissionHint": "Ընդհանուր գնի 5%-ից 20%-ի սահմաններում: Կանխադրված՝ 10%:"
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Վերբեռնել",
       "uploading": "Վերբեռնվում է...",
@@ -657,12 +769,6 @@
       "title": "Վերբեռնումն ավարտված է:",
       "draftMessage": "Ձեր {type}-ը պահվել է որպես սևագիր: Դուք ցանկացած ժամանակ կարող եք խմբագրել կամ ներկայացնել այն Creator Studio-ից:",
       "reviewMessage": "Ձեր {type}-ը ներկայացվել է վերանայման: Հաստատվելուց հետո դուք կտեղեկացվեք:"
-    },
-    "reseller": {
-      "title": "Վերավաճառողներ",
-      "hint": "Թույլ տվեք ուրիշներին կիսվել ձեր բովանդակությամբ և յուրաքանչյուր վաճառքից վաստակել միջնորդավճար, որը վերցվում է ձեր բաժնից:",
-      "commissionLabel": "Վերավաճառողի միջնորդավճար",
-      "commissionHint": "Ընդհանուր գնի 5%-ից 20%-ի սահմաններում: Կանխադրված՝ 10%:"
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Կրկին փորձեք",
     "walletNotActivated": "Ձեր դրամապանակը դեռ ակտիվ չէ Stellar ցանցում: Ուղարկեք առնվազն 1 XLM այն ակտիվացնելու համար նախքան գնում կատարելը:",
     "contentWalletInactive": "Այս բովանդակությունն այժմ հնարավոր չէ գնել. դրա վճարման դրամապանակներից մեկն այլևս ակտիվ չէ Stellar ցանցում: Խնդրում ենք փորձել ավելի ուշ:",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Գնացեք դրամապանակ",
     "paymentInProgress": "Ձեր նախորդ վճարումը դեռ հաստատվում է Stellar ցանցում: Խնդրում ենք սպասել մի քանի րոպե և նորից փորձել:",
     "walletAccountMismatch": "Դրամապանակը ստորագրված է այլ հաշվով, քան ընտրվածը: Անցեք ձեր դրամապանակում ընտրված հաշվին և նորից փորձեք:",
     "walletReconnectRequired": "Ձեր դրամապանակի աշխատաշրջանը սպառվել է կամ անհասանելի է: Խնդրում ենք նորից միացնել ձեր դրամապանակը և նորից փորձել:",
     "franchiseSelfPurchase": "Ֆրանչայզի սեփականատերերը չեն կարող գնել իրենց արտոնությունների միջոցով: Փոխարենը խնդրում ենք գնել հիմնական խանութից:",
     "confirmingPayment": "Stellar ցանցում ձեր վճարումը հաստատվում է… Դա սովորաբար տևում է մի քանի վայրկյան:",
-    "paymentConfirmTimeout": "Մենք դեռ չկարողացանք հաստատել ձեր վճարումը: Եթե ​​այն ավարտվի, ձեր բովանդակությունը մի քանի րոպեի ընթացքում ինքնաբերաբար կբացվի:"
+    "paymentConfirmTimeout": "Մենք դեռ չկարողացանք հաստատել ձեր վճարումը: Եթե ​​այն ավարտվի, ձեր բովանդակությունը մի քանի րոպեի ընթացքում ինքնաբերաբար կբացվի:",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Դեռևս ֆավորիտներ չկան",
@@ -830,16 +940,20 @@
       "delete": "Ջնջել",
       "restoreDeleted": "Վերականգնել",
       "submitReview": "Ներկայացրե՛ք վերանայման",
+      "resellerSettings": "Վերավաճառողի կարգավորումներ",
       "publish": "Հրապարակել",
       "publishSubtitle": "Դարձրեք այն տեսանելի ձեր պրոֆիլում",
       "transcodingDisabled": "Հասանելի է տրանսկոդավորման ավարտից հետո",
       "transcodingError": "Հնարավոր չէ խմբագրել կամ հրապարակել տեսանյութի տրանսկոդավորման ընթացքում: Խնդրում ենք կրկին փորձել, երբ այն ավարտվի:",
       "viewFeedback": "Դիտեք մերժման պատճառը",
       "publishSuccess": "Մուտքը հաջողությամբ հրապարակվեց",
-      "publishError": "Չհաջողվեց հրապարակել գրառումը: Խնդրում ենք կրկին փորձել:",
-      "resellerSettings": "Վերավաճառողի կարգավորումներ"
+      "publishError": "Չհաջողվեց հրապարակել գրառումը: Խնդրում ենք կրկին փորձել:"
     },
     "approvedHint": "Հաստատված է · պատրաստ է հրապարակման (դեռ տեսանելի չէ)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Խմբագրել մուտքը",
     "editSuccess": "Մուտքը հաջողությամբ թարմացվեց",
     "editError": "Չհաջողվեց թարմացնել գրառումը: Խնդրում ենք կրկին փորձել:",
@@ -1056,6 +1170,64 @@
       "views": "Ամենաշատ դիտվածները"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Հուշում ուղարկեք",
     "heading": "Աջակցեք ստեղծողին",
@@ -1074,57 +1246,15 @@
     "done": "Կատարված է",
     "processing": "Ձեր հուշումն ուղարկվում է…"
   },
-  "Reseller": {
-    "title": "Վաստակեք Lumens",
-    "cta": "ՎԱՍՏԱԿԵՔ LUMENS",
-    "intro": "Կիսվեք այս բովանդակությամբ ձեր լսարանի հետ և վաստակեք միջնորդավճար ամեն անգամ, երբ որևէ մեկը գնում է ձեր հղումով:",
-    "yourCommission": "Ձեր միջնորդավճարը",
-    "commissionOrientative": "Այս դրույքը կողմնորոշիչ է: Ձեր իրական միջնորդավճարը հաշվարկվում է յուրաքանչյուր վաճառքի պահին: Ընթացիկ արժեքը միշտ ցուցադրվում է Հաշիվ → Վերավաճառողներ բաժնում:",
-    "payoutWallet": "Վճարման դրամապանակ",
-    "walletHint": "Stellar դրամապանակը, ուր կուղարկվի ձեր միջնորդավճարը: Այն պետք է լինի ակտիվ հաշիվ:",
-    "walletLabel": "Stellar հանրային բանալի",
-    "connectWallet": "Միացնել դրամապանակը",
-    "walletVerified": "Դրամապանակը հաստատված է — ակտիվ է Stellar ցանցում:",
-    "walletNotActivated": "Այս դրամապանակը դեռ ակտիվ չէ Stellar ցանցում: Ուղարկեք առնվազն 1 XLM այս հասցեին այն ակտիվացնելու համար, ապա նորից փորձեք:",
-    "generateLink": "Ստեղծել հղում",
-    "linkReady": "Ձեր վերավաճառողի հղումը պատրաստ է: Կիսվեք դրանով ցանկացած տեղ:",
-    "manageHint": "Դուք կարող եք ցանկացած պահի գտնել և կառավարել ձեր բոլոր վերավաճառողի հղումները Հաշիվ → Վերավաճառողներ բաժնում:",
-    "ownContent": "Դուք չեք կարող ստեղծել վերավաճառողի հղում ձեր սեփական բովանդակության համար:",
-    "disabledForContent": "Ստեղծողն անջատել է այս բովանդակության վերավաճառքը, ուստի հղումն այս պահին հնարավոր չէ ստեղծել:",
-    "errors": {
-      "loadFailed": "Չհաջողվեց բեռնել վերավաճառողի մանրամասները: Փորձեք նորից:",
-      "connectFailed": "Չհաջողվեց միացնել ձեր դրամապանակը: Փորձեք նորից:",
-      "copyFailed": "Չհաջողվեց պատճենել հղումը: Պատճենեք այն ձեռքով:",
-      "generic": "Ինչ-որ բան սխալ գնաց: Փորձեք նորից:",
-      "verifyFailed": "Չհաջողվեց ստուգել դրամապանակը Stellar ցանցում: Փորձեք նորից:",
-      "wallet_format": "Մուտքագրեք վավեր Stellar հանրային բանալի (սկսվում է G-ով):",
-      "wallet_not_activated": "Այս դրամապանակը դեռ ակտիվ չէ Stellar ցանցում: Ուղարկեք առնվազն 1 XLM այս հասցեին այն ակտիվացնելու համար:",
-      "entry_not_found": "Այս բովանդակությունն այլևս գոյություն չունի:",
-      "entry_not_resellable": "Այս բովանդակությունը չի կարող վերավաճառվել:",
-      "own_content": "Դուք չեք կարող ստեղծել վերավաճառողի հղում ձեր սեփական բովանդակության համար:",
-      "not_found": "Վերավաճառողի հղումը չգտնվեց:",
-      "forbidden": "Շարունակելու համար մուտք գործեք:"
-    }
-  },
-  "ResellerLinks": {
-    "title": "Իմ վերավաճառողի հղումները",
-    "subtitle": "Բովանդակություն, որը դուք վերավաճառում եք: Կիսվեք այս հղումներով՝ յուրաքանչյուր վաճառքից միջնորդավճար վաստակելու համար:",
-    "empty": "Դուք դեռ չունեք վերավաճառողի հղումներ:",
-    "emptyHint": "Բացեք ցանկացած վճարովի բովանդակություն և հպեք «ՎԱՍՏԱԿԵՔ LUMENS»՝ ձեր առաջին հղումը ստեղծելու համար:",
-    "loginRequired": "Մուտք գործեք՝ ձեր վերավաճառողի հղումները տեսնելու համար:",
-    "commission": "Միջնորդավճար",
-    "payoutWallet": "Վճարման դրամապանակ",
-    "changeWallet": "Փոխել դրամապանակը",
-    "useConnected": "Օգտագործել միացված դրամապանակը",
-    "saveWallet": "Պահպանել",
-    "cancel": "Չեղարկել",
-    "copyLink": "Պատճենել հղումը",
-    "linkCopied": "Հղումը պատճենվեց",
-    "walletUpdated": "Վճարման դրամապանակը թարմացվեց",
-    "resaleDisabled": "Վերավաճառքն անջատված է",
-    "resaleDisabledHint": "Ստեղծողն անջատել է այս բովանդակության վերավաճառքը: Հղումը դեռ բացում է բովանդակությունը, բայց նոր վաճառքները միջնորդավճար չեն վաստակի:",
-    "openContent": "Բացել բովանդակությունը",
-    "loadError": "Չհաջողվեց բեռնել ձեր վերավաճառողի հղումները:",
-    "retry": "Փորձել նորից"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

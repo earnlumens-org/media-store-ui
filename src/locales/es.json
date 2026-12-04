@@ -73,16 +73,6 @@
       "wallet_not_activated": "Esta billetera aún no está activa en la red Stellar. Envía al menos 1 XLM a esta dirección para activarla."
     }
   },
-  "TenantNotFound": {
-    "title": "Este tenant no existe",
-    "body": "El subdominio al que estás intentando acceder no corresponde a ningún marketplace activo en EarnLumens.",
-    "cta": "Ir a earnlumens.org"
-  },
-  "StoreSuspended": {
-    "title": "Esta tienda está suspendida",
-    "body": "Las compras, propinas y subidas están pausadas. Todo lo que ya compraste sigue disponible en tu biblioteca.",
-    "cta": "Mi biblioteca"
-  },
   "Reseller": {
     "title": "Ganar Lumens",
     "cta": "GANAR LUMENS",
@@ -162,6 +152,17 @@
     "openContent": "Abrir contenido",
     "loadError": "No se pudieron cargar tus enlaces de revendedor.",
     "retry": "Reintentar"
+  },
+  "TenantNotFound": {
+    "title": "Este tenant no existe",
+    "body": "El subdominio al que estás intentando acceder no corresponde a ningún marketplace activo en EarnLumens.",
+    "bodyDomain": "Este dominio no está conectado a ninguna tienda activa en EarnLumens.",
+    "cta": "Ir a earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "Esta tienda está suspendida",
+    "body": "Las compras, propinas y subidas están pausadas. Todo lo que ya compraste sigue disponible en tu biblioteca.",
+    "cta": "Mi biblioteca"
   },
   "Sanctions": {
     "intro": "EarnLumens usa un sistema de 3 strikes inspirado en las plataformas de video más grandes. Cada infracción es revisada por un moderador humano antes de que se registre un strike.",
@@ -251,38 +252,6 @@
     "save": "Guardar",
     "email": "Correo electrónico",
     "search": "Buscar",
-    "failedToLoadEntry": "Error al cargar la entrada",
-    "entryNotFound": "Entrada no encontrada",
-    "entryNotFoundDescription": "La entrada que buscas no existe o ha sido eliminada.",
-    "failedToLoadCollection": "Error al cargar la colección",
-    "collectionNotFound": "Colección no encontrada",
-    "collectionNotFoundDescription": "La colección que buscas no existe o ha sido eliminada.",
-    "itemsCount": "{count} elementos",
-    "all": "Todos",
-    "free": "Gratis",
-    "premium": "Premium",
-    "searchItems": "Buscar elementos...",
-    "defaultOrder": "Orden predeterminado",
-    "mostRecent": "Más recientes",
-    "titleAZ": "Título A-Z",
-    "noItemsMatchFilters": "Ningún elemento coincide con tus filtros",
-    "collectionEmpty": "Esta colección está vacía",
-    "retainedItemsTitle": "Elementos a los que conservas acceso",
-    "retainedItemsHint": "El creador los retiró de la colección después de tu compra. Conservas el acceso.",
-    "clearFilters": "Borrar filtros",
-    "aboutThisCollection": "Acerca de esta colección",
-    "total": "total",
-    "audio": "Audio",
-    "video": "Video",
-    "image": "Imagen",
-    "entry": "Entrada",
-    "failedToLoadImage": "Error al cargar la imagen",
-    "imageNotFound": "Imagen no encontrada",
-    "imageNotFoundDescription": "La imagen que buscas no existe o ha sido eliminada.",
-    "moreFromCreator": "Más de este creador",
-    "retry": "Reintentar",
-    "moreToRead": "Más para leer",
-    "viewDetails": "Ver detalles",
     "goBack": "Volver",
     "moreOptions": "Más opciones",
     "report": "Reportar",
@@ -291,6 +260,8 @@
     "start": "Comenzar",
     "items": "Elementos",
     "about": "Acerca de",
+    "moreToRead": "Más para leer",
+    "viewDetails": "Ver detalles",
     "like": "Me gusta",
     "unlike": "Quitar me gusta",
     "dislike": "No me gusta",
@@ -316,6 +287,10 @@
     "fileVerifiedOn": "Analizado contra malware el {date}",
     "fileNotVerified": "Todavía sin analizar",
     "downloadSafetyNote": "Este archivo pasó un análisis automático de malware. Aun así, abrí solo archivos de creadores en los que confías.",
+    "downloadFile": "Descargar archivo",
+    "attachment": "Adjunto",
+    "loginToDownload": "Inicia sesión para descargar",
+    "fileSize": "Tamaño: {size}",
     "creator": "Creador",
     "creatorRoleStellarEcosystem": "Ecosistema Stellar",
     "creatorRoleOrganization": "Organización",
@@ -331,12 +306,38 @@
     "updateNow": "Actualizar",
     "upload": "Subir",
     "helpCenter": "Ayuda",
+    "failedToLoadImage": "Error al cargar la imagen",
+    "imageNotFound": "Imagen no encontrada",
+    "imageNotFoundDescription": "La imagen que buscas no existe o ha sido eliminada.",
+    "moreFromCreator": "Más de este creador",
+    "retry": "Reintentar",
     "goHome": "Ir al inicio",
+    "failedToLoadEntry": "Error al cargar la entrada",
+    "entryNotFound": "Entrada no encontrada",
+    "entryNotFoundDescription": "La entrada que buscas no existe o ha sido eliminada.",
+    "failedToLoadCollection": "Error al cargar la colección",
+    "collectionNotFound": "Colección no encontrada",
+    "collectionNotFoundDescription": "La colección que buscas no existe o ha sido eliminada.",
+    "itemsCount": "{count} elementos",
+    "all": "Todos",
+    "free": "Gratis",
+    "premium": "Premium",
+    "searchItems": "Buscar elementos...",
+    "defaultOrder": "Orden predeterminado",
+    "mostRecent": "Más recientes",
+    "titleAZ": "Título A-Z",
+    "noItemsMatchFilters": "Ningún elemento coincide con tus filtros",
+    "collectionEmpty": "Esta colección está vacía",
+    "retainedItemsTitle": "Elementos a los que conservas acceso",
+    "retainedItemsHint": "El creador los retiró de la colección después de tu compra. Conservas el acceso.",
+    "clearFilters": "Borrar filtros",
+    "aboutThisCollection": "Acerca de esta colección",
+    "total": "total",
+    "audio": "Audio",
+    "video": "Video",
+    "image": "Imagen",
+    "entry": "Entrada",
     "loadMore": "Cargar más",
-    "downloadFile": "Descargar archivo",
-    "attachment": "Adjunto",
-    "loginToDownload": "Inicia sesión para descargar",
-    "fileSize": "Tamaño: {size}",
     "removeFromFavorites": "Quitar de favoritos",
     "addedToFavorites": "Agregado a favoritos",
     "removedFromFavorites": "Eliminado de favoritos",
@@ -484,8 +485,8 @@
     "account": "Cuenta",
     "ecosystem": "Ecosistema",
     "community": "Comunidad",
-    "explore": "Explorar",
-    "featured": "Destacados"
+    "featured": "Destacados",
+    "explore": "Explorar"
   },
   "Language": {
     "spanish": "Español",
@@ -624,6 +625,17 @@
     "subscribers": "Suscriptores",
     "subscribe": "Suscribirse"
   },
+  "Purchased": {
+    "title": "Mis compras",
+    "empty": "Aún no hay compras",
+    "emptyDescription": "El contenido que desbloquees aparecerá aquí.",
+    "errorTitle": "Error",
+    "errorDescription": "No se pudieron cargar tus compras. Inténtalo de nuevo.",
+    "loginRequired": "Inicia sesión para ver tus compras",
+    "loginRequiredDescription": "Debes iniciar sesión para ver tu contenido comprado.",
+    "loginButton": "Iniciar sesión",
+    "purchasedOn": "Comprado el {date}"
+  },
   "Upload": {
     "createNew": "Crear nuevo",
     "selectContentType": "¿Qué te gustaría crear?",
@@ -678,17 +690,6 @@
       "fileTooLarge": "El archivo es demasiado grande. El tamaño máximo es {size}",
       "fileSelected": "{name} ({size})"
     },
-    "reseller": {
-      "title": "Revendedores",
-      "hint": "Permite que otros compartan tu contenido y ganen una comisión por cada venta, deducida de tu parte.",
-      "commissionLabel": "Comisión de revendedor",
-      "commissionHint": "Entre el 5 % y el 20 % del precio total. Por defecto, 10 %."
-    },
-    "originalFirst": {
-      "title": "Regalía Original First",
-      "hint": "Si alguien vuelve a subir este contenido, podrá publicarlo como Remix — pero esta parte de cada venta será para ti automáticamente.",
-      "royaltyHint": "Entre el 5 % y el 50 % del precio total. Por defecto, 20 %. Nunca puede ser cero: el creador original siempre gana."
-    },
     "wallet": {
       "required": "Se requiere una wallet conectada para contenido de pago",
       "requiredHint": "Conecta una wallet Stellar para recibir pagos por tu contenido.",
@@ -703,6 +704,17 @@
       "unfundedHint": "Tu billetera debe estar activada en la red Stellar antes de publicar contenido pago. Envía al menos 1 XLM a esta dirección para activarla.",
       "goToWallet": "Ir a Billetera",
       "addAnother": "Agregar otra billetera"
+    },
+    "reseller": {
+      "title": "Revendedores",
+      "hint": "Permite que otros compartan tu contenido y ganen una comisión por cada venta, deducida de tu parte.",
+      "commissionLabel": "Comisión de revendedor",
+      "commissionHint": "Entre el 5 % y el 20 % del precio total. Por defecto, 10 %."
+    },
+    "originalFirst": {
+      "title": "Regalía Original First",
+      "hint": "Si alguien vuelve a subir este contenido, podrá publicarlo como Remix — pero esta parte de cada venta será para ti automáticamente.",
+      "royaltyHint": "Entre el 5 % y el 50 % del precio total. Por defecto, 20 %. Nunca puede ser cero: el creador original siempre gana."
     },
     "actions": {
       "upload": "Subir",
@@ -828,17 +840,6 @@
     "payAcceptTerms": "Al pagar aceptas los {terms}: conservas lo que compras y solo una retirada de la plataforma — con disputa automática — puede bloquearlo.",
     "purchaseTermsLink": "términos de compra"
   },
-  "Purchased": {
-    "title": "Mis compras",
-    "empty": "Aún no hay compras",
-    "emptyDescription": "El contenido que desbloquees aparecerá aquí.",
-    "errorTitle": "Error",
-    "errorDescription": "No se pudieron cargar tus compras. Inténtalo de nuevo.",
-    "loginRequired": "Inicia sesión para ver tus compras",
-    "loginRequiredDescription": "Debes iniciar sesión para ver tu contenido comprado.",
-    "loginButton": "Iniciar sesión",
-    "purchasedOn": "Comprado el {date}"
-  },
   "Favorites": {
     "empty": "Sin favoritos aún",
     "emptyDescription": "Los elementos que guardes en favoritos aparecerán aquí.",
@@ -939,14 +940,14 @@
       "delete": "Eliminar",
       "restoreDeleted": "Restaurar",
       "submitReview": "Enviar a revisión",
+      "resellerSettings": "Configuración de revendedores",
       "publish": "Publicar",
       "publishSubtitle": "Hacerla visible en tu perfil",
       "transcodingDisabled": "Disponible cuando termine la transcodificación",
       "transcodingError": "No se puede editar ni publicar mientras se transcodifica el video. Vuelve a intentarlo cuando termine.",
       "viewFeedback": "Ver motivo de rechazo",
       "publishSuccess": "Entrada publicada correctamente",
-      "publishError": "Error al publicar la entrada. Inténtalo de nuevo.",
-      "resellerSettings": "Configuración de revendedores"
+      "publishError": "Error al publicar la entrada. Inténtalo de nuevo."
     },
     "approvedHint": "Aprobada · lista para publicar (aún no visible)",
     "pendingEdit": "Cambios pendientes de revisión",
@@ -1169,6 +1170,64 @@
       "views": "Más vistos"
     }
   },
+  "Publishing": {
+    "title": "Publicar en espacios",
+    "action": "Publicar en espacios",
+    "actionSubtitle": "Agrega este contenido a los bloques de publicación de espacios",
+    "selectHint": "Tu contenido ya está activo en tu perfil. Elige los espacios donde también debe aparecer: cada espacio publica en bloques, así sabes exactamente cuándo saldrá el tuyo.",
+    "statusHint": "Tu contenido está en cola. Aparecerá en cada espacio cuando se publique su bloque. Puedes impulsar tu posición con una comisión prioritaria hasta 1 minuto antes de la publicación.",
+    "noSpaces": "No hay espacios disponibles para publicar en este momento.",
+    "blockInfo": "Bloque #{seq} · publica a las {time} · {used}/{capacity} cupos",
+    "itemBlock": "Bloque #{seq} · publica a las {time}",
+    "itemPosition": "Posición {position} de {total}",
+    "itemFee": "Comisión prioritaria pagada: {amount} XLM",
+    "waitingAhead": "{count} delante",
+    "publishesIn": "Se publica en {countdown}",
+    "locksIn": "cierra en {countdown}",
+    "enqueueButton": "Unirse a la cola ({count})",
+    "cancelButton": "Salir de la cola",
+    "close": "Cerrar",
+    "tabs": {
+      "myQueue": "Mi cola ({count})",
+      "addSpaces": "Agregar espacios"
+    },
+    "chips": {
+      "published": "Publicado",
+      "queued": "En cola",
+      "locked": "Cerrado",
+      "full": "Lleno",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Impulsar posición",
+      "title": "Comisión prioritaria",
+      "hint": "Paga una comisión prioritaria en XLM para subir dentro de tu bloque. Las comisiones son acumulativas y no reembolsables. La comisión total más alta se publica primero; en caso de empate gana quien alcanzó ese monto primero.",
+      "amountLabel": "Monto a agregar",
+      "current": "Ya pagado: {amount} XLM",
+      "pay": "Pagar comisión"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "El próximo bloque de {space} está lleno. FastPass agrega un cupo extra al próximo bloque y garantiza que tu contenido sea incluido — la posición dentro del bloque no está garantizada.",
+      "price": "Precio: ${price} (pagado en XLM)",
+      "pay": "Comprar FastPass"
+    },
+    "errors": {
+      "generic": "Algo salió mal. Inténtalo de nuevo.",
+      "noSpacesSelected": "Selecciona al menos un espacio.",
+      "systemSpaceNotAllowed": "Este espacio no acepta publicaciones directas.",
+      "alreadyPublished": "Este contenido ya está publicado en uno de los espacios seleccionados.",
+      "alreadyQueued": "Este contenido ya está en cola en uno de los espacios seleccionados.",
+      "queueContention": "La cola tiene mucha demanda ahora mismo. Inténtalo de nuevo.",
+      "itemNotFound": "Esta entrada de la cola ya no existe.",
+      "notOwner": "Solo puedes gestionar tus propias entradas en la cola.",
+      "blockLocked": "Este bloque está cerrado: el orden ya no puede cambiar.",
+      "fastPassNotAvailable": "FastPass solo está disponible cuando el bloque está lleno.",
+      "feeAmountInvalid": "Ingresa un monto válido mayor a 0.",
+      "entityNotPublished": "Primero publica el contenido y luego agrégalo a espacios."
+    }
+  },
   "Tip": {
     "title": "Enviar propina",
     "heading": "Apoya al creador",
@@ -1186,5 +1245,16 @@
     "cannotTipOwn": "No puedes dar propina a tu propio contenido.",
     "done": "Listo",
     "processing": "Enviando tu propina…"
+  },
+  "Cast": {
+    "castToDevice": "Enviar a TV",
+    "playingOn": "Reproduciendo en {device}",
+    "connectingTo": "Conectando con el televisor…",
+    "disconnect": "Detener envío",
+    "airplay": "AirPlay",
+    "airplayActive": "Reproduciendo por AirPlay",
+    "errorLoading": "No se pudo iniciar la reproducción en TV. Inténtalo de nuevo.",
+    "mute": "Silenciar TV",
+    "unmute": "Activar sonido en TV"
   }
 }

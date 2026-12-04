@@ -25,8 +25,13 @@
     "fieldAccent": "ايڪسينٽ رنگ (اختياري)",
     "acceptTerms": "مان فرنچائز جون شرطون قبول ڪريان ٿو، جنهن ۾ مٿي ڏيکاريل ڪميشن شامل آهي.",
     "createCta": "منهنجي فرنچائز ٺاهيو",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "توهان جي فرنچائز لائيو آهي!",
     "savedOk": "برانڊنگ اپڊيٽ ٿي وئي",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "تبديليون محفوظ ڪريو",
     "brandingTitle": "اسٽور فرنٽ برانڊنگ",
     "previewTitle": "پيش نظارو",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "هي مارڪيٽ پليس فرنچائزون پيش نٿي ڪري.",
       "franchises_paused": "نئين فرنچائز سائن اپ في الحال روڪيل آهي.",
       "user_banned": "توهان هن مارڪيٽ پليس تي فرنچائز نٿا ٺاهي سگهو.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "هڪ اسٽور فرنٽ پتو چونڊيو.",
       "slug_format": "3–30 ننڍا اکر، انگ يا هائيفن استعمال ڪريو.",
       "slug_taken": "اهو اسٽور فرنٽ پتو اڳ ۾ ئي ورتو ويو آهي.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "هي والٽ اڃا Stellar نيٽ ورڪ تي فعال نه آهي. ان کي فعال ڪرڻ لاءِ هن پتي تي گهٽ ۾ گهٽ 1 XLM موڪليو."
     }
   },
+  "Reseller": {
+    "title": "Lumens ڪمايو",
+    "cta": "LUMENS ڪمايو",
+    "intro": "هي مواد پنهنجي سامعين سان شيئر ڪريو ۽ هر ڀيري جڏهن ڪو توهان جي لنڪ ذريعي خريد ڪري ته ڪميشن ڪمايو.",
+    "yourCommission": "توهان جو ڪميشن",
+    "commissionOrientative": "هي شرح رهنمائي لاءِ آهي. توهان جو حقيقي ڪميشن هر وڪري وقت ڳڻيو ويندو آهي. موجوده قيمت هميشه اڪائونٽ → ٻيهر وڪرو ڪندڙ ۾ ڏيکاري ويندي آهي.",
+    "payoutWallet": "ادائيگي واري والٽ",
+    "walletHint": "اهو Stellar والٽ جتي توهان جو ڪميشن موڪليو ويندو. اهو هڪ فعال اڪائونٽ هجڻ گهرجي.",
+    "walletLabel": "Stellar عوامي ڪنجي",
+    "connectWallet": "والٽ ڳنڍيو",
+    "walletVerified": "والٽ تصديق ٿيل — Stellar نيٽ ورڪ تي فعال.",
+    "walletNotActivated": "هي والٽ اڃا Stellar نيٽ ورڪ تي فعال نه آهي. ان کي فعال ڪرڻ لاءِ هن پتي تي گهٽ ۾ گهٽ 1 XLM موڪليو، پوءِ ٻيهر ڪوشش ڪريو.",
+    "generateLink": "لنڪ ٺاهيو",
+    "linkReady": "توهان جي ٻيهر وڪرو ڪندڙ لنڪ تيار آهي. ان کي ڪٿي به شيئر ڪريو.",
+    "manageHint": "توهان پنهنجون سڀ ٻيهر وڪرو ڪندڙ لنڪون ڪنهن به وقت اڪائونٽ → ٻيهر وڪرو ڪندڙ ۾ ڳولي ۽ منظم ڪري سگهو ٿا.",
+    "ownContent": "توهان پنهنجي مواد لاءِ ٻيهر وڪرو ڪندڙ لنڪ ٺاهي نٿا سگهو.",
+    "disabledForContent": "تخليقڪار هن مواد لاءِ ٻيهر وڪرو بند ڪري ڇڏيو آهي، تنهنڪري هاڻي لنڪ نٿي ٺاهي سگهجي.",
+    "errors": {
+      "loadFailed": "ٻيهر وڪرو ڪندڙ تفصيل لوڊ نه ٿي سگهيا. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+      "connectFailed": "توهان جو والٽ ڳنڍي نه سگهيو. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+      "copyFailed": "لنڪ ڪاپي نه ٿي سگهي. ان کي هٿ سان ڪاپي ڪريو.",
+      "generic": "ڪجهه غلط ٿيو. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+      "verifyFailed": "Stellar نيٽ ورڪ تي والٽ جي تصديق نه ٿي سگهي. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+      "wallet_format": "هڪ صحيح Stellar عوامي ڪنجي داخل ڪريو (G سان شروع ٿئي ٿي).",
+      "wallet_not_activated": "هي والٽ اڃا Stellar نيٽ ورڪ تي فعال نه آهي. ان کي فعال ڪرڻ لاءِ هن پتي تي گهٽ ۾ گهٽ 1 XLM موڪليو.",
+      "entry_not_found": "هي مواد هاڻي موجود نه آهي.",
+      "entry_not_resellable": "هي مواد ٻيهر وڪرو نٿو ٿي سگهي.",
+      "own_content": "توهان پنهنجي مواد لاءِ ٻيهر وڪرو ڪندڙ لنڪ ٺاهي نٿا سگهو.",
+      "not_found": "ٻيهر وڪرو ڪندڙ لنڪ نه ملي.",
+      "forbidden": "جاري رکڻ لاءِ لاگ ان ٿيو."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "منهنجون ٻيهر وڪرو ڪندڙ لنڪون",
+    "subtitle": "اهو مواد جيڪو توهان ٻيهر وڪرو ڪري رهيا آهيو. هر وڪري تي ڪميشن ڪمائڻ لاءِ اهي لنڪون شيئر ڪريو.",
+    "empty": "توهان وٽ اڃا ڪا به ٻيهر وڪرو ڪندڙ لنڪ نه آهي.",
+    "emptyHint": "ڪو به ادا ٿيل مواد کوليو ۽ پنهنجي پهرين لنڪ ٺاهڻ لاءِ “LUMENS ڪمايو” تي ٽيپ ڪريو.",
+    "loginRequired": "پنهنجون ٻيهر وڪرو ڪندڙ لنڪون ڏسڻ لاءِ لاگ ان ٿيو.",
+    "commission": "ڪميشن",
+    "payoutWallet": "ادائيگي واري والٽ",
+    "changeWallet": "والٽ تبديل ڪريو",
+    "useConnected": "ڳنڍيل والٽ استعمال ڪريو",
+    "saveWallet": "محفوظ ڪريو",
+    "cancel": "منسوخ ڪريو",
+    "copyLink": "لنڪ ڪاپي ڪريو",
+    "linkCopied": "لنڪ ڪاپي ٿي",
+    "walletUpdated": "ادائيگي واري والٽ اپڊيٽ ٿي",
+    "resaleDisabled": "ٻيهر وڪرو بند",
+    "resaleDisabledHint": "تخليقڪار هن مواد لاءِ ٻيهر وڪرو بند ڪري ڇڏيو. لنڪ اڃا مواد کولي ٿي، پر نئين وڪري تي ڪميشن نه ملندو.",
+    "openContent": "مواد کوليو",
+    "loadError": "توهان جون ٻيهر وڪرو ڪندڙ لنڪون لوڊ نه ٿي سگهيون.",
+    "retry": "ٻيهر ڪوشش ڪريو"
+  },
   "TenantNotFound": {
     "title": "هي ٽيننٽ موجود نه آهي",
     "body": "جنهن سب ڊومين تائين توهان پهچڻ جي ڪوشش ڪري رهيا آهيو اهو EarnLumens تي ڪنهن به فعال مارڪيٽ پليس سان نٿو ملي.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "earnlumens.org ڏانهن وڃو"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens سڀ کان وڏين وڊيو پليٽ فارمن کان متاثر ٿي 3-اسٽرائيڪ سسٽم استعمال ڪري ٿي. اسٽرائيڪ رڪارڊ ٿيڻ کان اڳ هر خلاف ورزي جي ڪنهن انساني ناظم طرفان نظرثاني ٿئي ٿي.",
@@ -129,6 +222,10 @@
     "includeMulti": "ٻوليءَ کان آزاد مواد شامل ڪريو",
     "includeMultiHint": "اهو مواد جنهن ۾ ڪا غالب ٻولي نه آهي: ساز موسيقي، تجريدي تصويرون/فن، يا اهو مواد جيڪو ڪيترين ئي ٻولين کي تقريباً برابر گڏ ڪري ٿو. سفارش ڪيل.",
     "warnEmpty": "ڪا ٻولي چونڊيل نه هجڻ ۽ ٻوليءَ کان آزاد مواد غير فعال هجڻ سان توهان جي فيڊ خالي رهندي. گهٽ ۾ گهٽ هڪ ٻولي چونڊيو يا ٻوليءَ کان آزاد مواد فعال ڪريو.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} ٻوليون",
     "gridChipTooltip": "هي گرڊ مواد جي ٻوليءَ مطابق فلٽر ٿيل آهي. تبديل ڪرڻ لاءِ ڪلڪ ڪريو.",
     "emptyByLanguageTitle": "توهان جي ٻولين ۾ ڪو مواد نه آهي",
@@ -148,6 +245,8 @@
     "themes": "ٿيمز",
     "close": "بند ڪريو",
     "cancel": "منسوخ ڪريو",
+    "copy": "ڪاپي",
+    "copied": "ڪاپي ٿي",
     "pleaseWait": "مهرباني ڪري انتظار ڪريو",
     "operationFailedPleaseTryAgain": "آپريشن ناڪام ٿيو. مهرباني ڪري ٻيهر ڪوشش ڪريو",
     "save": "محفوظ ڪريو",
@@ -229,6 +328,8 @@
     "titleAZ": "عنوان A-Z",
     "noItemsMatchFilters": "ڪا به شيءِ توهان جي فلٽرن سان نٿي ملي",
     "collectionEmpty": "هي مجموعو خالي آهي",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "فلٽر صاف ڪريو",
     "aboutThisCollection": "هن مجموعي بابت",
     "total": "ڪل",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "پسنديده مان هٽايو ويو",
     "linkCopied": "لنڪ ڪلپ بورڊ تي ڪاپي ٿي وئي",
     "tooManyRequests": "تمام گهڻيون درخواستون. مهرباني ڪري هڪ لمحو انتظار ڪريو ۽ ٻيهر ڪوشش ڪريو.",
-    "copy": "ڪاپي",
-    "copied": "ڪاپي ٿي",
     "installBannerTitle": "{name} انسٽال ڪريو",
     "installBannerSubtitle": "هڪ ٽيپ سان داخل ٿيو",
-    "installBannerCta": "انسٽال ڪريو"
+    "installBannerCta": "انسٽال ڪريو",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "ٿيم چونڊيندڙ",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "مکيه ٽيننٽ ۽ آئيندي مثالن ۾ مواد شايع ڪرڻ جا ضابطا",
     "myFranchise": "منهنجي فرنچائز",
     "myFranchiseHint": "هن مارڪيٽ پليس تحت پنهنجو اسٽور فرنٽ کوليو ۽ منظم ڪريو",
+    "myResellerLinks": "ٻيهر وڪرو ڪندڙ",
+    "myResellerLinksHint": "اهو مواد جيڪو توهان ٻيهر وڪرو ڪري رهيا آهيو ۽ پنهنجون ڪميشن لنڪون منظم ڪريو",
     "badgeSection": "بليو ڪريڊينشل",
     "badgeActive": "توهان جي بليو ڪريڊينشل فعال آهي",
     "badgeType": "ڪريڊينشل جو قسم",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "ڪا ختمي نه آهي",
     "badgeNone": "توهان وٽ اڃا ڪا فعال بليو ڪريڊينشل نه آهي",
     "badgeNoneHint": "ٽيننٽ ٺاهڻ جي درخواست ۽ جديد اوزارن تائين رسائي لاءِ پنهنجي بليو ڪريڊينشل کي فعال ڪريو.",
-    "badgeGetAccess": "بليو ڪريڊينشل فعال ڪريو",
-    "myResellerLinks": "ٻيهر وڪرو ڪندڙ",
-    "myResellerLinksHint": "اهو مواد جيڪو توهان ٻيهر وڪرو ڪري رهيا آهيو ۽ پنهنجون ڪميشن لنڪون منظم ڪريو"
+    "badgeGetAccess": "بليو ڪريڊينشل فعال ڪريو"
   },
   "AppBar": {
     "home": "گهر",
@@ -604,6 +705,17 @@
       "goToWallet": "والٽ ڏانهن وڃو",
       "addAnother": "ٻيو والٽ شامل ڪريو"
     },
+    "reseller": {
+      "title": "ٻيهر وڪرو ڪندڙ",
+      "hint": "ٻين کي اجازت ڏيو ته توهان جو مواد شيئر ڪن ۽ هر وڪري تي ڪميشن ڪمائين، جيڪو توهان جي حصي مان ورتو ويندو.",
+      "commissionLabel": "ٻيهر وڪرو ڪندڙ ڪميشن",
+      "commissionHint": "ڪل قيمت جي 5٪ ۽ 20٪ جي وچ ۾. ڊفالٽ 10٪."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "اپ لوڊ",
       "uploading": "اپ لوڊ ٿي رهيو آهي...",
@@ -657,12 +769,6 @@
       "title": "اپ لوڊ مڪمل!",
       "draftMessage": "توهان جو {type} مسودي طور محفوظ ٿي ويو آهي. توهان ان کي Creator Studio مان ڪنهن به وقت ايڊٽ يا جمع ڪرائي سگهو ٿا.",
       "reviewMessage": "توهان جو {type} نظرثاني لاءِ جمع ٿي ويو آهي. منظور ٿيڻ تي توهان کي اطلاع ڏنو ويندو."
-    },
-    "reseller": {
-      "title": "ٻيهر وڪرو ڪندڙ",
-      "hint": "ٻين کي اجازت ڏيو ته توهان جو مواد شيئر ڪن ۽ هر وڪري تي ڪميشن ڪمائين، جيڪو توهان جي حصي مان ورتو ويندو.",
-      "commissionLabel": "ٻيهر وڪرو ڪندڙ ڪميشن",
-      "commissionHint": "ڪل قيمت جي 5٪ ۽ 20٪ جي وچ ۾. ڊفالٽ 10٪."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "ٻيهر ڪوشش ڪريو",
     "walletNotActivated": "توهان جو والٽ اڃا Stellar نيٽ ورڪ تي فعال نه آهي. خريداري ڪرڻ کان اڳ ان کي فعال ڪرڻ لاءِ گهٽ ۾ گهٽ 1 XLM موڪليو.",
     "contentWalletInactive": "هي مواد في الحال خريد نٿو ٿي سگهي: ان جو هڪ ادائگي والٽ هاڻي Stellar نيٽ ورڪ تي فعال نه آهي. مهرباني ڪري بعد ۾ ٻيهر ڪوشش ڪريو.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "والٽ ڏانهن وڃو",
     "paymentInProgress": "توهان جي پوئين ادائگي اڃا Stellar نيٽ ورڪ تي تصديق ٿي رهي آهي. مهرباني ڪري ڪجهه منٽ انتظار ڪريو ۽ ٻيهر ڪوشش ڪريو.",
     "walletAccountMismatch": "والٽ چونڊيل اڪائونٽ کان مختلف اڪائونٽ سان دستخط ڪيو. پنهنجي والٽ ۾ چونڊيل اڪائونٽ ڏانهن وڃو ۽ ٻيهر ڪوشش ڪريو.",
     "walletReconnectRequired": "توهان جي والٽ سيشن جي ميعاد ختم ٿي وئي آهي يا دستياب نه آهي. مهرباني ڪري پنهنجو والٽ ٻيهر ڳنڍيو ۽ ٻيهر ڪوشش ڪريو.",
     "franchiseSelfPurchase": "فرنچائز مالڪ پنهنجي فرنچائز ذريعي خريد نٿا ڪري سگهن. مهرباني ڪري ان جي بدران مکيه اسٽور مان خريد ڪريو.",
     "confirmingPayment": "Stellar نيٽ ورڪ تي توهان جي ادائگي جي تصديق ٿي رهي آهي… ان ۾ عام طور تي ڪجهه سيڪنڊ لڳن ٿا.",
-    "paymentConfirmTimeout": "اسان اڃا توهان جي ادائگي جي تصديق نه ڪري سگهياسين. جيڪڏهن اها ڪاميابيءَ سان ٿي وئي، ته توهان جو مواد ڪجهه منٽن اندر خودڪار طور تي انلاڪ ٿي ويندو."
+    "paymentConfirmTimeout": "اسان اڃا توهان جي ادائگي جي تصديق نه ڪري سگهياسين. جيڪڏهن اها ڪاميابيءَ سان ٿي وئي، ته توهان جو مواد ڪجهه منٽن اندر خودڪار طور تي انلاڪ ٿي ويندو.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "اڃا ڪو پسنديده نه آهي",
@@ -830,16 +940,20 @@
       "delete": "ختم ڪريو",
       "restoreDeleted": "بحال ڪريو",
       "submitReview": "نظرثاني لاءِ جمع ڪرايو",
+      "resellerSettings": "ٻيهر وڪرو ڪندڙ سيٽنگون",
       "publish": "شايع ڪريو",
       "publishSubtitle": "ان کي پنهنجي پروفائل تي نظر ايندڙ بڻايو",
       "transcodingDisabled": "ٽرانسڪوڊنگ مڪمل ٿيڻ تي دستياب",
       "transcodingError": "وڊيو جي ٽرانسڪوڊنگ دوران ايڊٽ يا شايع نٿو ڪري سگهجي. مهرباني ڪري ان جي مڪمل ٿيڻ تي ٻيهر ڪوشش ڪريو.",
       "viewFeedback": "رد ٿيڻ جو سبب ڏسو",
       "publishSuccess": "داخلا ڪاميابيءَ سان شايع ٿي",
-      "publishError": "داخلا شايع ڪرڻ ۾ ناڪام. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
-      "resellerSettings": "ٻيهر وڪرو ڪندڙ سيٽنگون"
+      "publishError": "داخلا شايع ڪرڻ ۾ ناڪام. مهرباني ڪري ٻيهر ڪوشش ڪريو."
     },
     "approvedHint": "منظور ٿيل · شايع ڪرڻ لاءِ تيار (اڃا نظر نٿو اچي)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "داخلا ايڊٽ ڪريو",
     "editSuccess": "داخلا ڪاميابيءَ سان اپڊيٽ ٿي",
     "editError": "داخلا اپڊيٽ ڪرڻ ۾ ناڪام. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
@@ -1056,6 +1170,64 @@
       "views": "سڀ کان وڌيڪ ڏٺل"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "ٽپ موڪليو",
     "heading": "تخليقڪار جي مدد ڪريو",
@@ -1074,57 +1246,15 @@
     "done": "ٿي ويو",
     "processing": "توهان جي ٽپ موڪلي رهيو آهي…"
   },
-  "Reseller": {
-    "title": "Lumens ڪمايو",
-    "cta": "LUMENS ڪمايو",
-    "intro": "هي مواد پنهنجي سامعين سان شيئر ڪريو ۽ هر ڀيري جڏهن ڪو توهان جي لنڪ ذريعي خريد ڪري ته ڪميشن ڪمايو.",
-    "yourCommission": "توهان جو ڪميشن",
-    "commissionOrientative": "هي شرح رهنمائي لاءِ آهي. توهان جو حقيقي ڪميشن هر وڪري وقت ڳڻيو ويندو آهي. موجوده قيمت هميشه اڪائونٽ → ٻيهر وڪرو ڪندڙ ۾ ڏيکاري ويندي آهي.",
-    "payoutWallet": "ادائيگي واري والٽ",
-    "walletHint": "اهو Stellar والٽ جتي توهان جو ڪميشن موڪليو ويندو. اهو هڪ فعال اڪائونٽ هجڻ گهرجي.",
-    "walletLabel": "Stellar عوامي ڪنجي",
-    "connectWallet": "والٽ ڳنڍيو",
-    "walletVerified": "والٽ تصديق ٿيل — Stellar نيٽ ورڪ تي فعال.",
-    "walletNotActivated": "هي والٽ اڃا Stellar نيٽ ورڪ تي فعال نه آهي. ان کي فعال ڪرڻ لاءِ هن پتي تي گهٽ ۾ گهٽ 1 XLM موڪليو، پوءِ ٻيهر ڪوشش ڪريو.",
-    "generateLink": "لنڪ ٺاهيو",
-    "linkReady": "توهان جي ٻيهر وڪرو ڪندڙ لنڪ تيار آهي. ان کي ڪٿي به شيئر ڪريو.",
-    "manageHint": "توهان پنهنجون سڀ ٻيهر وڪرو ڪندڙ لنڪون ڪنهن به وقت اڪائونٽ → ٻيهر وڪرو ڪندڙ ۾ ڳولي ۽ منظم ڪري سگهو ٿا.",
-    "ownContent": "توهان پنهنجي مواد لاءِ ٻيهر وڪرو ڪندڙ لنڪ ٺاهي نٿا سگهو.",
-    "disabledForContent": "تخليقڪار هن مواد لاءِ ٻيهر وڪرو بند ڪري ڇڏيو آهي، تنهنڪري هاڻي لنڪ نٿي ٺاهي سگهجي.",
-    "errors": {
-      "loadFailed": "ٻيهر وڪرو ڪندڙ تفصيل لوڊ نه ٿي سگهيا. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
-      "connectFailed": "توهان جو والٽ ڳنڍي نه سگهيو. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
-      "copyFailed": "لنڪ ڪاپي نه ٿي سگهي. ان کي هٿ سان ڪاپي ڪريو.",
-      "generic": "ڪجهه غلط ٿيو. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
-      "verifyFailed": "Stellar نيٽ ورڪ تي والٽ جي تصديق نه ٿي سگهي. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
-      "wallet_format": "هڪ صحيح Stellar عوامي ڪنجي داخل ڪريو (G سان شروع ٿئي ٿي).",
-      "wallet_not_activated": "هي والٽ اڃا Stellar نيٽ ورڪ تي فعال نه آهي. ان کي فعال ڪرڻ لاءِ هن پتي تي گهٽ ۾ گهٽ 1 XLM موڪليو.",
-      "entry_not_found": "هي مواد هاڻي موجود نه آهي.",
-      "entry_not_resellable": "هي مواد ٻيهر وڪرو نٿو ٿي سگهي.",
-      "own_content": "توهان پنهنجي مواد لاءِ ٻيهر وڪرو ڪندڙ لنڪ ٺاهي نٿا سگهو.",
-      "not_found": "ٻيهر وڪرو ڪندڙ لنڪ نه ملي.",
-      "forbidden": "جاري رکڻ لاءِ لاگ ان ٿيو."
-    }
-  },
-  "ResellerLinks": {
-    "title": "منهنجون ٻيهر وڪرو ڪندڙ لنڪون",
-    "subtitle": "اهو مواد جيڪو توهان ٻيهر وڪرو ڪري رهيا آهيو. هر وڪري تي ڪميشن ڪمائڻ لاءِ اهي لنڪون شيئر ڪريو.",
-    "empty": "توهان وٽ اڃا ڪا به ٻيهر وڪرو ڪندڙ لنڪ نه آهي.",
-    "emptyHint": "ڪو به ادا ٿيل مواد کوليو ۽ پنهنجي پهرين لنڪ ٺاهڻ لاءِ “LUMENS ڪمايو” تي ٽيپ ڪريو.",
-    "loginRequired": "پنهنجون ٻيهر وڪرو ڪندڙ لنڪون ڏسڻ لاءِ لاگ ان ٿيو.",
-    "commission": "ڪميشن",
-    "payoutWallet": "ادائيگي واري والٽ",
-    "changeWallet": "والٽ تبديل ڪريو",
-    "useConnected": "ڳنڍيل والٽ استعمال ڪريو",
-    "saveWallet": "محفوظ ڪريو",
-    "cancel": "منسوخ ڪريو",
-    "copyLink": "لنڪ ڪاپي ڪريو",
-    "linkCopied": "لنڪ ڪاپي ٿي",
-    "walletUpdated": "ادائيگي واري والٽ اپڊيٽ ٿي",
-    "resaleDisabled": "ٻيهر وڪرو بند",
-    "resaleDisabledHint": "تخليقڪار هن مواد لاءِ ٻيهر وڪرو بند ڪري ڇڏيو. لنڪ اڃا مواد کولي ٿي، پر نئين وڪري تي ڪميشن نه ملندو.",
-    "openContent": "مواد کوليو",
-    "loadError": "توهان جون ٻيهر وڪرو ڪندڙ لنڪون لوڊ نه ٿي سگهيون.",
-    "retry": "ٻيهر ڪوشش ڪريو"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

@@ -25,8 +25,13 @@
     "fieldAccent": "Azpimarra-kolorea (aukerakoa)",
     "acceptTerms": "Frankiziaren baldintzak onartzen ditut, goian agertzen den komisioa barne.",
     "createCta": "Sortu nire frankizia",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Zure frankizia martxan dago!",
     "savedOk": "Marka-itxura eguneratu da",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Gorde aldaketak",
     "brandingTitle": "Dendaren marka-itxura",
     "previewTitle": "Aurrebista",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Merkatu honek ez du frankiziarik eskaintzen.",
       "franchises_paused": "Frankizia berrien erregistroak pausatuta daude une honetan.",
       "user_banned": "Ezin duzu frankiziarik sortu merkatu honetan.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Aukeratu dendaren helbidea.",
       "slug_format": "Erabili 3–30 letra xehe, zenbaki edo marratxo.",
       "slug_taken": "Dendaren helbide hori hartuta dago dagoeneko.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Diru-zorro hau oraindik ez dago aktibo Stellar sarean. Bidali gutxienez 1 XLM helbide honetara aktibatzeko."
     }
   },
+  "Reseller": {
+    "title": "Irabazi Lumens",
+    "cta": "IRABAZI LUMENS",
+    "intro": "Partekatu eduki hau zure audientziarekin eta irabazi komisioa norbaitek zure estekaren bidez erosten duen bakoitzean.",
+    "yourCommission": "Zure komisioa",
+    "commissionOrientative": "Tasa hau orientagarria da. Zure benetako komisioa salmenta bakoitzaren unean kalkulatzen da. Uneko balioa beti Kontua → Birsaltzaileak atalean agertzen da.",
+    "payoutWallet": "Ordainketa-zorroa",
+    "walletHint": "Zure komisioa bidaliko den Stellar zorroa. Kontu aktiboa izan behar du.",
+    "walletLabel": "Stellar gako publikoa",
+    "connectWallet": "Konektatu zorroa",
+    "walletVerified": "Zorroa egiaztatuta — aktibo Stellar sarean.",
+    "walletNotActivated": "Zorro hau ez dago oraindik aktibo Stellar sarean. Bidali gutxienez 1 XLM helbide honetara aktibatzeko, eta saiatu berriro.",
+    "generateLink": "Sortu esteka",
+    "linkReady": "Zure birsaltzaile-esteka prest dago. Partekatu edonon.",
+    "manageHint": "Zure birsaltzaile-esteka guztiak edonoiz aurki eta kudea ditzakezu Kontua → Birsaltzaileak atalean.",
+    "ownContent": "Ezin duzu birsaltzaile-estekarik sortu zure eduki propioarentzat.",
+    "disabledForContent": "Sortzaileak eduki honen birsalmenta desgaitu du, beraz, ezin da esteka sortu oraintxe.",
+    "errors": {
+      "loadFailed": "Ezin izan dira birsaltzailearen xehetasunak kargatu. Saiatu berriro.",
+      "connectFailed": "Ezin izan da zure zorroa konektatu. Saiatu berriro.",
+      "copyFailed": "Ezin izan da esteka kopiatu. Kopiatu eskuz.",
+      "generic": "Zerbait gaizki joan da. Saiatu berriro.",
+      "verifyFailed": "Ezin izan da zorroa Stellar sarean egiaztatu. Saiatu berriro.",
+      "wallet_format": "Sartu baliozko Stellar gako publiko bat (G-z hasten da).",
+      "wallet_not_activated": "Zorro hau ez dago oraindik aktibo Stellar sarean. Bidali gutxienez 1 XLM helbide honetara aktibatzeko.",
+      "entry_not_found": "Eduki hau jada ez dago.",
+      "entry_not_resellable": "Eduki hau ezin da birsaldu.",
+      "own_content": "Ezin duzu birsaltzaile-estekarik sortu zure eduki propioarentzat.",
+      "not_found": "Ez da birsaltzaile-esteka aurkitu.",
+      "forbidden": "Jarraitzeko, hasi saioa."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Nire birsaltzaile-estekak",
+    "subtitle": "Birsaltzen ari zaren edukia. Partekatu esteka hauek salmenta bakoitzean komisioa irabazteko.",
+    "empty": "Oraindik ez duzu birsaltzaile-estekarik.",
+    "emptyHint": "Ireki ordainpeko edozein eduki eta sakatu «IRABAZI LUMENS» zure lehen esteka sortzeko.",
+    "loginRequired": "Hasi saioa zure birsaltzaile-estekak ikusteko.",
+    "commission": "Komisioa",
+    "payoutWallet": "Ordainketa-zorroa",
+    "changeWallet": "Aldatu zorroa",
+    "useConnected": "Erabili konektatutako zorroa",
+    "saveWallet": "Gorde",
+    "cancel": "Utzi",
+    "copyLink": "Kopiatu esteka",
+    "linkCopied": "Esteka kopiatuta",
+    "walletUpdated": "Ordainketa-zorroa eguneratuta",
+    "resaleDisabled": "Birsalmenta desgaituta",
+    "resaleDisabledHint": "Sortzaileak eduki honen birsalmenta desgaitu du. Estekak edukia irekitzen jarraitzen du, baina salmenta berriek ez dute komisiorik irabaziko.",
+    "openContent": "Ireki edukia",
+    "loadError": "Ezin izan dira zure birsaltzaile-estekak kargatu.",
+    "retry": "Saiatu berriro"
+  },
   "TenantNotFound": {
     "title": "Tenant hau ez da existitzen",
     "body": "Iritsi nahi duzun azpidomeinua ez dator bat EarnLumens-eko merkatu aktibo batekin.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Joan earnlumens.org-era"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens-ek bideo-plataforma handienetan inspiratutako 3 ohartarazpeneko sistema erabiltzen du. Arau-hauste bakoitza giza moderatzaile batek berrikusten du ohartarazpena erregistratu aurretik.",
@@ -129,6 +222,10 @@
     "includeMulti": "Sartu hizkuntza nagusirik gabeko edukia",
     "includeMultiHint": "Hizkuntza nagusirik gabeko edukia: musika instrumentala, irudi/arte abstraktuak edo hainbat hizkuntza gutxi gorabehera berdin nahasten dituen materiala. Gomendatua.",
     "warnEmpty": "Hizkuntzarik hautatu gabe eta hizkuntza nagusirik gabeko edukia desgaituta, zure jarioa hutsik egongo litzateke. Aukeratu gutxienez hizkuntza bat edo gaitu hizkuntza nagusirik gabeko edukia.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} hizk.",
     "gridChipTooltip": "Sareta hau eduki-hizkuntzaren arabera iragazita dago. Egin klik aldatzeko.",
     "emptyByLanguageTitle": "Ez dago edukirik zure hizkuntzetan",
@@ -148,6 +245,8 @@
     "themes": "Gaiak",
     "close": "Itxi",
     "cancel": "Utzi",
+    "copy": "Kopiatu",
+    "copied": "Kopiatuta",
     "pleaseWait": "Itxaron mesedez",
     "operationFailedPleaseTryAgain": "Eragiketak huts egin du. Saiatu berriro",
     "save": "Gorde",
@@ -229,6 +328,8 @@
     "titleAZ": "Izenburua A-Z",
     "noItemsMatchFilters": "Ez dago zure iragazkiekin bat datorren elementurik",
     "collectionEmpty": "Bilduma hau hutsik dago",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Garbitu iragazkiak",
     "aboutThisCollection": "Bilduma honi buruz",
     "total": "guztira",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Gogokoetatik kendu da",
     "linkCopied": "Esteka arbelean kopiatu da",
     "tooManyRequests": "Eskaera gehiegi. Itxaron une bat eta saiatu berriro.",
-    "copy": "Kopiatu",
-    "copied": "Kopiatuta",
     "installBannerTitle": "Instalatu {name}",
     "installBannerSubtitle": "Sartu ukitu batez",
-    "installBannerCta": "Instalatu"
+    "installBannerCta": "Instalatu",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Gaien hautatzailea",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Tenant nagusian eta etorkizuneko instantzietan edukia argitaratzeko arauak",
     "myFranchise": "Nire frankizia",
     "myFranchiseHint": "Ireki eta kudeatu zure denda propioa merkatu honen barruan",
+    "myResellerLinks": "Birsaltzaileak",
+    "myResellerLinksHint": "Kudeatu birsaltzen ari zaren edukia eta zure komisio-estekak",
     "badgeSection": "Egiaztagiri urdina",
     "badgeActive": "Zure egiaztagiri urdina aktibo dago",
     "badgeType": "Egiaztagiri mota",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Iraungitzerik gabe",
     "badgeNone": "Oraindik ez duzu egiaztagiri urdin aktiborik",
     "badgeNoneHint": "Aktibatu zure egiaztagiri urdina tenant bat sortzea eskatzeko eta tresna aurreratuak erabiltzeko.",
-    "badgeGetAccess": "Aktibatu egiaztagiri urdina",
-    "myResellerLinks": "Birsaltzaileak",
-    "myResellerLinksHint": "Kudeatu birsaltzen ari zaren edukia eta zure komisio-estekak"
+    "badgeGetAccess": "Aktibatu egiaztagiri urdina"
   },
   "AppBar": {
     "home": "Hasiera",
@@ -604,6 +705,17 @@
       "goToWallet": "Joan diru-zorrora",
       "addAnother": "Gehitu beste diru-zorro bat"
     },
+    "reseller": {
+      "title": "Birsaltzaileak",
+      "hint": "Utzi besteek zure edukia partekatzen eta salmenta bakoitzean komisioa irabazten, zure zatitik hartuta.",
+      "commissionLabel": "Birsaltzailearen komisioa",
+      "commissionHint": "Prezio osoaren % 5 eta % 20 artean. Lehenetsia: % 10."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Igo",
       "uploading": "Igotzen...",
@@ -657,12 +769,6 @@
       "title": "Igoera amaituta!",
       "draftMessage": "Zure {type} zirriborro gisa gorde da. Edonoiz editatu edo bidal dezakezu Creator Studio-tik.",
       "reviewMessage": "Zure {type} berrikustera bidali da. Onartzen denean jakinaraziko zaizu."
-    },
-    "reseller": {
-      "title": "Birsaltzaileak",
-      "hint": "Utzi besteek zure edukia partekatzen eta salmenta bakoitzean komisioa irabazten, zure zatitik hartuta.",
-      "commissionLabel": "Birsaltzailearen komisioa",
-      "commissionHint": "Prezio osoaren % 5 eta % 20 artean. Lehenetsia: % 10."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Saiatu berriro",
     "walletNotActivated": "Zure diru-zorroa oraindik ez dago aktibo Stellar sarean. Bidali gutxienez 1 XLM erosketa egin aurretik aktibatzeko.",
     "contentWalletInactive": "Eduki hau ezin da une honetan erosi: haren ordainketa-diruzorroetako bat jada ez dago aktibo Stellar sarean. Saiatu berriro geroago.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Joan diru-zorrora",
     "paymentInProgress": "Zure aurreko ordainketa oraindik Stellar sarean berresten ari da. Itxaron minutu batzuk eta saiatu berriro.",
     "walletAccountMismatch": "Diru-zorroak hautatutakoa ez den beste kontu batekin sinatu du. Aldatu zure diru-zorroan hautatutako kontura eta saiatu berriro.",
     "walletReconnectRequired": "Zure diru-zorroaren saioa iraungi da edo ez dago erabilgarri. Konektatu berriro diru-zorroa eta saiatu berriro.",
     "franchiseSelfPurchase": "Frankizia-jabeek ezin dute beren frankiziaren bidez erosi. Erosi denda nagusitik, mesedez.",
     "confirmingPayment": "Zure ordainketa Stellar sarean berresten… Normalean segundo batzuk behar izaten ditu.",
-    "paymentConfirmTimeout": "Oraindik ezin izan dugu zure ordainketa berretsi. Gauzatu bada, edukia automatikoki desblokeatuko da minutu gutxiren buruan."
+    "paymentConfirmTimeout": "Oraindik ezin izan dugu zure ordainketa berretsi. Gauzatu bada, edukia automatikoki desblokeatuko da minutu gutxiren buruan.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Oraindik ez dago gogokorik",
@@ -830,16 +940,20 @@
       "delete": "Ezabatu",
       "restoreDeleted": "Leheneratu",
       "submitReview": "Bidali berrikustera",
+      "resellerSettings": "Birsaltzaileen ezarpenak",
       "publish": "Argitaratu",
       "publishSubtitle": "Egin ikusgai zure profilean",
       "transcodingDisabled": "Transkodetzea amaitzean eskuragarri",
       "transcodingError": "Ezin da editatu edo argitaratu bideoa transkodetzen ari den bitartean. Saiatu berriro amaitzen denean.",
       "viewFeedback": "Ikusi baztertze-arrazoia",
       "publishSuccess": "Sarrera ondo argitaratu da",
-      "publishError": "Ezin izan da sarrera argitaratu. Saiatu berriro.",
-      "resellerSettings": "Birsaltzaileen ezarpenak"
+      "publishError": "Ezin izan da sarrera argitaratu. Saiatu berriro."
     },
     "approvedHint": "Onartuta · argitaratzeko prest (oraindik ez ikusgai)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Editatu sarrera",
     "editSuccess": "Sarrera ondo eguneratu da",
     "editError": "Ezin izan da sarrera eguneratu. Saiatu berriro.",
@@ -1056,6 +1170,64 @@
       "views": "Ikusienak"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Bidali propina",
     "heading": "Babestu sortzailea",
@@ -1074,57 +1246,15 @@
     "done": "Eginda",
     "processing": "Zure propina bidaltzen…"
   },
-  "Reseller": {
-    "title": "Irabazi Lumens",
-    "cta": "IRABAZI LUMENS",
-    "intro": "Partekatu eduki hau zure audientziarekin eta irabazi komisioa norbaitek zure estekaren bidez erosten duen bakoitzean.",
-    "yourCommission": "Zure komisioa",
-    "commissionOrientative": "Tasa hau orientagarria da. Zure benetako komisioa salmenta bakoitzaren unean kalkulatzen da. Uneko balioa beti Kontua → Birsaltzaileak atalean agertzen da.",
-    "payoutWallet": "Ordainketa-zorroa",
-    "walletHint": "Zure komisioa bidaliko den Stellar zorroa. Kontu aktiboa izan behar du.",
-    "walletLabel": "Stellar gako publikoa",
-    "connectWallet": "Konektatu zorroa",
-    "walletVerified": "Zorroa egiaztatuta — aktibo Stellar sarean.",
-    "walletNotActivated": "Zorro hau ez dago oraindik aktibo Stellar sarean. Bidali gutxienez 1 XLM helbide honetara aktibatzeko, eta saiatu berriro.",
-    "generateLink": "Sortu esteka",
-    "linkReady": "Zure birsaltzaile-esteka prest dago. Partekatu edonon.",
-    "manageHint": "Zure birsaltzaile-esteka guztiak edonoiz aurki eta kudea ditzakezu Kontua → Birsaltzaileak atalean.",
-    "ownContent": "Ezin duzu birsaltzaile-estekarik sortu zure eduki propioarentzat.",
-    "disabledForContent": "Sortzaileak eduki honen birsalmenta desgaitu du, beraz, ezin da esteka sortu oraintxe.",
-    "errors": {
-      "loadFailed": "Ezin izan dira birsaltzailearen xehetasunak kargatu. Saiatu berriro.",
-      "connectFailed": "Ezin izan da zure zorroa konektatu. Saiatu berriro.",
-      "copyFailed": "Ezin izan da esteka kopiatu. Kopiatu eskuz.",
-      "generic": "Zerbait gaizki joan da. Saiatu berriro.",
-      "verifyFailed": "Ezin izan da zorroa Stellar sarean egiaztatu. Saiatu berriro.",
-      "wallet_format": "Sartu baliozko Stellar gako publiko bat (G-z hasten da).",
-      "wallet_not_activated": "Zorro hau ez dago oraindik aktibo Stellar sarean. Bidali gutxienez 1 XLM helbide honetara aktibatzeko.",
-      "entry_not_found": "Eduki hau jada ez dago.",
-      "entry_not_resellable": "Eduki hau ezin da birsaldu.",
-      "own_content": "Ezin duzu birsaltzaile-estekarik sortu zure eduki propioarentzat.",
-      "not_found": "Ez da birsaltzaile-esteka aurkitu.",
-      "forbidden": "Jarraitzeko, hasi saioa."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Nire birsaltzaile-estekak",
-    "subtitle": "Birsaltzen ari zaren edukia. Partekatu esteka hauek salmenta bakoitzean komisioa irabazteko.",
-    "empty": "Oraindik ez duzu birsaltzaile-estekarik.",
-    "emptyHint": "Ireki ordainpeko edozein eduki eta sakatu «IRABAZI LUMENS» zure lehen esteka sortzeko.",
-    "loginRequired": "Hasi saioa zure birsaltzaile-estekak ikusteko.",
-    "commission": "Komisioa",
-    "payoutWallet": "Ordainketa-zorroa",
-    "changeWallet": "Aldatu zorroa",
-    "useConnected": "Erabili konektatutako zorroa",
-    "saveWallet": "Gorde",
-    "cancel": "Utzi",
-    "copyLink": "Kopiatu esteka",
-    "linkCopied": "Esteka kopiatuta",
-    "walletUpdated": "Ordainketa-zorroa eguneratuta",
-    "resaleDisabled": "Birsalmenta desgaituta",
-    "resaleDisabledHint": "Sortzaileak eduki honen birsalmenta desgaitu du. Estekak edukia irekitzen jarraitzen du, baina salmenta berriek ez dute komisiorik irabaziko.",
-    "openContent": "Ireki edukia",
-    "loadError": "Ezin izan dira zure birsaltzaile-estekak kargatu.",
-    "retry": "Saiatu berriro"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

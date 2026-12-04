@@ -25,8 +25,13 @@
     "fieldAccent": "උද්දීපන වර්ණය (විකල්ප)",
     "acceptTerms": "ඉහත පෙන්වා ඇති කොමිස් මුදල ඇතුළුව franchise කොන්දේසි මම පිළිගනිමි.",
     "createCta": "මගේ franchise එක සාදන්න",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "ඔබේ franchise එක සජීවීයි!",
     "savedOk": "Branding යාවත්කාලීන විය",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "වෙනස්කම් සුරකින්න",
     "brandingTitle": "Storefront සන්නාමකරණය",
     "previewTitle": "පෙරදසුන",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "මෙම marketplace එක franchises ලබා නොදේ.",
       "franchises_paused": "නව franchise ලියාපදිංචි කිරීම් මේ මොහොතේ නවතා ඇත.",
       "user_banned": "මෙම marketplace එකේ ඔබට franchise එකක් සාදිය නොහැක.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Storefront ලිපිනයක් තෝරන්න.",
       "slug_format": "අකුරු කුඩා 3–30ක්, අංක හෝ hyphen භාවිත කරන්න.",
       "slug_taken": "එම storefront ලිපිනය දැනටමත් භාවිතයේ ඇත.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "මෙම wallet එක තවමත් Stellar network මත සක්‍රීය නැත. එය සක්‍රීය කිරීමට මෙම ලිපිනයට අවම වශයෙන් 1 XLM යවන්න."
     }
   },
+  "Reseller": {
+    "title": "Lumens උපයන්න",
+    "cta": "LUMENS උපයන්න",
+    "intro": "මෙම අන්තර්ගතය ඔබේ ප්‍රේක්ෂකයන් සමඟ බෙදාගෙන යමෙකු ඔබේ සබැඳිය හරහා මිලදී ගන්නා සෑම විටම කොමිස් මුදලක් උපයන්න.",
+    "yourCommission": "ඔබේ කොමිස් මුදල",
+    "commissionOrientative": "මෙම අනුපාතය මාර්ගෝපදේශකයි. ඔබේ සැබෑ කොමිස් මුදල සෑම විකුණුම් අවස්ථාවකදීම ගණනය කෙරේ. වත්මන් අගය සැමවිටම ගිණුම → නැවත විකුණුම්කරුවන් තුළ පෙන්වයි.",
+    "payoutWallet": "ගෙවීම් පසුම්බිය",
+    "walletHint": "ඔබේ කොමිස් මුදල යවනු ලබන Stellar පසුම්බිය. එය සක්‍රීය ගිණුමක් විය යුතුය.",
+    "walletLabel": "Stellar පොදු යතුර",
+    "connectWallet": "පසුම්බිය සම්බන්ධ කරන්න",
+    "walletVerified": "පසුම්බිය තහවුරු කර ඇත — Stellar ජාලයේ සක්‍රීයයි.",
+    "walletNotActivated": "මෙම පසුම්බිය තවම Stellar ජාලයේ සක්‍රීය නැත. එය සක්‍රීය කිරීමට මෙම ලිපිනයට අවම වශයෙන් 1 XLM යවා නැවත උත්සාහ කරන්න.",
+    "generateLink": "සබැඳිය සාදන්න",
+    "linkReady": "ඔබේ නැවත විකුණුම්කරු සබැඳිය සූදානම්. එය ඕනෑම තැනක බෙදාගන්න.",
+    "manageHint": "ඔබට ඔබේ සියලුම නැවත විකුණුම්කරු සබැඳි ඕනෑම වේලාවක ගිණුම → නැවත විකුණුම්කරුවන් තුළ සොයාගෙන කළමනාකරණය කළ හැක.",
+    "ownContent": "ඔබේම අන්තර්ගතය සඳහා ඔබට නැවත විකුණුම්කරු සබැඳියක් සෑදිය නොහැක.",
+    "disabledForContent": "නිර්මාණකරු මෙම අන්තර්ගතය සඳහා නැවත විකිණීම අක්‍රීය කර ඇති බැවින් දැන් සබැඳියක් සෑදිය නොහැක.",
+    "errors": {
+      "loadFailed": "නැවත විකුණුම්කරු විස්තර පූරණය කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+      "connectFailed": "ඔබේ පසුම්බිය සම්බන්ධ කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+      "copyFailed": "සබැඳිය පිටපත් කළ නොහැකි විය. එය අතින් පිටපත් කරන්න.",
+      "generic": "යම් වැරැද්දක් සිදු විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+      "verifyFailed": "Stellar ජාලයේ පසුම්බිය තහවුරු කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
+      "wallet_format": "වලංගු Stellar පොදු යතුරක් ඇතුළත් කරන්න (G වලින් ආරම්භ වේ).",
+      "wallet_not_activated": "මෙම පසුම්බිය තවම Stellar ජාලයේ සක්‍රීය නැත. එය සක්‍රීය කිරීමට මෙම ලිපිනයට අවම වශයෙන් 1 XLM යවන්න.",
+      "entry_not_found": "මෙම අන්තර්ගතය තවදුරටත් නොපවතී.",
+      "entry_not_resellable": "මෙම අන්තර්ගතය නැවත විකිණිය නොහැක.",
+      "own_content": "ඔබේම අන්තර්ගතය සඳහා ඔබට නැවත විකුණුම්කරු සබැඳියක් සෑදිය නොහැක.",
+      "not_found": "නැවත විකුණුම්කරු සබැඳිය හමු නොවීය.",
+      "forbidden": "ඉදිරියට යාමට පිවිසෙන්න."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "මගේ නැවත විකුණුම්කරු සබැඳි",
+    "subtitle": "ඔබ නැවත විකුණන අන්තර්ගතය. සෑම විකුණුමකින්ම කොමිස් මුදලක් උපයා ගැනීමට මෙම සබැඳි බෙදාගන්න.",
+    "empty": "ඔබට තවම නැවත විකුණුම්කරු සබැඳි නැත.",
+    "emptyHint": "ඕනෑම ගෙවන ලද අන්තර්ගතයක් විවෘත කර ඔබේ පළමු සබැඳිය සෑදීමට “LUMENS උපයන්න” තට්ටු කරන්න.",
+    "loginRequired": "ඔබේ නැවත විකුණුම්කරු සබැඳි බැලීමට පිවිසෙන්න.",
+    "commission": "කොමිස් මුදල",
+    "payoutWallet": "ගෙවීම් පසුම්බිය",
+    "changeWallet": "පසුම්බිය වෙනස් කරන්න",
+    "useConnected": "සම්බන්ධිත පසුම්බිය භාවිත කරන්න",
+    "saveWallet": "සුරකින්න",
+    "cancel": "අවලංගු කරන්න",
+    "copyLink": "සබැඳිය පිටපත් කරන්න",
+    "linkCopied": "සබැඳිය පිටපත් විය",
+    "walletUpdated": "ගෙවීම් පසුම්බිය යාවත්කාලීන විය",
+    "resaleDisabled": "නැවත විකිණීම අක්‍රීයයි",
+    "resaleDisabledHint": "නිර්මාණකරු මෙම අන්තර්ගතය සඳහා නැවත විකිණීම අක්‍රීය කළේය. සබැඳිය තවමත් අන්තර්ගතය විවෘත කරයි, නමුත් නව විකුණුම්වලින් කොමිස් මුදලක් නොලැබේ.",
+    "openContent": "අන්තර්ගතය විවෘත කරන්න",
+    "loadError": "ඔබේ නැවත විකුණුම්කරු සබැඳි පූරණය කළ නොහැකි විය.",
+    "retry": "නැවත උත්සාහ කරන්න"
+  },
   "TenantNotFound": {
     "title": "මෙම tenant නොපවතී",
     "body": "ඔබ ළඟා වීමට උත්සාහ කරන subdomain එක EarnLumens හි කිසිදු සක්‍රීය marketplace එකකට නොගැළපේ.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "earnlumens.org වෙත යන්න"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens විශාලතම වීඩියෝ වේදිකා ආදර්ශයට ගත් 3-strike ක්‍රමයක් භාවිත කරයි. strike එකක් සටහන් කිරීමට පෙර සෑම උල්ලංඝනයක්ම මානව moderator කෙනෙකු විසින් සමාලෝචනය කරයි.",
@@ -129,6 +222,10 @@
     "includeMulti": "භාෂා රහිත අන්තර්ගතය ඇතුළත් කරන්න",
     "includeMultiHint": "ප්‍රධාන භාෂාවක් නැති අන්තර්ගතය: වාද්‍ය සංගීතය, abstract රූප/කලා, හෝ භාෂා කිහිපයක් සාමාන්‍යයෙන් සමානව මිශ්‍ර කරන ද්‍රව්‍ය. නිර්දේශිතයි.",
     "warnEmpty": "භාෂා තෝරා නොමැතිව සහ භාෂා රහිත අන්තර්ගතය අක්‍රියව තිබේ නම් ඔබේ feed එක හිස් වේ. අවම වශයෙන් එක් භාෂාවක් තෝරන්න හෝ භාෂා රහිත අන්තර්ගතය සක්‍රීය කරන්න.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "භාෂා {n}",
     "gridChipTooltip": "මෙම grid එක අන්තර්ගත භාෂාවෙන් පෙරා ඇත. වෙනස් කිරීමට ක්ලික් කරන්න.",
     "emptyByLanguageTitle": "ඔබේ භාෂාවල අන්තර්ගතයක් නැත",
@@ -148,6 +245,8 @@
     "themes": "තේමාවන්",
     "close": "වසන්න",
     "cancel": "අවලංගු කරන්න",
+    "copy": "පිටපත් කරන්න",
+    "copied": "පිටපත් විය",
     "pleaseWait": "කරුණාකර රැඳී සිටින්න",
     "operationFailedPleaseTryAgain": "ක්‍රියාව අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න",
     "save": "සුරකින්න",
@@ -229,6 +328,8 @@
     "titleAZ": "මාතෘකාව A-Z",
     "noItemsMatchFilters": "ඔබේ filters වලට ගැළපෙන අයිතම නැත",
     "collectionEmpty": "මෙම collection හිස්ය",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Filters ඉවත් කරන්න",
     "aboutThisCollection": "මෙම collection පිළිබඳව",
     "total": "මුළු",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "ප්‍රියතමයන්ගෙන් ඉවත් කරන ලදී",
     "linkCopied": "සබැඳිය clipboard එකට පිටපත් විය",
     "tooManyRequests": "ඉල්ලීම් වැඩිය. කරුණාකර මොහොතක් රැඳී නැවත උත්සාහ කරන්න.",
-    "copy": "පිටපත් කරන්න",
-    "copied": "පිටපත් විය",
     "installBannerTitle": "{name} ස්ථාපනය කරන්න",
     "installBannerSubtitle": "එක් ටැප් එකකින් ඇතුළු වන්න",
-    "installBannerCta": "ස්ථාපනය"
+    "installBannerCta": "ස්ථාපනය",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "තේමා තේරීම",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "ප්‍රධාන tenant සහ අනාගත instances වල අන්තර්ගතය පළ කිරීමේ නීති",
     "myFranchise": "මගේ Franchise එක",
     "myFranchiseHint": "මෙම marketplace යටතේ ඔබේම storefront එක විවෘත කර කළමනාකරණය කරන්න",
+    "myResellerLinks": "නැවත විකුණුම්කරුවන්",
+    "myResellerLinksHint": "ඔබ නැවත විකුණන අන්තර්ගතය සහ ඔබේ කොමිස් සබැඳි කළමනාකරණය කරන්න",
     "badgeSection": "නිල් credential",
     "badgeActive": "ඔබේ blue credential සක්‍රීයයි",
     "badgeType": "Credential වර්ගය",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "කල් ඉකුත්වීමක් නැත",
     "badgeNone": "ඔබට තවම සක්‍රීය blue credential එකක් නැත",
     "badgeNoneHint": "tenant සෑදීම ඉල්ලීමට සහ උසස් මෙවලම් වෙත ප්‍රවේශ වීමට ඔබේ blue credential සක්‍රීය කරන්න.",
-    "badgeGetAccess": "Blue credential සක්‍රීය කරන්න",
-    "myResellerLinks": "නැවත විකුණුම්කරුවන්",
-    "myResellerLinksHint": "ඔබ නැවත විකුණන අන්තර්ගතය සහ ඔබේ කොමිස් සබැඳි කළමනාකරණය කරන්න"
+    "badgeGetAccess": "Blue credential සක්‍රීය කරන්න"
   },
   "AppBar": {
     "home": "මුල් පිටුව",
@@ -604,6 +705,17 @@
       "goToWallet": "Wallet වෙත යන්න",
       "addAnother": "තවත් wallet එකක් එක් කරන්න"
     },
+    "reseller": {
+      "title": "නැවත විකුණුම්කරුවන්",
+      "hint": "අන්‍යයන්ට ඔබේ අන්තර්ගතය බෙදාගෙන සෑම විකුණුමකදීම ඔබේ කොටසින් ලබාගන්නා කොමිස් මුදලක් උපයා ගැනීමට ඉඩ දෙන්න.",
+      "commissionLabel": "නැවත විකුණුම්කරු කොමිස් මුදල",
+      "commissionHint": "මුළු මිලෙන් 5% සිට 20% අතර. පෙරනිමිය 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Upload කරන්න",
       "uploading": "Upload වෙමින්...",
@@ -657,12 +769,6 @@
       "title": "Upload සම්පූර්ණයි!",
       "draftMessage": "ඔබේ {type} draft එකක් ලෙස සුරැකී ඇත. Creator Studio වෙතින් ඕනෑම වේලාවක එය සංස්කරණය හෝ ඉදිරිපත් කළ හැක.",
       "reviewMessage": "ඔබේ {type} සමාලෝචනයට ඉදිරිපත් කර ඇත. එය අනුමත වූ විට ඔබට දැනුම් දෙනු ලැබේ."
-    },
-    "reseller": {
-      "title": "නැවත විකුණුම්කරුවන්",
-      "hint": "අන්‍යයන්ට ඔබේ අන්තර්ගතය බෙදාගෙන සෑම විකුණුමකදීම ඔබේ කොටසින් ලබාගන්නා කොමිස් මුදලක් උපයා ගැනීමට ඉඩ දෙන්න.",
-      "commissionLabel": "නැවත විකුණුම්කරු කොමිස් මුදල",
-      "commissionHint": "මුළු මිලෙන් 5% සිට 20% අතර. පෙරනිමිය 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "නැවත උත්සාහ කරන්න",
     "walletNotActivated": "මිලදී ගැනීමක් කිරීමට පෙර ඔබේ wallet එක Stellar network මත තවම සක්‍රීය නැත. එය සක්‍රීය කිරීමට අවම වශයෙන් 1 XLM යවන්න.",
     "contentWalletInactive": "මෙම අන්තර්ගතය මේ මොහොතේ මිලදී ගත නොහැක: එහි payout wallets එකක් තවදුරටත් Stellar network මත සක්‍රීය නැත. කරුණාකර පසුව නැවත උත්සාහ කරන්න.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Wallet වෙත යන්න",
     "paymentInProgress": "ඔබේ පෙර ගෙවීම තවමත් Stellar network මත තහවුරු වෙමින් පවතී. කරුණාකර මිනිත්තු කිහිපයක් රැඳී නැවත උත්සාහ කරන්න.",
     "walletAccountMismatch": "Wallet එක තෝරාගත් ගිණුමට වඩා වෙනස් ගිණුමකින් sign කර ඇත. ඔබේ wallet එකේ තෝරාගත් ගිණුමට මාරු වී නැවත උත්සාහ කරන්න.",
     "walletReconnectRequired": "ඔබේ wallet session කල් ඉකුත් වී ඇත හෝ ලබා ගත නොහැක. කරුණාකර wallet නැවත සම්බන්ධ කර නැවත උත්සාහ කරන්න.",
     "franchiseSelfPurchase": "Franchise හිමිකරුවන්ට තමන්ගේම franchise හරහා මිලදී ගත නොහැක. කරුණාකර ඒ වෙනුවට ප්‍රධාන store එකෙන් මිලදී ගන්න.",
     "confirmingPayment": "Stellar network මත ඔබේ ගෙවීම තහවුරු කරමින්… මෙය සාමාන්‍යයෙන් තත්පර කිහිපයක් ගනී.",
-    "paymentConfirmTimeout": "ඔබේ ගෙවීම තවම තහවුරු කළ නොහැකි විය. එය සිදු වී තිබේ නම්, ඔබේ අන්තර්ගතය මිනිත්තු කිහිපයක් තුළ ස්වයංක්‍රීයව unlock වේ."
+    "paymentConfirmTimeout": "ඔබේ ගෙවීම තවම තහවුරු කළ නොහැකි විය. එය සිදු වී තිබේ නම්, ඔබේ අන්තර්ගතය මිනිත්තු කිහිපයක් තුළ ස්වයංක්‍රීයව unlock වේ.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "තවම ප්‍රියතමයන් නැත",
@@ -830,16 +940,20 @@
       "delete": "මකන්න",
       "restoreDeleted": "ප්‍රතිස්ථාපනය කරන්න",
       "submitReview": "සමාලෝචනයට ඉදිරිපත් කරන්න",
+      "resellerSettings": "නැවත විකුණුම්කරු සැකසුම්",
       "publish": "පළ කරන්න",
       "publishSubtitle": "එය ඔබේ profile මත පෙනෙන ලෙස කරන්න",
       "transcodingDisabled": "Transcoding අවසන් වූ පසු ලබා ගත හැක",
       "transcodingError": "වීඩියෝව transcoding වෙමින් පවතින අතර සංස්කරණය හෝ පළ කළ නොහැක. එය අවසන් වූ විට නැවත උත්සාහ කරන්න.",
       "viewFeedback": "ප්‍රතික්ෂේප කිරීමේ හේතුව බලන්න",
       "publishSuccess": "Entry සාර්ථකව පළ විය",
-      "publishError": "Entry පළ කිරීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.",
-      "resellerSettings": "නැවත විකුණුම්කරු සැකසුම්"
+      "publishError": "Entry පළ කිරීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න."
     },
     "approvedHint": "අනුමතයි · පළ කිරීමට සූදානම් (තවම පෙනෙන්නේ නැත)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Entry සංස්කරණය කරන්න",
     "editSuccess": "Entry සාර්ථකව යාවත්කාලීන විය",
     "editError": "Entry යාවත්කාලීන කිරීම අසාර්ථක විය. කරුණාකර නැවත උත්සාහ කරන්න.",
@@ -1056,6 +1170,64 @@
       "views": "වැඩිපුරම බැලූ"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Tip එකක් යවන්න",
     "heading": "Creator ට සහාය වන්න",
@@ -1074,57 +1246,15 @@
     "done": "අවසන්",
     "processing": "ඔබේ tip යවමින්…"
   },
-  "Reseller": {
-    "title": "Lumens උපයන්න",
-    "cta": "LUMENS උපයන්න",
-    "intro": "මෙම අන්තර්ගතය ඔබේ ප්‍රේක්ෂකයන් සමඟ බෙදාගෙන යමෙකු ඔබේ සබැඳිය හරහා මිලදී ගන්නා සෑම විටම කොමිස් මුදලක් උපයන්න.",
-    "yourCommission": "ඔබේ කොමිස් මුදල",
-    "commissionOrientative": "මෙම අනුපාතය මාර්ගෝපදේශකයි. ඔබේ සැබෑ කොමිස් මුදල සෑම විකුණුම් අවස්ථාවකදීම ගණනය කෙරේ. වත්මන් අගය සැමවිටම ගිණුම → නැවත විකුණුම්කරුවන් තුළ පෙන්වයි.",
-    "payoutWallet": "ගෙවීම් පසුම්බිය",
-    "walletHint": "ඔබේ කොමිස් මුදල යවනු ලබන Stellar පසුම්බිය. එය සක්‍රීය ගිණුමක් විය යුතුය.",
-    "walletLabel": "Stellar පොදු යතුර",
-    "connectWallet": "පසුම්බිය සම්බන්ධ කරන්න",
-    "walletVerified": "පසුම්බිය තහවුරු කර ඇත — Stellar ජාලයේ සක්‍රීයයි.",
-    "walletNotActivated": "මෙම පසුම්බිය තවම Stellar ජාලයේ සක්‍රීය නැත. එය සක්‍රීය කිරීමට මෙම ලිපිනයට අවම වශයෙන් 1 XLM යවා නැවත උත්සාහ කරන්න.",
-    "generateLink": "සබැඳිය සාදන්න",
-    "linkReady": "ඔබේ නැවත විකුණුම්කරු සබැඳිය සූදානම්. එය ඕනෑම තැනක බෙදාගන්න.",
-    "manageHint": "ඔබට ඔබේ සියලුම නැවත විකුණුම්කරු සබැඳි ඕනෑම වේලාවක ගිණුම → නැවත විකුණුම්කරුවන් තුළ සොයාගෙන කළමනාකරණය කළ හැක.",
-    "ownContent": "ඔබේම අන්තර්ගතය සඳහා ඔබට නැවත විකුණුම්කරු සබැඳියක් සෑදිය නොහැක.",
-    "disabledForContent": "නිර්මාණකරු මෙම අන්තර්ගතය සඳහා නැවත විකිණීම අක්‍රීය කර ඇති බැවින් දැන් සබැඳියක් සෑදිය නොහැක.",
-    "errors": {
-      "loadFailed": "නැවත විකුණුම්කරු විස්තර පූරණය කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
-      "connectFailed": "ඔබේ පසුම්බිය සම්බන්ධ කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
-      "copyFailed": "සබැඳිය පිටපත් කළ නොහැකි විය. එය අතින් පිටපත් කරන්න.",
-      "generic": "යම් වැරැද්දක් සිදු විය. කරුණාකර නැවත උත්සාහ කරන්න.",
-      "verifyFailed": "Stellar ජාලයේ පසුම්බිය තහවුරු කළ නොහැකි විය. කරුණාකර නැවත උත්සාහ කරන්න.",
-      "wallet_format": "වලංගු Stellar පොදු යතුරක් ඇතුළත් කරන්න (G වලින් ආරම්භ වේ).",
-      "wallet_not_activated": "මෙම පසුම්බිය තවම Stellar ජාලයේ සක්‍රීය නැත. එය සක්‍රීය කිරීමට මෙම ලිපිනයට අවම වශයෙන් 1 XLM යවන්න.",
-      "entry_not_found": "මෙම අන්තර්ගතය තවදුරටත් නොපවතී.",
-      "entry_not_resellable": "මෙම අන්තර්ගතය නැවත විකිණිය නොහැක.",
-      "own_content": "ඔබේම අන්තර්ගතය සඳහා ඔබට නැවත විකුණුම්කරු සබැඳියක් සෑදිය නොහැක.",
-      "not_found": "නැවත විකුණුම්කරු සබැඳිය හමු නොවීය.",
-      "forbidden": "ඉදිරියට යාමට පිවිසෙන්න."
-    }
-  },
-  "ResellerLinks": {
-    "title": "මගේ නැවත විකුණුම්කරු සබැඳි",
-    "subtitle": "ඔබ නැවත විකුණන අන්තර්ගතය. සෑම විකුණුමකින්ම කොමිස් මුදලක් උපයා ගැනීමට මෙම සබැඳි බෙදාගන්න.",
-    "empty": "ඔබට තවම නැවත විකුණුම්කරු සබැඳි නැත.",
-    "emptyHint": "ඕනෑම ගෙවන ලද අන්තර්ගතයක් විවෘත කර ඔබේ පළමු සබැඳිය සෑදීමට “LUMENS උපයන්න” තට්ටු කරන්න.",
-    "loginRequired": "ඔබේ නැවත විකුණුම්කරු සබැඳි බැලීමට පිවිසෙන්න.",
-    "commission": "කොමිස් මුදල",
-    "payoutWallet": "ගෙවීම් පසුම්බිය",
-    "changeWallet": "පසුම්බිය වෙනස් කරන්න",
-    "useConnected": "සම්බන්ධිත පසුම්බිය භාවිත කරන්න",
-    "saveWallet": "සුරකින්න",
-    "cancel": "අවලංගු කරන්න",
-    "copyLink": "සබැඳිය පිටපත් කරන්න",
-    "linkCopied": "සබැඳිය පිටපත් විය",
-    "walletUpdated": "ගෙවීම් පසුම්බිය යාවත්කාලීන විය",
-    "resaleDisabled": "නැවත විකිණීම අක්‍රීයයි",
-    "resaleDisabledHint": "නිර්මාණකරු මෙම අන්තර්ගතය සඳහා නැවත විකිණීම අක්‍රීය කළේය. සබැඳිය තවමත් අන්තර්ගතය විවෘත කරයි, නමුත් නව විකුණුම්වලින් කොමිස් මුදලක් නොලැබේ.",
-    "openContent": "අන්තර්ගතය විවෘත කරන්න",
-    "loadError": "ඔබේ නැවත විකුණුම්කරු සබැඳි පූරණය කළ නොහැකි විය.",
-    "retry": "නැවත උත්සාහ කරන්න"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

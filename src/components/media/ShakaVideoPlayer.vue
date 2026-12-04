@@ -48,6 +48,116 @@
       </v-btn>
     </div>
 
+    <!-- Floating Google Chromecast button (shown only on Chromium when Cast devices exist) -->
+    <v-btn
+      v-if="showCastButton && !isCasting"
+      :aria-label="$t('Cast.castToDevice')"
+      class="shaka-cast-fab position-absolute"
+      :color="isCastConnecting ? 'primary' : undefined"
+      :icon="isCastConnecting ? 'mdi-cast-connected' : 'mdi-cast'"
+      :loading="isCastConnecting"
+      size="small"
+      :title="$t('Cast.castToDevice')"
+      variant="flat"
+      @click.stop="emit('cast-click')"
+    />
+
+    <!-- Google Chromecast active remote playback overlay -->
+    <div
+      v-if="isCasting"
+      class="shaka-cast-overlay position-absolute w-100 h-100 d-flex flex-column justify-space-between pa-4 pa-sm-6"
+    >
+      <div
+        v-if="poster"
+        class="shaka-cast-backdrop position-absolute"
+        :style="{ backgroundImage: `url(${poster})` }"
+      />
+
+      <!-- Top status header -->
+      <div class="d-flex align-center justify-space-between position-relative" style="z-index: 2;">
+        <div class="d-flex align-center ga-2 text-white">
+          <v-icon color="primary" size="22">mdi-cast-connected</v-icon>
+          <span class="text-body-2 font-weight-medium">
+            {{ $t('Cast.playingOn', { device: castDeviceName || 'Chromecast' }) }}
+          </span>
+        </div>
+        <v-btn
+          color="white"
+          prepend-icon="mdi-cast-off"
+          size="small"
+          variant="tonal"
+          @click="emit('cast-disconnect')"
+        >
+          {{ $t('Cast.disconnect') }}
+        </v-btn>
+      </div>
+
+      <!-- Center artwork/title -->
+      <div class="d-flex flex-column align-center justify-center text-center my-auto px-4 position-relative" style="z-index: 2;">
+        <v-icon class="mb-2" color="primary" size="44">mdi-cast-connected</v-icon>
+        <div v-if="castTitle" class="text-subtitle-1 text-sm-h6 font-weight-bold text-white text-truncate" style="max-width: 90%;">
+          {{ castTitle }}
+        </div>
+      </div>
+
+      <!-- Bottom interactive transport bar -->
+      <div class="position-relative" style="z-index: 2;">
+        <v-slider
+          :aria-label="$t('Cast.playingOn', { device: castDeviceName || 'Chromecast' })"
+          color="primary"
+          hide-details
+          :max="Math.max(castDuration, 1)"
+          :min="0"
+          :model-value="castScrubbing ? castScrubValue : castCurrentTime"
+          thumb-size="14"
+          track-color="rgba(255,255,255,0.28)"
+          track-size="5"
+          @end="onCastSeekEnd"
+          @start="onCastSeekStart"
+          @update:model-value="onCastSeekMove"
+        />
+        <div class="d-flex align-center justify-space-between mt-1 text-white">
+          <div class="d-flex align-center ga-1">
+            <v-btn
+              color="white"
+              density="comfortable"
+              :icon="castIsPaused ? 'mdi-play' : 'mdi-pause'"
+              variant="text"
+              @click="emit('cast-toggle-play')"
+            />
+            <span class="text-caption">
+              {{ formatCastTime(castScrubbing ? castScrubValue : castCurrentTime) }} / {{ formatCastTime(castDuration) }}
+            </span>
+          </div>
+
+          <div class="d-flex align-center ga-1" style="min-width: 130px; max-width: 180px;">
+            <v-btn
+              :aria-label="castIsMuted ? $t('Cast.unmute') : $t('Cast.mute')"
+              color="white"
+              density="comfortable"
+              :icon="castIsMuted || castVolume === 0 ? 'mdi-volume-off' : 'mdi-volume-high'"
+              size="small"
+              variant="text"
+              @click="emit('cast-toggle-mute')"
+            />
+            <v-slider
+              class="flex-grow-1"
+              color="white"
+              hide-details
+              :max="1"
+              :min="0"
+              :model-value="castIsMuted ? 0 : castVolume"
+              :step="0.05"
+              thumb-size="12"
+              track-color="rgba(255,255,255,0.28)"
+              track-size="4"
+              @update:model-value="val => emit('cast-volume', Number(val))"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Error detail dialog (for debugging on mobile) -->
     <v-dialog v-model="showErrorDetail" max-width="500" scrollable>
       <v-card>
@@ -73,6 +183,7 @@
       :crossorigin="crossorigin"
       playsinline
       :poster="poster"
+      x-webkit-airplay="allow"
       @canplay="onCanPlay"
       @ended="onEnded"
       @loadeddata="onLoadedData"
@@ -100,6 +211,28 @@
     autoplay?: boolean
     /** crossorigin attribute for authenticated CDN requests */
     crossorigin?: '' | 'anonymous' | 'use-credentials'
+    /** Expose Shaka's native AirPlay ('remote') control on iOS/iPadOS/macOS Safari only */
+    enableAirPlay?: boolean
+    /** Show Google Chromecast button when Chromium Cast devices are available */
+    showCastButton?: boolean
+    /** True while this entry is actively playing on a Chromecast receiver */
+    isCasting?: boolean
+    /** True while connecting to a Chromecast receiver */
+    isCastConnecting?: boolean
+    /** Friendly name of the connected Chromecast receiver */
+    castDeviceName?: string
+    /** Title displayed on the Chromecast active overlay */
+    castTitle?: string
+    /** Remote Chromecast pause state */
+    castIsPaused?: boolean
+    /** Remote Chromecast current time (seconds) */
+    castCurrentTime?: number
+    /** Remote Chromecast duration (seconds) */
+    castDuration?: number
+    /** Remote Chromecast volume (0..1) */
+    castVolume?: number
+    /** Remote Chromecast mute state */
+    castIsMuted?: boolean
     /** Additional CSS class for the container */
     containerClass?: string
   }
@@ -108,6 +241,17 @@
     poster: undefined,
     autoplay: false,
     crossorigin: 'use-credentials',
+    enableAirPlay: false,
+    showCastButton: false,
+    isCasting: false,
+    isCastConnecting: false,
+    castDeviceName: '',
+    castTitle: '',
+    castIsPaused: false,
+    castCurrentTime: 0,
+    castDuration: 0,
+    castVolume: 1,
+    castIsMuted: false,
     containerClass: 'rounded-0 rounded-md-lg overflow-hidden',
   })
 
@@ -117,6 +261,12 @@
     ended: []
     timeupdate: [currentTime: number, duration: number]
     error: [message: string]
+    'cast-click': []
+    'cast-toggle-play': []
+    'cast-seek': [seconds: number]
+    'cast-volume': [level: number]
+    'cast-toggle-mute': []
+    'cast-disconnect': []
   }>()
 
   const containerRef = ref<HTMLDivElement>()
@@ -125,6 +275,41 @@
   const errorDetail = ref<string>('')
   const showErrorDetail = ref(false)
   const copied = ref(false)
+  const castScrubbing = ref(false)
+  const castScrubValue = ref(0)
+
+  function formatCastTime (seconds: number): string {
+    const safe = Number.isFinite(seconds) && seconds > 0 ? Math.floor(seconds) : 0
+    const hrs = Math.floor(safe / 3600)
+    const mins = Math.floor((safe % 3600) / 60)
+    const secs = safe % 60
+    if (hrs > 0) {
+      return `${hrs}:${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`
+    }
+    return `${mins}:${secs.toString().padStart(2, '0')}`
+  }
+
+  function onCastSeekStart () {
+    castScrubValue.value = props.castCurrentTime
+    castScrubbing.value = true
+  }
+
+  function onCastSeekMove (val: number) {
+    castScrubValue.value = val
+  }
+
+  function onCastSeekEnd () {
+    const target = castScrubValue.value
+    castScrubbing.value = false
+    emit('cast-seek', target)
+  }
+
+  // Pause local <video> immediately whenever Chromecast takes over playback
+  watch(() => props.isCasting, casting => {
+    if (casting && videoRef.value && !videoRef.value.paused) {
+      videoRef.value.pause()
+    }
+  })
   /**
    * True while the player is loading the source or buffering during playback.
    * Used to hide Shaka's big centered play button while the spinner is visible
@@ -329,7 +514,8 @@
         videoRef.value!,
       )
 
-      // Configure UI controls
+      // Configure UI controls (include 'remote' ONLY on Apple AirPlay devices so
+      // Chromium does not render a duplicate generic RemotePlayback button)
       overlay.configure({
         addSeekBar: true,
         controlPanelElements: [
@@ -338,6 +524,7 @@
           'spacer',
           'mute',
           'volume',
+          ...(props.enableAirPlay ? ['remote'] : []),
           'fullscreen',
           'overflow_menu',
         ],
@@ -358,8 +545,8 @@
       // Load the media source (resuming at the last position on retry)
       await player.load(props.src, resumeAt > 0.25 ? resumeAt : undefined)
 
-      // Auto-play immediately after load (YouTube behavior)
-      if (videoRef.value) {
+      // Auto-play immediately after load (unless already casting to TV)
+      if (videoRef.value && !props.isCasting) {
         try {
           await videoRef.value.play()
         } catch {
@@ -461,14 +648,22 @@
   /** Cleanly destroy the Shaka player instance */
   async function destroyPlayer () {
     clearRecoveryTimer()
-    if (uiOverlay) {
-      uiOverlay.destroy()
+    try {
+      if (uiOverlay) {
+        uiOverlay.destroy()
+        uiOverlay = null
+      }
+    } catch {
       uiOverlay = null
     }
     if (player) {
       player.removeEventListener('error', onPlayerError)
       player.removeEventListener('buffering', onBuffering)
-      await player.destroy()
+      try {
+        await player.destroy()
+      } catch {
+        // Ignore teardown errors if the element was mid-AirPlay disconnect
+      }
       player = null
     }
   }
@@ -479,31 +674,41 @@
     seekTo: (time: number) => {
       if (videoRef.value) videoRef.value.currentTime = time
     },
+    /** Read current playback position in seconds */
+    getCurrentTime: () => videoRef.value?.currentTime ?? lastPlaybackTime,
     /** Pause playback */
     pause: () => videoRef.value?.pause(),
     /** Resume playback */
     play: () => videoRef.value?.play(),
   })
 
-  // Watch for src changes — re-initialize player
-  watch(() => props.src, async (newSrc, oldSrc) => {
-    if (newSrc && newSrc !== oldSrc) {
-      lastPlaybackTime = 0
-      recoveryAttempts = 0
-      clearRecoveryTimer()
-      if (player) {
-        try {
-          playerError.value = null
-          await player.load(newSrc)
-        } catch {
-          // If load fails, try full re-init
+  // Watch for src / crossorigin / AirPlay control changes
+  watch(
+    [() => props.src, () => props.crossorigin, () => props.enableAirPlay],
+    async ([newSrc, newCross, newAirPlay], [oldSrc, oldCross, oldAirPlay]) => {
+      if (!newSrc) return
+      if (newCross !== oldCross || newAirPlay !== oldAirPlay) {
+        await initPlayer(newSrc === oldSrc ? lastPlaybackTime : 0)
+        return
+      }
+      if (newSrc !== oldSrc) {
+        lastPlaybackTime = 0
+        recoveryAttempts = 0
+        clearRecoveryTimer()
+        if (player) {
+          try {
+            playerError.value = null
+            await player.load(newSrc)
+          } catch {
+            // If load fails, try full re-init
+            await initPlayer()
+          }
+        } else {
           await initPlayer()
         }
-      } else {
-        await initPlayer()
       }
-    }
-  })
+    },
+  )
 
   onMounted(() => {
     initPlayer()
@@ -672,6 +877,31 @@
     display: block;
     object-fit: contain;
     background: black;
+  }
+
+  .shaka-cast-fab {
+    top: 12px;
+    right: 12px;
+    z-index: 6;
+    background: rgba(16, 19, 26, 0.72) !important;
+    color: #ffffff !important;
+    backdrop-filter: blur(6px);
+  }
+
+  .shaka-cast-overlay {
+    inset: 0;
+    z-index: 8;
+    background: #10131a;
+    overflow: hidden;
+  }
+
+  .shaka-cast-backdrop {
+    inset: 0;
+    background-position: center;
+    background-size: cover;
+    filter: blur(22px) brightness(0.32);
+    transform: scale(1.1);
+    z-index: 1;
   }
 </style>
 

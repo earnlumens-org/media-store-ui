@@ -224,8 +224,27 @@
             <!-- Video Player (Shaka Player) -->
             <ShakaVideoPlayer
               v-if="mediaUrl"
+              ref="playerRef"
+              :cast-current-time="remoteCurrentTime"
+              :cast-device-name="castDeviceName"
+              :cast-duration="remoteDuration || entry.durationSec || 0"
+              :cast-is-muted="remoteIsMuted"
+              :cast-is-paused="remoteIsPaused"
+              :cast-title="entry.title"
+              :cast-volume="remoteVolume"
               :crossorigin="hlsCrossorigin"
+              :enable-air-play="isAirPlayCapable"
+              :is-cast-connecting="isCastConnecting"
+              :is-casting="isCastingThisEntry"
+              :poster="entry.thumbnailUrl"
+              :show-cast-button="isChromecastCapable && (isCastAvailable || isCasting)"
               :src="mediaUrl"
+              @cast-click="onCastButtonClick"
+              @cast-disconnect="stopCasting"
+              @cast-seek="castSeekTo"
+              @cast-toggle-mute="castToggleMute"
+              @cast-toggle-play="castTogglePlayPause"
+              @cast-volume="castSetVolume"
             />
 
             <!-- Video Metadata -->
@@ -455,8 +474,13 @@
   import ReportDialog from '@/components/report/ReportDialog.vue'
   import ResellerButton from '@/components/reseller/ResellerButton.vue'
   import TipDialog from '@/components/checkout/TipDialog.vue'
+  import { useChromecast } from '@/composables/useChromecast'
+  import { useMediaSession } from '@/composables/useMediaSession'
+  import { useRemotePlaybackCapability } from '@/composables/useRemotePlaybackCapability'
+  import { useStreamToken } from '@/composables/useStreamToken'
   import { cdnHlsUrl, cdnMediaUrl } from '@/config/env'
   import { getCreatorRoleI18nKey, getProfileBadgeSrc } from '@/lib/profileBadge'
+  import { showGlobalNotification } from '@/services/globalNotification'
   import { useAuthStore } from '@/stores/auth'
   import { usePurchasesStore } from '@/stores/purchases'
   import { useTenantStore } from '@/stores/tenant'
@@ -471,6 +495,31 @@
   const purchasesStore = usePurchasesStore()
   const authStore = useAuthStore()
   const tenantStore = useTenantStore()
+  const { isAirPlayCapable, isChromecastCapable } = useRemotePlaybackCapability()
+  const { resolveStreamUrls } = useStreamToken()
+  const {
+    isCastAvailable,
+    isCasting,
+    isConnecting: isCastConnecting,
+    deviceName: castDeviceName,
+    castEntryId,
+    remoteIsPaused,
+    remoteCurrentTime,
+    remoteDuration,
+    remoteVolume,
+    remoteIsMuted,
+    startOrManageCast,
+    togglePlayPause: castTogglePlayPause,
+    seekTo: castSeekTo,
+    setVolume: castSetVolume,
+    toggleMute: castToggleMute,
+    stopCasting,
+  } = useChromecast()
+  const playerRef = ref<InstanceType<typeof ShakaVideoPlayer> | null>(null)
+  const airPlayStreamUrl = ref<string | null>(null)
+  const isCastingThisEntry = computed(() =>
+    isChromecastCapable.value && isCasting.value && Boolean(entry.value) && castEntryId.value === entry.value?.id,
+  )
 
   // Route param - cast to handle typed router union
   const entryId = computed(() => {
@@ -534,18 +583,105 @@
       : null,
   )
 
-  // CDN URL for actual media content — HLS when transcoded, raw file fallback
+  // CDN URL for actual media content — on Apple AirPlay devices, feed the
+  // signed /cdn/stream/<token>/... URL upfront so Shaka 5 ManagedMediaSource
+  // registers a cookie-free secondary <source> for Apple TV handoff.
   const mediaUrl = computed(() => {
     if (!entry.value) return undefined
+    if (isAirPlayCapable.value && airPlayStreamUrl.value) {
+      return airPlayStreamUrl.value
+    }
     return entry.value.hlsReady
       ? cdnHlsUrl(entry.value.id)
       : cdnMediaUrl(entry.value.id)
   })
 
-  // All media paths now require credentials (HLS is served through /media/ with auth)
+  // /cdn/stream/<token>/... is credential-less ('anonymous'); /cdn/media/* uses cookies
   const hlsCrossorigin = computed<'' | 'anonymous' | 'use-credentials'>(() =>
-    'use-credentials',
+    isAirPlayCapable.value && airPlayStreamUrl.value ? 'anonymous' : 'use-credentials',
   )
+
+  useMediaSession({
+    metadata: computed(() => entry.value
+      ? {
+        title: entry.value.title,
+        artist: entry.value.authorName,
+        album: tenantStore.displayName,
+        thumbnailUrl: entry.value.thumbnailUrl,
+        thumbnailSrcset: entry.value.thumbnailSrcset,
+      }
+      : null),
+    onPlay: () => {
+      if (isCastingThisEntry.value) {
+        if (remoteIsPaused.value) castTogglePlayPause()
+      } else {
+        void playerRef.value?.play()
+      }
+    },
+    onPause: () => {
+      if (isCastingThisEntry.value) {
+        if (!remoteIsPaused.value) castTogglePlayPause()
+      } else {
+        playerRef.value?.pause()
+      }
+    },
+    onSeekBackward: offset => {
+      if (isCastingThisEntry.value) {
+        castSeekTo(Math.max(0, remoteCurrentTime.value - offset))
+      } else {
+        const cur = playerRef.value?.getCurrentTime() ?? 0
+        playerRef.value?.seekTo(Math.max(0, cur - offset))
+      }
+    },
+    onSeekForward: offset => {
+      if (isCastingThisEntry.value) {
+        castSeekTo(remoteCurrentTime.value + offset)
+      } else {
+        const cur = playerRef.value?.getCurrentTime() ?? 0
+        playerRef.value?.seekTo(cur + offset)
+      }
+    },
+    onSeekTo: sec => {
+      if (isCastingThisEntry.value) {
+        castSeekTo(sec)
+      } else {
+        playerRef.value?.seekTo(sec)
+      }
+    },
+  })
+
+  async function launchCastForEntry (item: PublicEntryModel, startTime: number) {
+    try {
+      playerRef.value?.pause()
+      await startOrManageCast({
+        entryId: item.id,
+        title: item.title,
+        authorName: item.authorName,
+        thumbnailUrl: item.thumbnailUrl,
+        mediaType: 'video',
+        hlsReady: item.hlsReady,
+        startTime,
+        onDisconnectResume: lastTime => {
+          if (lastTime > 0) {
+            playerRef.value?.seekTo(lastTime)
+          }
+        },
+      })
+    } catch (err) {
+      console.error('[WatchPage] Failed to start Chromecast session:', err)
+      showGlobalNotification('Cast.errorLoading')
+    }
+  }
+
+  async function onCastButtonClick () {
+    if (!entry.value) return
+    if (isCastingThisEntry.value) {
+      stopCasting()
+      return
+    }
+    const startAt = playerRef.value?.getCurrentTime() ?? 0
+    await launchCastForEntry(entry.value, startAt)
+  }
 
   // Fetch entry data
   async function fetchEntry () {
@@ -555,6 +691,7 @@
     blocked.value = false
     blockedDisputeId.value = null
     errorMessage.value = ''
+    airPlayStreamUrl.value = null
 
     try {
       const data = await api.entries.getById(entryId.value)
@@ -587,8 +724,32 @@
         return
       }
 
+      if (isAirPlayCapable.value) {
+        try {
+          const stream = await resolveStreamUrls(data.id)
+          airPlayStreamUrl.value = (stream.hlsReady || data.hlsReady)
+            ? stream.hlsUrl
+            : stream.mediaUrl
+        } catch (tokenErr: unknown) {
+          const tokenStatus = tokenErr && typeof tokenErr === 'object' && 'status' in tokenErr
+            ? (tokenErr as { status: number }).status
+            : undefined
+          if (tokenStatus === 451) {
+            blocked.value = true
+            return
+          }
+          // Graceful fallback: local playback still works via cookie-backed /cdn/media/*
+          console.warn('[WatchPage] AirPlay stream token unavailable, falling back to local URL:', tokenErr)
+        }
+      }
+
       entry.value = data
       avatarBroken.value = false
+
+      // Seamless TV handoff when navigating to another video via Recommendations while casting
+      if (isChromecastCapable.value && isCasting.value && castEntryId.value !== data.id) {
+        void launchCastForEntry(data, 0)
+      }
     } catch (error_: unknown) {
       console.error('[WatchPage] Failed to fetch entry:', error_)
 

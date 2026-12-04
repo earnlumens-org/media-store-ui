@@ -1,0 +1,38 @@
+/**
+ * EarnLumens — Google Cast Styled Media Receiver Skin (App ID: 8526E540)
+ * Served from https://earnlumens.org/cast/receiver.css with
+ * Cross-Origin-Resource-Policy: cross-origin and Access-Control-Allow-Origin: *
+ * so the Cast receiver hosted on https://www.gstatic.com can load both this
+ * stylesheet and ./logo.svg.
+ */
+
+.background {
+  background: radial-gradient(circle at 50% 35%, #1A2030 0%, #10131A 70%, #090B10 100%);
+}
+
+.logo {
+  background-image: url('logo.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+.progressBar {
+  background-color: rgb(240, 185, 11);
+}
+
+.splash {
+  background: radial-gradient(circle at 50% 45%, #1A2030 0%, #10131A 75%);
+  background-image: url('logo.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 420px auto;
+}
+
+.watermark {
+  background-image: url('logo.svg');
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: 150px auto;
+  opacity: 0.72;
+}

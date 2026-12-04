@@ -25,8 +25,13 @@
     "fieldAccent": "Aktsentvärv (valikuline)",
     "acceptTerms": "Nõustun frantsiisitingimustega, sealhulgas ülaltoodud komisjonitasuga.",
     "createCta": "Loo minu frantsiis",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Teie frantsiis on aktiivne!",
     "savedOk": "Bränding värskendatud",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Salvestage muudatused",
     "brandingTitle": "Poe bränding",
     "previewTitle": "Eelvaade",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "See turg ei paku frantsiise.",
       "franchises_paused": "Uute frantsiisidega registreerumine on praegu peatatud.",
       "user_banned": "Sellel turul ei saa te frantsiisi luua.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Valige poe aadress.",
       "slug_format": "Kasutage 3–30 väiketähte, numbreid või sidekriipse.",
       "slug_taken": "See poe aadress on juba hõivatud.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "See rahakott ei ole veel Stellar võrgus aktiivne. Selle aktiveerimiseks saatke sellele aadressile vähemalt 1 XLM."
     }
   },
+  "Reseller": {
+    "title": "Teeni Lumens",
+    "cta": "TEENI LUMENS",
+    "intro": "Jaga seda sisu oma publikuga ja teeni vahendustasu iga kord, kui keegi sinu lingi kaudu ostab.",
+    "yourCommission": "Sinu vahendustasu",
+    "commissionOrientative": "See määr on soovituslik. Sinu tegelik vahendustasu arvutatakse iga müügi hetkel. Praegune väärtus kuvatakse alati jaotises Konto → Edasimüüjad.",
+    "payoutWallet": "Väljamakse rahakott",
+    "walletHint": "Stellari rahakott, kuhu sinu vahendustasu saadetakse. See peab olema aktiivne konto.",
+    "walletLabel": "Stellari avalik võti",
+    "connectWallet": "Ühenda rahakott",
+    "walletVerified": "Rahakott kinnitatud — aktiivne Stellari võrgus.",
+    "walletNotActivated": "See rahakott pole veel Stellari võrgus aktiivne. Saada sellele aadressile vähemalt 1 XLM, et see aktiveerida, ja proovi siis uuesti.",
+    "generateLink": "Loo link",
+    "linkReady": "Sinu edasimüüja link on valmis. Jaga seda kõikjal.",
+    "manageHint": "Kõiki oma edasimüüja linke leiad ja haldad igal ajal jaotises Konto → Edasimüüjad.",
+    "ownContent": "Sa ei saa luua edasimüüja linki oma sisule.",
+    "disabledForContent": "Looja on selle sisu edasimüügi keelanud, seega linki ei saa praegu luua.",
+    "errors": {
+      "loadFailed": "Edasimüüja andmeid ei õnnestunud laadida. Proovi uuesti.",
+      "connectFailed": "Sinu rahakotti ei õnnestunud ühendada. Proovi uuesti.",
+      "copyFailed": "Linki ei õnnestunud kopeerida. Kopeeri see käsitsi.",
+      "generic": "Midagi läks valesti. Proovi uuesti.",
+      "verifyFailed": "Rahakotti ei õnnestunud Stellari võrgus kinnitada. Proovi uuesti.",
+      "wallet_format": "Sisesta kehtiv Stellari avalik võti (algab tähega G).",
+      "wallet_not_activated": "See rahakott pole veel Stellari võrgus aktiivne. Saada sellele aadressile vähemalt 1 XLM, et see aktiveerida.",
+      "entry_not_found": "Seda sisu enam pole.",
+      "entry_not_resellable": "Seda sisu ei saa edasi müüa.",
+      "own_content": "Sa ei saa luua edasimüüja linki oma sisule.",
+      "not_found": "Edasimüüja linki ei leitud.",
+      "forbidden": "Jätkamiseks logi sisse."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Minu edasimüüja lingid",
+    "subtitle": "Sisu, mida sa edasi müüd. Jaga neid linke, et teenida iga müügi pealt vahendustasu.",
+    "empty": "Sul pole veel ühtegi edasimüüja linki.",
+    "emptyHint": "Ava mis tahes tasuline sisu ja puuduta „TEENI LUMENS“, et luua oma esimene link.",
+    "loginRequired": "Logi sisse, et näha oma edasimüüja linke.",
+    "commission": "Vahendustasu",
+    "payoutWallet": "Väljamakse rahakott",
+    "changeWallet": "Vaheta rahakott",
+    "useConnected": "Kasuta ühendatud rahakotti",
+    "saveWallet": "Salvesta",
+    "cancel": "Tühista",
+    "copyLink": "Kopeeri link",
+    "linkCopied": "Link kopeeritud",
+    "walletUpdated": "Väljamakse rahakott uuendatud",
+    "resaleDisabled": "Edasimüük keelatud",
+    "resaleDisabledHint": "Looja keelas selle sisu edasimüügi. Link avab endiselt sisu, kuid uued müügid ei teeni vahendustasu.",
+    "openContent": "Ava sisu",
+    "loadError": "Sinu edasimüüja linke ei õnnestunud laadida.",
+    "retry": "Proovi uuesti"
+  },
   "TenantNotFound": {
     "title": "Seda üürnikku pole olemas",
     "body": "Alamdomeen, kuhu proovite jõuda, ei vasta ühelegi EarnLumens aktiivsele turule.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Minge saidile resultlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens kasutab 3-löögisüsteemi, mis on inspireeritud suurimatest videoplatvormidest. Inimese moderaator vaatab iga rikkumise enne rikkumist üle.",
@@ -129,6 +222,10 @@
     "includeMulti": "Kaasake keelevaba sisu",
     "includeMultiHint": "Sisu, kus puudub domineeriv keel: instrumentaalmuusika, abstraktsed pildid/kunst või materjal, mis segab mitut keelt ligikaudu ühtlaselt. Soovitatav.",
     "warnEmpty": "Kui keeli pole valitud ja keelevaba sisu keelatud, oleks teie voog tühi. Valige vähemalt üks keel või lubage keelevaba sisu.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} keeled",
     "gridChipTooltip": "See ruudustik filtreeritakse sisu keele järgi. Klõpsake muutmiseks.",
     "emptyByLanguageTitle": "Teie keeltes pole sisu",
@@ -148,6 +245,8 @@
     "themes": "Teemad",
     "close": "Sule",
     "cancel": "Tühista",
+    "copy": "Kopeeri",
+    "copied": "Kopeeritud",
     "pleaseWait": "Palun oodake",
     "operationFailedPleaseTryAgain": "Toiming ebaõnnestus. Palun proovi uuesti",
     "save": "Salvesta",
@@ -229,6 +328,8 @@
     "titleAZ": "Pealkiri A-Z",
     "noItemsMatchFilters": "Ükski üksus ei vasta teie filtritele",
     "collectionEmpty": "See kogu on tühi",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Selge filtrid",
     "aboutThisCollection": "Selle kollektsiooni kohta",
     "total": "kokku",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Lemmikutest eemaldatud",
     "linkCopied": "Link on lõikelauale kopeeritud",
     "tooManyRequests": "Liiga palju taotlusi. Palun oodake veidi ja proovige uuesti.",
-    "copy": "Kopeeri",
-    "copied": "Kopeeritud",
     "installBannerTitle": "Installi {name}",
     "installBannerSubtitle": "Sisene ühe puudutusega",
-    "installBannerCta": "Installi"
+    "installBannerCta": "Installi",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Teema valija",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Põhiüürniku ja tulevaste eksemplaride sisu avaldamise reeglid",
     "myFranchise": "Minu frantsiis",
     "myFranchiseHint": "Avage ja hallake selle turu all oma poe esikülg",
+    "myResellerLinks": "Edasimüüjad",
+    "myResellerLinksHint": "Halda sisu, mida edasi müüd, ja oma vahendustasu linke",
     "badgeSection": "Sinine mandaat",
     "badgeActive": "Teie sinine mandaat on aktiivne",
     "badgeType": "Mandaadi tüüp",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Aegumist pole",
     "badgeNone": "Teil pole veel aktiivset sinist mandaati",
     "badgeNoneHint": "Aktiveerige oma sinine mandaat, et taotleda rentniku loomist ja juurdepääsu täiustatud tööriistadele.",
-    "badgeGetAccess": "Aktiveerige sinine mandaat",
-    "myResellerLinks": "Edasimüüjad",
-    "myResellerLinksHint": "Halda sisu, mida edasi müüd, ja oma vahendustasu linke"
+    "badgeGetAccess": "Aktiveerige sinine mandaat"
   },
   "AppBar": {
     "home": "Kodu",
@@ -604,6 +705,17 @@
       "goToWallet": "Avage Wallet",
       "addAnother": "Lisage veel üks rahakott"
     },
+    "reseller": {
+      "title": "Edasimüüjad",
+      "hint": "Luba teistel jagada sinu sisu ja teenida iga müügi pealt vahendustasu, mis võetakse sinu osast.",
+      "commissionLabel": "Edasimüüja vahendustasu",
+      "commissionHint": "5% kuni 20% koguhinnast. Vaikimisi 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Laadi üles",
       "uploading": "Üleslaadimine...",
@@ -657,12 +769,6 @@
       "title": "Üleslaadimine lõpetatud!",
       "draftMessage": "Teie {type} on salvestatud mustandina. Saate seda igal ajal muuta või esitada saidil Creator Studio.",
       "reviewMessage": "Teie {type} on ülevaatamiseks esitatud. Teid teavitatakse, kui see on heaks kiidetud."
-    },
-    "reseller": {
-      "title": "Edasimüüjad",
-      "hint": "Luba teistel jagada sinu sisu ja teenida iga müügi pealt vahendustasu, mis võetakse sinu osast.",
-      "commissionLabel": "Edasimüüja vahendustasu",
-      "commissionHint": "5% kuni 20% koguhinnast. Vaikimisi 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Proovi uuesti",
     "walletNotActivated": "Teie rahakott ei ole veel Stellar võrgus aktiivne. Saatke vähemalt 1 XLM, et see enne ostu sooritamist aktiveerida.",
     "contentWalletInactive": "Seda sisu ei saa praegu osta: üks selle väljamaksete rahakott ei ole enam Stellar võrgus aktiivne. Proovige hiljem uuesti.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Avage Wallet",
     "paymentInProgress": "Teie eelmist makset kinnitatakse endiselt Stellar võrgus. Palun oodake mõni minut ja proovige uuesti.",
     "walletAccountMismatch": "Rahakott on allkirjastatud erineva kontoga kui valitud. Lülituge oma rahakotis valitud kontole ja proovige uuesti.",
     "walletReconnectRequired": "Teie rahakoti seanss on aegunud või pole saadaval. Ühendage oma rahakott uuesti ja proovige uuesti.",
     "franchiseSelfPurchase": "Frantsiisiomanikud ei saa oma frantsiisi kaudu osta. Ostke selle asemel peapoest.",
     "confirmingPayment": "Kinnitame sinu makset Stellar võrgus… See võtab tavaliselt mõne sekundi.",
-    "paymentConfirmTimeout": "Me ei saanud teie makset veel kinnitada. Kui see õnnestus, avaneb teie sisu mõne minuti jooksul automaatselt."
+    "paymentConfirmTimeout": "Me ei saanud teie makset veel kinnitada. Kui see õnnestus, avaneb teie sisu mõne minuti jooksul automaatselt.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Lemmikuid veel pole",
@@ -830,16 +940,20 @@
       "delete": "Kustuta",
       "restoreDeleted": "Taasta",
       "submitReview": "Esitage ülevaatamiseks",
+      "resellerSettings": "Edasimüüja sätted",
       "publish": "Avalda",
       "publishSubtitle": "Tehke see oma profiilil nähtavaks",
       "transcodingDisabled": "Saadaval, kui ümberkodeerimine on lõppenud",
       "transcodingError": "Video ümberkodeerimise ajal ei saa redigeerida ega avaldada. Proovige uuesti, kui see on lõppenud.",
       "viewFeedback": "Vaata tagasilükkamise põhjust",
       "publishSuccess": "Kande avaldamine õnnestus",
-      "publishError": "Kirje avaldamine ebaõnnestus. Palun proovi uuesti.",
-      "resellerSettings": "Edasimüüja sätted"
+      "publishError": "Kirje avaldamine ebaõnnestus. Palun proovi uuesti."
     },
     "approvedHint": "Kinnitatud · avaldamiseks valmis (pole veel nähtav)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Redigeeri kirjet",
     "editSuccess": "Kirje värskendamine õnnestus",
     "editError": "Kirje värskendamine ebaõnnestus. Palun proovi uuesti.",
@@ -1056,6 +1170,64 @@
       "views": "Enim vaadatud"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Saada vihje",
     "heading": "Toetage loojat",
@@ -1074,57 +1246,15 @@
     "done": "Valmis",
     "processing": "Sinu jootraha saatmine…"
   },
-  "Reseller": {
-    "title": "Teeni Lumens",
-    "cta": "TEENI LUMENS",
-    "intro": "Jaga seda sisu oma publikuga ja teeni vahendustasu iga kord, kui keegi sinu lingi kaudu ostab.",
-    "yourCommission": "Sinu vahendustasu",
-    "commissionOrientative": "See määr on soovituslik. Sinu tegelik vahendustasu arvutatakse iga müügi hetkel. Praegune väärtus kuvatakse alati jaotises Konto → Edasimüüjad.",
-    "payoutWallet": "Väljamakse rahakott",
-    "walletHint": "Stellari rahakott, kuhu sinu vahendustasu saadetakse. See peab olema aktiivne konto.",
-    "walletLabel": "Stellari avalik võti",
-    "connectWallet": "Ühenda rahakott",
-    "walletVerified": "Rahakott kinnitatud — aktiivne Stellari võrgus.",
-    "walletNotActivated": "See rahakott pole veel Stellari võrgus aktiivne. Saada sellele aadressile vähemalt 1 XLM, et see aktiveerida, ja proovi siis uuesti.",
-    "generateLink": "Loo link",
-    "linkReady": "Sinu edasimüüja link on valmis. Jaga seda kõikjal.",
-    "manageHint": "Kõiki oma edasimüüja linke leiad ja haldad igal ajal jaotises Konto → Edasimüüjad.",
-    "ownContent": "Sa ei saa luua edasimüüja linki oma sisule.",
-    "disabledForContent": "Looja on selle sisu edasimüügi keelanud, seega linki ei saa praegu luua.",
-    "errors": {
-      "loadFailed": "Edasimüüja andmeid ei õnnestunud laadida. Proovi uuesti.",
-      "connectFailed": "Sinu rahakotti ei õnnestunud ühendada. Proovi uuesti.",
-      "copyFailed": "Linki ei õnnestunud kopeerida. Kopeeri see käsitsi.",
-      "generic": "Midagi läks valesti. Proovi uuesti.",
-      "verifyFailed": "Rahakotti ei õnnestunud Stellari võrgus kinnitada. Proovi uuesti.",
-      "wallet_format": "Sisesta kehtiv Stellari avalik võti (algab tähega G).",
-      "wallet_not_activated": "See rahakott pole veel Stellari võrgus aktiivne. Saada sellele aadressile vähemalt 1 XLM, et see aktiveerida.",
-      "entry_not_found": "Seda sisu enam pole.",
-      "entry_not_resellable": "Seda sisu ei saa edasi müüa.",
-      "own_content": "Sa ei saa luua edasimüüja linki oma sisule.",
-      "not_found": "Edasimüüja linki ei leitud.",
-      "forbidden": "Jätkamiseks logi sisse."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Minu edasimüüja lingid",
-    "subtitle": "Sisu, mida sa edasi müüd. Jaga neid linke, et teenida iga müügi pealt vahendustasu.",
-    "empty": "Sul pole veel ühtegi edasimüüja linki.",
-    "emptyHint": "Ava mis tahes tasuline sisu ja puuduta „TEENI LUMENS“, et luua oma esimene link.",
-    "loginRequired": "Logi sisse, et näha oma edasimüüja linke.",
-    "commission": "Vahendustasu",
-    "payoutWallet": "Väljamakse rahakott",
-    "changeWallet": "Vaheta rahakott",
-    "useConnected": "Kasuta ühendatud rahakotti",
-    "saveWallet": "Salvesta",
-    "cancel": "Tühista",
-    "copyLink": "Kopeeri link",
-    "linkCopied": "Link kopeeritud",
-    "walletUpdated": "Väljamakse rahakott uuendatud",
-    "resaleDisabled": "Edasimüük keelatud",
-    "resaleDisabledHint": "Looja keelas selle sisu edasimüügi. Link avab endiselt sisu, kuid uued müügid ei teeni vahendustasu.",
-    "openContent": "Ava sisu",
-    "loadError": "Sinu edasimüüja linke ei õnnestunud laadida.",
-    "retry": "Proovi uuesti"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

@@ -25,8 +25,13 @@
     "fieldAccent": "Barva zvýraznění (volitelné)",
     "acceptTerms": "Souhlasím s podmínkami franšízy, včetně výše uvedené provize.",
     "createCta": "Vytvořte moji franšízu",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Vaše franšíza je aktivní!",
     "savedOk": "Branding aktualizován",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Uložit změny",
     "brandingTitle": "Značka výlohy",
     "previewTitle": "Náhled",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Tento trh nenabízí franšízy.",
       "franchises_paused": "Registrace nových franšíz jsou právě pozastaveny.",
       "user_banned": "Na tomto trhu nemůžete vytvořit franšízu.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Vyberte adresu prodejny.",
       "slug_format": "Použijte 3–30 malých písmen, číslic nebo pomlček.",
       "slug_taken": "Tato adresa obchodu je již obsazena.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Tato peněženka zatím není aktivní v síti Stellar. Chcete-li ji aktivovat, zašlete na tuto adresu alespoň 1 XLM."
     }
   },
+  "Reseller": {
+    "title": "Vydělávejte Lumens",
+    "cta": "VYDĚLÁVEJTE LUMENS",
+    "intro": "Sdílejte tento obsah se svým publikem a získejte provizi pokaždé, když někdo nakoupí přes váš odkaz.",
+    "yourCommission": "Vaše provize",
+    "commissionOrientative": "Tato sazba je orientační. Vaše skutečná provize se počítá v okamžiku každého prodeje. Aktuální hodnota se vždy zobrazuje v Účet → Prodejci.",
+    "payoutWallet": "Výplatní peněženka",
+    "walletHint": "Peněženka Stellar, na kterou bude odeslána vaše provize. Musí to být aktivní účet.",
+    "walletLabel": "Veřejný klíč Stellar",
+    "connectWallet": "Připojit peněženku",
+    "walletVerified": "Peněženka ověřena — aktivní v síti Stellar.",
+    "walletNotActivated": "Tato peněženka zatím není v síti Stellar aktivní. Pošlete na tuto adresu alespoň 1 XLM pro její aktivaci a zkuste to znovu.",
+    "generateLink": "Vygenerovat odkaz",
+    "linkReady": "Váš prodejní odkaz je připraven. Sdílejte ho kdekoli.",
+    "manageHint": "Všechny své prodejní odkazy najdete a spravujete kdykoli v Účet → Prodejci.",
+    "ownContent": "Pro vlastní obsah nemůžete vytvořit prodejní odkaz.",
+    "disabledForContent": "Autor zakázal další prodej tohoto obsahu, takže odkaz nelze nyní vygenerovat.",
+    "errors": {
+      "loadFailed": "Nepodařilo se načíst údaje prodejce. Zkuste to znovu.",
+      "connectFailed": "Nepodařilo se připojit vaši peněženku. Zkuste to znovu.",
+      "copyFailed": "Nepodařilo se zkopírovat odkaz. Zkopírujte ho ručně.",
+      "generic": "Něco se pokazilo. Zkuste to znovu.",
+      "verifyFailed": "Nepodařilo se ověřit peněženku v síti Stellar. Zkuste to znovu.",
+      "wallet_format": "Zadejte platný veřejný klíč Stellar (začíná písmenem G).",
+      "wallet_not_activated": "Tato peněženka zatím není v síti Stellar aktivní. Pošlete na tuto adresu alespoň 1 XLM pro její aktivaci.",
+      "entry_not_found": "Tento obsah již neexistuje.",
+      "entry_not_resellable": "Tento obsah nelze dále prodat.",
+      "own_content": "Pro vlastní obsah nemůžete vytvořit prodejní odkaz.",
+      "not_found": "Prodejní odkaz nebyl nalezen.",
+      "forbidden": "Pokračujte přihlášením."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Moje prodejní odkazy",
+    "subtitle": "Obsah, který dále prodáváte. Sdílejte tyto odkazy a získejte provizi z každého prodeje.",
+    "empty": "Zatím nemáte žádné prodejní odkazy.",
+    "emptyHint": "Otevřete jakýkoli placený obsah a klepněte na „VYDĚLÁVEJTE LUMENS“ pro vytvoření prvního odkazu.",
+    "loginRequired": "Přihlaste se pro zobrazení svých prodejních odkazů.",
+    "commission": "Provize",
+    "payoutWallet": "Výplatní peněženka",
+    "changeWallet": "Změnit peněženku",
+    "useConnected": "Použít připojenou peněženku",
+    "saveWallet": "Uložit",
+    "cancel": "Zrušit",
+    "copyLink": "Kopírovat odkaz",
+    "linkCopied": "Odkaz zkopírován",
+    "walletUpdated": "Výplatní peněženka aktualizována",
+    "resaleDisabled": "Další prodej zakázán",
+    "resaleDisabledHint": "Autor zakázal další prodej tohoto obsahu. Odkaz obsah stále otevírá, ale nové prodeje nepřinesou provizi.",
+    "openContent": "Otevřít obsah",
+    "loadError": "Nepodařilo se načíst vaše prodejní odkazy.",
+    "retry": "Zkusit znovu"
+  },
   "TenantNotFound": {
     "title": "Tento nájemce neexistuje",
     "body": "Subdoména, kterou se snažíte dostat, neodpovídá žádnému aktivnímu trhu na EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Přejděte na stránku earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens využívá 3-strike systém inspirovaný největšími video platformami. Každé porušení je posouzeno lidským moderátorem před zaznamenáním stávky.",
@@ -129,6 +222,10 @@
     "includeMulti": "Zahrňte obsah bez jazyků",
     "includeMultiHint": "Obsah bez dominantního jazyka: instrumentální hudba, abstraktní obrázky/umění nebo materiál, který zhruba rovnoměrně mísí několik jazyků. Doporučeno.",
     "warnEmpty": "Bez vybraných jazyků a deaktivovaného obsahu bez jazyků by byl váš zdroj prázdný. Vyberte alespoň jeden jazyk nebo povolte obsah bez jazyků.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "Jazyk {n}",
     "gridChipTooltip": "Tato mřížka je filtrována podle jazyka obsahu. Klikněte pro změnu.",
     "emptyByLanguageTitle": "Žádný obsah ve vašich jazycích",
@@ -148,6 +245,8 @@
     "themes": "Témata",
     "close": "Blízko",
     "cancel": "Zrušit",
+    "copy": "Kopírovat",
+    "copied": "Zkopírováno",
     "pleaseWait": "Čekejte prosím",
     "operationFailedPleaseTryAgain": "Operace se nezdařila. Zkuste to prosím znovu",
     "save": "Uložit",
@@ -229,6 +328,8 @@
     "titleAZ": "Titul A-Z",
     "noItemsMatchFilters": "Vašim filtrům neodpovídají žádné položky",
     "collectionEmpty": "Tato sbírka je prázdná",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Vymazat filtry",
     "aboutThisCollection": "O této sbírce",
     "total": "celkový",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Odebráno z oblíbených",
     "linkCopied": "Odkaz zkopírován do schránky",
     "tooManyRequests": "Příliš mnoho požadavků. Chvíli počkejte a zkuste to znovu.",
-    "copy": "Kopírovat",
-    "copied": "Zkopírováno",
     "installBannerTitle": "Nainstalujte si {name}",
     "installBannerSubtitle": "Vstupte jedním klepnutím",
-    "installBannerCta": "Instalovat"
+    "installBannerCta": "Instalovat",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Výběr motivu",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Pravidla pro publikování obsahu v hlavním tenantovi a budoucích instancích",
     "myFranchise": "Moje franšíza",
     "myFranchiseHint": "Otevřete a spravujte svůj vlastní obchod na tomto tržišti",
+    "myResellerLinks": "Prodejci",
+    "myResellerLinksHint": "Spravujte obsah, který dále prodáváte, a své provizní odkazy",
     "badgeSection": "Modré pověření",
     "badgeActive": "Vaše modré přihlašovací údaje jsou aktivní",
     "badgeType": "Typ pověření",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Žádná expirace",
     "badgeNone": "Ještě nemáte aktivní modré přihlašovací údaje",
     "badgeNoneHint": "Aktivujte své modré pověření, abyste mohli požádat o vytvoření tenanta a získat přístup k pokročilým nástrojům.",
-    "badgeGetAccess": "Aktivujte modré pověření",
-    "myResellerLinks": "Prodejci",
-    "myResellerLinksHint": "Spravujte obsah, který dále prodáváte, a své provizní odkazy"
+    "badgeGetAccess": "Aktivujte modré pověření"
   },
   "AppBar": {
     "home": "Domov",
@@ -604,6 +705,17 @@
       "goToWallet": "Přejděte do Peněženky",
       "addAnother": "Přidejte další peněženku"
     },
+    "reseller": {
+      "title": "Prodejci",
+      "hint": "Umožněte ostatním sdílet váš obsah a získat provizi z každého prodeje, která se strhne z vašeho podílu.",
+      "commissionLabel": "Provize prodejce",
+      "commissionHint": "Mezi 5 % a 20 % z celkové ceny. Výchozí 10 %."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Nahrát",
       "uploading": "Nahrávání...",
@@ -657,12 +769,6 @@
       "title": "Nahrávání dokončeno!",
       "draftMessage": "Váš {type} byl uložen jako koncept. Můžete jej kdykoli upravit nebo odeslat z Creator Studio.",
       "reviewMessage": "Váš {type} byl odeslán ke kontrole. Po schválení budete informováni."
-    },
-    "reseller": {
-      "title": "Prodejci",
-      "hint": "Umožněte ostatním sdílet váš obsah a získat provizi z každého prodeje, která se strhne z vašeho podílu.",
-      "commissionLabel": "Provize prodejce",
-      "commissionHint": "Mezi 5 % a 20 % z celkové ceny. Výchozí 10 %."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Zkuste to znovu",
     "walletNotActivated": "Vaše peněženka ještě není aktivní v síti Stellar. Před nákupem odešlete alespoň 1 XLM, abyste jej aktivovali.",
     "contentWalletInactive": "Tento obsah nyní nelze zakoupit: jedna z jeho výplatních peněženek již není aktivní v síti Stellar. Zkuste to znovu později.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Přejděte do Peněženky",
     "paymentInProgress": "Vaše předchozí platba se stále potvrzuje v síti Stellar. Počkejte prosím několik minut a zkuste to znovu.",
     "walletAccountMismatch": "Peněženka byla podepsána jiným účtem, než je ten, který jste vybrali. Přepněte na vybraný účet v peněžence a zkuste to znovu.",
     "walletReconnectRequired": "Vaše relace peněženky vypršela nebo je nedostupná. Znovu připojte peněženku a zkuste to znovu.",
     "franchiseSelfPurchase": "Majitelé franšízy nemohou nakupovat prostřednictvím vlastní franšízy. Nakupujte místo toho v hlavním obchodě.",
     "confirmingPayment": "Potvrzení platby v síti Stellar... Obvykle to trvá několik sekund.",
-    "paymentConfirmTimeout": "Vaši platbu jsme zatím nemohli potvrdit. Pokud to prošlo, váš obsah se automaticky odemkne během několika minut."
+    "paymentConfirmTimeout": "Vaši platbu jsme zatím nemohli potvrdit. Pokud to prošlo, váš obsah se automaticky odemkne během několika minut.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Zatím žádné oblíbené",
@@ -830,16 +940,20 @@
       "delete": "Vymazat",
       "restoreDeleted": "Obnovit",
       "submitReview": "Odeslat ke kontrole",
+      "resellerSettings": "Nastavení prodejců",
       "publish": "Publikovat",
       "publishSubtitle": "Zviditelněte to na svém profilu",
       "transcodingDisabled": "Dostupné po dokončení překódování",
       "transcodingError": "Během překódování videa nelze upravovat ani publikovat. Zkuste to znovu, až to skončí.",
       "viewFeedback": "Zobrazit důvod odmítnutí",
       "publishSuccess": "Příspěvek byl úspěšně publikován",
-      "publishError": "Publikování záznamu se nezdařilo. Zkuste to prosím znovu.",
-      "resellerSettings": "Nastavení prodejců"
+      "publishError": "Publikování záznamu se nezdařilo. Zkuste to prosím znovu."
     },
     "approvedHint": "Schváleno · připraveno k publikování (zatím není viditelné)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Upravit záznam",
     "editSuccess": "Záznam byl úspěšně aktualizován",
     "editError": "Aktualizace záznamu se nezdařila. Zkuste to prosím znovu.",
@@ -1056,6 +1170,64 @@
       "views": "Nejsledovanější"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Pošlete tip",
     "heading": "Podpořte tvůrce",
@@ -1074,57 +1246,15 @@
     "done": "Hotovo",
     "processing": "Odesílání tipu…"
   },
-  "Reseller": {
-    "title": "Vydělávejte Lumens",
-    "cta": "VYDĚLÁVEJTE LUMENS",
-    "intro": "Sdílejte tento obsah se svým publikem a získejte provizi pokaždé, když někdo nakoupí přes váš odkaz.",
-    "yourCommission": "Vaše provize",
-    "commissionOrientative": "Tato sazba je orientační. Vaše skutečná provize se počítá v okamžiku každého prodeje. Aktuální hodnota se vždy zobrazuje v Účet → Prodejci.",
-    "payoutWallet": "Výplatní peněženka",
-    "walletHint": "Peněženka Stellar, na kterou bude odeslána vaše provize. Musí to být aktivní účet.",
-    "walletLabel": "Veřejný klíč Stellar",
-    "connectWallet": "Připojit peněženku",
-    "walletVerified": "Peněženka ověřena — aktivní v síti Stellar.",
-    "walletNotActivated": "Tato peněženka zatím není v síti Stellar aktivní. Pošlete na tuto adresu alespoň 1 XLM pro její aktivaci a zkuste to znovu.",
-    "generateLink": "Vygenerovat odkaz",
-    "linkReady": "Váš prodejní odkaz je připraven. Sdílejte ho kdekoli.",
-    "manageHint": "Všechny své prodejní odkazy najdete a spravujete kdykoli v Účet → Prodejci.",
-    "ownContent": "Pro vlastní obsah nemůžete vytvořit prodejní odkaz.",
-    "disabledForContent": "Autor zakázal další prodej tohoto obsahu, takže odkaz nelze nyní vygenerovat.",
-    "errors": {
-      "loadFailed": "Nepodařilo se načíst údaje prodejce. Zkuste to znovu.",
-      "connectFailed": "Nepodařilo se připojit vaši peněženku. Zkuste to znovu.",
-      "copyFailed": "Nepodařilo se zkopírovat odkaz. Zkopírujte ho ručně.",
-      "generic": "Něco se pokazilo. Zkuste to znovu.",
-      "verifyFailed": "Nepodařilo se ověřit peněženku v síti Stellar. Zkuste to znovu.",
-      "wallet_format": "Zadejte platný veřejný klíč Stellar (začíná písmenem G).",
-      "wallet_not_activated": "Tato peněženka zatím není v síti Stellar aktivní. Pošlete na tuto adresu alespoň 1 XLM pro její aktivaci.",
-      "entry_not_found": "Tento obsah již neexistuje.",
-      "entry_not_resellable": "Tento obsah nelze dále prodat.",
-      "own_content": "Pro vlastní obsah nemůžete vytvořit prodejní odkaz.",
-      "not_found": "Prodejní odkaz nebyl nalezen.",
-      "forbidden": "Pokračujte přihlášením."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Moje prodejní odkazy",
-    "subtitle": "Obsah, který dále prodáváte. Sdílejte tyto odkazy a získejte provizi z každého prodeje.",
-    "empty": "Zatím nemáte žádné prodejní odkazy.",
-    "emptyHint": "Otevřete jakýkoli placený obsah a klepněte na „VYDĚLÁVEJTE LUMENS“ pro vytvoření prvního odkazu.",
-    "loginRequired": "Přihlaste se pro zobrazení svých prodejních odkazů.",
-    "commission": "Provize",
-    "payoutWallet": "Výplatní peněženka",
-    "changeWallet": "Změnit peněženku",
-    "useConnected": "Použít připojenou peněženku",
-    "saveWallet": "Uložit",
-    "cancel": "Zrušit",
-    "copyLink": "Kopírovat odkaz",
-    "linkCopied": "Odkaz zkopírován",
-    "walletUpdated": "Výplatní peněženka aktualizována",
-    "resaleDisabled": "Další prodej zakázán",
-    "resaleDisabledHint": "Autor zakázal další prodej tohoto obsahu. Odkaz obsah stále otevírá, ale nové prodeje nepřinesou provizi.",
-    "openContent": "Otevřít obsah",
-    "loadError": "Nepodařilo se načíst vaše prodejní odkazy.",
-    "retry": "Zkusit znovu"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

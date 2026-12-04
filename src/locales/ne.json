@@ -25,8 +25,13 @@
     "fieldAccent": "एक्सेन्ट रङ (वैकल्पिक)",
     "acceptTerms": "माथि देखाइएको कमिसन सहित म फ्रान्चाइज सर्तहरू स्वीकार गर्छु।",
     "createCta": "मेरो फ्रान्चाइज सिर्जना गर्नुहोस्",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "तपाईंको फ्रान्चाइज लाइभ भयो!",
     "savedOk": "ब्रान्डिङ अद्यावधिक गरियो",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "परिवर्तनहरू सुरक्षित गर्नुहोस्",
     "brandingTitle": "स्टोरफ्रन्ट ब्रान्डिङ",
     "previewTitle": "पूर्वावलोकन",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "यो मार्केटप्लेसले फ्रान्चाइज प्रदान गर्दैन।",
       "franchises_paused": "नयाँ फ्रान्चाइज दर्ता अहिले रोकिएका छन्।",
       "user_banned": "तपाईंले यो मार्केटप्लेसमा फ्रान्चाइज सिर्जना गर्न सक्नुहुन्न।",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "एउटा स्टोरफ्रन्ट ठेगाना छान्नुहोस्।",
       "slug_format": "३–३० साना अक्षर, अंक वा ह्यान्फनहरू प्रयोग गर्नुहोस्।",
       "slug_taken": "त्यो स्टोरफ्रन्ट ठेगाना पहिले नै लिइसकिएको छ।",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "यो वालेट अझै Stellar नेटवर्कमा सक्रिय छैन। यसलाई सक्रिय गर्न यो ठेगानामा कम्तीमा १ XLM पठाउनुहोस्।"
     }
   },
+  "Reseller": {
+    "title": "Lumens कमाउनुहोस्",
+    "cta": "LUMENS कमाउनुहोस्",
+    "intro": "यो सामग्री आफ्ना दर्शकहरूसँग साझा गर्नुहोस् र कसैले तपाईंको लिङ्कमार्फत किन्दा प्रत्येक पटक कमिसन कमाउनुहोस्।",
+    "yourCommission": "तपाईंको कमिसन",
+    "commissionOrientative": "यो दर सांकेतिक हो। तपाईंको वास्तविक कमिसन प्रत्येक बिक्रीको समयमा गणना गरिन्छ। हालको मान सधैं खाता → पुनर्विक्रेताहरू मा देखाइन्छ।",
+    "payoutWallet": "भुक्तानी वालेट",
+    "walletHint": "तपाईंको कमिसन पठाइने Stellar वालेट। यो सक्रिय खाता हुनुपर्छ।",
+    "walletLabel": "Stellar सार्वजनिक कुञ्जी",
+    "connectWallet": "वालेट जडान गर्नुहोस्",
+    "walletVerified": "वालेट प्रमाणित — Stellar नेटवर्कमा सक्रिय।",
+    "walletNotActivated": "यो वालेट अझै Stellar नेटवर्कमा सक्रिय छैन। यसलाई सक्रिय गर्न यो ठेगानामा कम्तीमा 1 XLM पठाउनुहोस्, त्यसपछि फेरि प्रयास गर्नुहोस्।",
+    "generateLink": "लिङ्क सिर्जना गर्नुहोस्",
+    "linkReady": "तपाईंको पुनर्विक्रेता लिङ्क तयार छ। यसलाई जहाँसुकै साझा गर्नुहोस्।",
+    "manageHint": "तपाईंले आफ्ना सबै पुनर्विक्रेता लिङ्कहरू कुनै पनि समयमा खाता → पुनर्विक्रेताहरू मा फेला पार्न र व्यवस्थापन गर्न सक्नुहुन्छ।",
+    "ownContent": "तपाईंले आफ्नै सामग्रीको लागि पुनर्विक्रेता लिङ्क सिर्जना गर्न सक्नुहुन्न।",
+    "disabledForContent": "सर्जकले यो सामग्रीको लागि पुनर्विक्री अक्षम गर्नुभएको छ, त्यसैले अहिले लिङ्क सिर्जना गर्न सकिँदैन।",
+    "errors": {
+      "loadFailed": "पुनर्विक्रेता विवरण लोड गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
+      "connectFailed": "तपाईंको वालेट जडान गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
+      "copyFailed": "लिङ्क प्रतिलिपि गर्न सकिएन। यसलाई म्यानुअल रूपमा प्रतिलिपि गर्नुहोस्।",
+      "generic": "केही गडबड भयो। कृपया फेरि प्रयास गर्नुहोस्।",
+      "verifyFailed": "Stellar नेटवर्कमा वालेट प्रमाणित गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
+      "wallet_format": "मान्य Stellar सार्वजनिक कुञ्जी प्रविष्ट गर्नुहोस् (G बाट सुरु हुन्छ)।",
+      "wallet_not_activated": "यो वालेट अझै Stellar नेटवर्कमा सक्रिय छैन। यसलाई सक्रिय गर्न यो ठेगानामा कम्तीमा 1 XLM पठाउनुहोस्।",
+      "entry_not_found": "यो सामग्री अब अवस्थित छैन।",
+      "entry_not_resellable": "यो सामग्री पुनर्विक्री गर्न सकिँदैन।",
+      "own_content": "तपाईंले आफ्नै सामग्रीको लागि पुनर्विक्रेता लिङ्क सिर्जना गर्न सक्नुहुन्न।",
+      "not_found": "पुनर्विक्रेता लिङ्क फेला परेन।",
+      "forbidden": "जारी राख्न लग इन गर्नुहोस्।"
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "मेरा पुनर्विक्रेता लिङ्कहरू",
+    "subtitle": "तपाईंले पुनर्विक्री गरिरहनुभएको सामग्री। प्रत्येक बिक्रीमा कमिसन कमाउन यी लिङ्कहरू साझा गर्नुहोस्।",
+    "empty": "तपाईंसँग अझै कुनै पुनर्विक्रेता लिङ्क छैन।",
+    "emptyHint": "कुनै पनि भुक्तानी सामग्री खोल्नुहोस् र आफ्नो पहिलो लिङ्क सिर्जना गर्न “LUMENS कमाउनुहोस्” ट्याप गर्नुहोस्।",
+    "loginRequired": "आफ्ना पुनर्विक्रेता लिङ्कहरू हेर्न लग इन गर्नुहोस्।",
+    "commission": "कमिसन",
+    "payoutWallet": "भुक्तानी वालेट",
+    "changeWallet": "वालेट परिवर्तन गर्नुहोस्",
+    "useConnected": "जडान गरिएको वालेट प्रयोग गर्नुहोस्",
+    "saveWallet": "सुरक्षित गर्नुहोस्",
+    "cancel": "रद्द गर्नुहोस्",
+    "copyLink": "लिङ्क प्रतिलिपि गर्नुहोस्",
+    "linkCopied": "लिङ्क प्रतिलिपि भयो",
+    "walletUpdated": "भुक्तानी वालेट अद्यावधिक भयो",
+    "resaleDisabled": "पुनर्विक्री अक्षम",
+    "resaleDisabledHint": "सर्जकले यो सामग्रीको लागि पुनर्विक्री अक्षम गर्नुभयो। लिङ्कले अझै सामग्री खोल्छ, तर नयाँ बिक्रीले कमिसन कमाउँदैन।",
+    "openContent": "सामग्री खोल्नुहोस्",
+    "loadError": "तपाईंका पुनर्विक्रेता लिङ्कहरू लोड गर्न सकिएन।",
+    "retry": "फेरि प्रयास गर्नुहोस्"
+  },
   "TenantNotFound": {
     "title": "यो टेनेन्ट अवस्थित छैन",
     "body": "तपाईंले पुग्न खोज्नुभएको सबडोमेन EarnLumens मा कुनै पनि सक्रिय मार्केटप्लेससँग मेल खाँदैन।",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "earnlumens.org मा जानुहोस्"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens ले ठूला भिडियो प्लेटफर्महरूबाट प्रेरित ३-स्ट्राइक प्रणाली प्रयोग गर्छ। हरेक उल्लङ्घन स्ट्राइक रेकर्ड हुनुअघि मानव मोडरेटरद्वारा समीक्षा गरिन्छ।",
@@ -129,6 +222,10 @@
     "includeMulti": "भाषारहित सामग्री समावेश गर्नुहोस्",
     "includeMultiHint": "कुनै प्रमुख भाषा नभएको सामग्री: वाद्य संगीत, अमूर्त तस्बिर/कला, वा धेरै भाषा झन्डै बराबर मिसाउने सामग्री। सिफारिस गरिएको।",
     "warnEmpty": "कुनै भाषा नछानिएको र भाषारहित सामग्री निष्क्रिय भएमा तपाईंको फिड खाली हुनेछ। कम्तीमा एउटा भाषा छान्नुहोस् वा भाषारहित सामग्री सक्षम गर्नुहोस्।",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} भाषा",
     "gridChipTooltip": "यो ग्रिड सामग्री भाषाद्वारा फिल्टर गरिएको छ। परिवर्तन गर्न क्लिक गर्नुहोस्।",
     "emptyByLanguageTitle": "तपाईंका भाषाहरूमा कुनै सामग्री छैन",
@@ -148,6 +245,8 @@
     "themes": "थिमहरू",
     "close": "बन्द गर्नुहोस्",
     "cancel": "रद्द गर्नुहोस्",
+    "copy": "प्रतिलिपि गर्नुहोस्",
+    "copied": "प्रतिलिपि भयो",
     "pleaseWait": "कृपया पर्खनुहोस्",
     "operationFailedPleaseTryAgain": "सञ्चालन असफल भयो। कृपया फेरि प्रयास गर्नुहोस्",
     "save": "सुरक्षित गर्नुहोस्",
@@ -229,6 +328,8 @@
     "titleAZ": "शीर्षक A-Z",
     "noItemsMatchFilters": "कुनै पनि वस्तु तपाईंका फिल्टरसँग मेल खाँदैन",
     "collectionEmpty": "यो संग्रह खाली छ",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "फिल्टरहरू खाली गर्नुहोस्",
     "aboutThisCollection": "यो संग्रहको बारेमा",
     "total": "जम्मा",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "मनपर्नेबाट हटाइयो",
     "linkCopied": "लिङ्क क्लिपबोर्डमा प्रतिलिपि गरियो",
     "tooManyRequests": "धेरै अनुरोधहरू। कृपया केही समय पर्खेर फेरि प्रयास गर्नुहोस्।",
-    "copy": "प्रतिलिपि गर्नुहोस्",
-    "copied": "प्रतिलिपि भयो",
     "installBannerTitle": "{name} इन्स्टल गर्नुहोस्",
     "installBannerSubtitle": "एक ट्यापमै प्रवेश गर्नुहोस्",
-    "installBannerCta": "इन्स्टल गर्नुहोस्"
+    "installBannerCta": "इन्स्टल गर्नुहोस्",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "थिम चयनकर्ता",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "मुख्य टेनेन्ट र भविष्यका इन्स्ट्यान्सहरूमा सामग्री प्रकाशित गर्ने नियमहरू",
     "myFranchise": "मेरो फ्रान्चाइज",
     "myFranchiseHint": "यो मार्केटप्लेस अन्तर्गत आफ्नै स्टोरफ्रन्ट खोल्नुहोस् र व्यवस्थापन गर्नुहोस्",
+    "myResellerLinks": "पुनर्विक्रेताहरू",
+    "myResellerLinksHint": "तपाईंले पुनर्विक्री गरिरहनुभएको सामग्री र तपाईंका कमिसन लिङ्कहरू व्यवस्थापन गर्नुहोस्",
     "badgeSection": "नीलो प्रमाणपत्र",
     "badgeActive": "तपाईंको नीलो प्रमाणपत्र सक्रिय छ",
     "badgeType": "प्रमाणपत्र प्रकार",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "समाप्ति छैन",
     "badgeNone": "तपाईंसँग अझै सक्रिय नीलो प्रमाणपत्र छैन",
     "badgeNoneHint": "टेनेन्ट सिर्जना अनुरोध गर्न र उन्नत उपकरणहरूमा पहुँच प्राप्त गर्न आफ्नो नीलो प्रमाणपत्र सक्रिय गर्नुहोस्।",
-    "badgeGetAccess": "नीलो प्रमाणपत्र सक्रिय गर्नुहोस्",
-    "myResellerLinks": "पुनर्विक्रेताहरू",
-    "myResellerLinksHint": "तपाईंले पुनर्विक्री गरिरहनुभएको सामग्री र तपाईंका कमिसन लिङ्कहरू व्यवस्थापन गर्नुहोस्"
+    "badgeGetAccess": "नीलो प्रमाणपत्र सक्रिय गर्नुहोस्"
   },
   "AppBar": {
     "home": "गृहपृष्ठ",
@@ -604,6 +705,17 @@
       "goToWallet": "वालेटमा जानुहोस्",
       "addAnother": "अर्को वालेट थप्नुहोस्"
     },
+    "reseller": {
+      "title": "पुनर्विक्रेताहरू",
+      "hint": "अरूलाई तपाईंको सामग्री साझा गर्न र प्रत्येक बिक्रीमा तपाईंको हिस्साबाट लिइने कमिसन कमाउन अनुमति दिनुहोस्।",
+      "commissionLabel": "पुनर्विक्रेता कमिसन",
+      "commissionHint": "कुल मूल्यको 5% देखि 20% बीच। पूर्वनिर्धारित 10%।"
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "अपलोड गर्नुहोस्",
       "uploading": "अपलोड हुँदै...",
@@ -657,12 +769,6 @@
       "title": "अपलोड सम्पन्न भयो!",
       "draftMessage": "तपाईंको {type} ड्राफ्टका रूपमा सुरक्षित गरिएको छ। तपाईं यसलाई Creator Studio बाट जुनसुकै बेला सम्पादन वा पेस गर्न सक्नुहुन्छ।",
       "reviewMessage": "तपाईंको {type} समीक्षाका लागि पेस गरिएको छ। यो स्वीकृत भएपछि तपाईंलाई सूचित गरिनेछ।"
-    },
-    "reseller": {
-      "title": "पुनर्विक्रेताहरू",
-      "hint": "अरूलाई तपाईंको सामग्री साझा गर्न र प्रत्येक बिक्रीमा तपाईंको हिस्साबाट लिइने कमिसन कमाउन अनुमति दिनुहोस्।",
-      "commissionLabel": "पुनर्विक्रेता कमिसन",
-      "commissionHint": "कुल मूल्यको 5% देखि 20% बीच। पूर्वनिर्धारित 10%।"
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "फेरि प्रयास गर्नुहोस्",
     "walletNotActivated": "तपाईंको वालेट अझै Stellar नेटवर्कमा सक्रिय छैन। खरिद गर्नुअघि यसलाई सक्रिय गर्न कम्तीमा १ XLM पठाउनुहोस्।",
     "contentWalletInactive": "यो सामग्री अहिले खरिद गर्न सकिँदैन: यसका भुक्तानी वालेटहरूमध्ये एउटा अब Stellar नेटवर्कमा सक्रिय छैन। कृपया पछि फेरि प्रयास गर्नुहोस्।",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "वालेटमा जानुहोस्",
     "paymentInProgress": "तपाईंको अघिल्लो भुक्तानी अझै Stellar नेटवर्कमा पुष्टि हुँदैछ। कृपया केही मिनेट पर्खेर फेरि प्रयास गर्नुहोस्।",
     "walletAccountMismatch": "वालेटले छानिएको भन्दा फरक खाताले हस्ताक्षर गर्‍यो। आफ्नो वालेटमा छानिएको खातामा स्विच गरी फेरि प्रयास गर्नुहोस्।",
     "walletReconnectRequired": "तपाईंको वालेट सत्र समाप्त भएको वा अनुपलब्ध छ। कृपया आफ्नो वालेट पुनः जडान गरी फेरि प्रयास गर्नुहोस्।",
     "franchiseSelfPurchase": "फ्रान्चाइज मालिकहरूले आफ्नै फ्रान्चाइजमार्फत किन्न सक्दैनन्। कृपया मुख्य स्टोरबाट खरिद गर्नुहोस्।",
     "confirmingPayment": "Stellar नेटवर्कमा तपाईंको भुक्तानी पुष्टि हुँदै… यसले सामान्यतया केही सेकेन्ड लाग्छ।",
-    "paymentConfirmTimeout": "हामी तपाईंको भुक्तानी अझै पुष्टि गर्न सकेनौं। यदि यो सफल भयो भने, तपाईंको सामग्री केही मिनेटभित्र स्वतः अनलक हुनेछ।"
+    "paymentConfirmTimeout": "हामी तपाईंको भुक्तानी अझै पुष्टि गर्न सकेनौं। यदि यो सफल भयो भने, तपाईंको सामग्री केही मिनेटभित्र स्वतः अनलक हुनेछ।",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "अहिलेसम्म कुनै मनपर्ने छैन",
@@ -830,16 +940,20 @@
       "delete": "मेटाउनुहोस्",
       "restoreDeleted": "पुनर्स्थापित गर्नुहोस्",
       "submitReview": "समीक्षाका लागि पेस गर्नुहोस्",
+      "resellerSettings": "पुनर्विक्रेता सेटिङहरू",
       "publish": "प्रकाशित गर्नुहोस्",
       "publishSubtitle": "आफ्नो प्रोफाइलमा देखिने बनाउनुहोस्",
       "transcodingDisabled": "ट्रान्सकोडिङ सकिएपछि उपलब्ध",
       "transcodingError": "भिडियो ट्रान्सकोड हुँदै गर्दा सम्पादन वा प्रकाशित गर्न सकिँदैन। सकिएपछि कृपया फेरि प्रयास गर्नुहोस्।",
       "viewFeedback": "अस्वीकृतिको कारण हेर्नुहोस्",
       "publishSuccess": "प्रविष्टि सफलतापूर्वक प्रकाशित गरियो",
-      "publishError": "प्रविष्टि प्रकाशित गर्न असफल भयो। कृपया फेरि प्रयास गर्नुहोस्।",
-      "resellerSettings": "पुनर्विक्रेता सेटिङहरू"
+      "publishError": "प्रविष्टि प्रकाशित गर्न असफल भयो। कृपया फेरि प्रयास गर्नुहोस्।"
     },
     "approvedHint": "स्वीकृत · प्रकाशनका लागि तयार (अझै देखिँदैन)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "प्रविष्टि सम्पादन गर्नुहोस्",
     "editSuccess": "प्रविष्टि सफलतापूर्वक अद्यावधिक गरियो",
     "editError": "प्रविष्टि अद्यावधिक गर्न असफल भयो। कृपया फेरि प्रयास गर्नुहोस्।",
@@ -1056,6 +1170,64 @@
       "views": "सबैभन्दा धेरै हेरिएको"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "टिप पठाउनुहोस्",
     "heading": "सिर्जनाकर्तालाई समर्थन गर्नुहोस्",
@@ -1074,57 +1246,15 @@
     "done": "सम्पन्न भयो",
     "processing": "तपाईंको टिप पठाउँदै…"
   },
-  "Reseller": {
-    "title": "Lumens कमाउनुहोस्",
-    "cta": "LUMENS कमाउनुहोस्",
-    "intro": "यो सामग्री आफ्ना दर्शकहरूसँग साझा गर्नुहोस् र कसैले तपाईंको लिङ्कमार्फत किन्दा प्रत्येक पटक कमिसन कमाउनुहोस्।",
-    "yourCommission": "तपाईंको कमिसन",
-    "commissionOrientative": "यो दर सांकेतिक हो। तपाईंको वास्तविक कमिसन प्रत्येक बिक्रीको समयमा गणना गरिन्छ। हालको मान सधैं खाता → पुनर्विक्रेताहरू मा देखाइन्छ।",
-    "payoutWallet": "भुक्तानी वालेट",
-    "walletHint": "तपाईंको कमिसन पठाइने Stellar वालेट। यो सक्रिय खाता हुनुपर्छ।",
-    "walletLabel": "Stellar सार्वजनिक कुञ्जी",
-    "connectWallet": "वालेट जडान गर्नुहोस्",
-    "walletVerified": "वालेट प्रमाणित — Stellar नेटवर्कमा सक्रिय।",
-    "walletNotActivated": "यो वालेट अझै Stellar नेटवर्कमा सक्रिय छैन। यसलाई सक्रिय गर्न यो ठेगानामा कम्तीमा 1 XLM पठाउनुहोस्, त्यसपछि फेरि प्रयास गर्नुहोस्।",
-    "generateLink": "लिङ्क सिर्जना गर्नुहोस्",
-    "linkReady": "तपाईंको पुनर्विक्रेता लिङ्क तयार छ। यसलाई जहाँसुकै साझा गर्नुहोस्।",
-    "manageHint": "तपाईंले आफ्ना सबै पुनर्विक्रेता लिङ्कहरू कुनै पनि समयमा खाता → पुनर्विक्रेताहरू मा फेला पार्न र व्यवस्थापन गर्न सक्नुहुन्छ।",
-    "ownContent": "तपाईंले आफ्नै सामग्रीको लागि पुनर्विक्रेता लिङ्क सिर्जना गर्न सक्नुहुन्न।",
-    "disabledForContent": "सर्जकले यो सामग्रीको लागि पुनर्विक्री अक्षम गर्नुभएको छ, त्यसैले अहिले लिङ्क सिर्जना गर्न सकिँदैन।",
-    "errors": {
-      "loadFailed": "पुनर्विक्रेता विवरण लोड गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
-      "connectFailed": "तपाईंको वालेट जडान गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
-      "copyFailed": "लिङ्क प्रतिलिपि गर्न सकिएन। यसलाई म्यानुअल रूपमा प्रतिलिपि गर्नुहोस्।",
-      "generic": "केही गडबड भयो। कृपया फेरि प्रयास गर्नुहोस्।",
-      "verifyFailed": "Stellar नेटवर्कमा वालेट प्रमाणित गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
-      "wallet_format": "मान्य Stellar सार्वजनिक कुञ्जी प्रविष्ट गर्नुहोस् (G बाट सुरु हुन्छ)।",
-      "wallet_not_activated": "यो वालेट अझै Stellar नेटवर्कमा सक्रिय छैन। यसलाई सक्रिय गर्न यो ठेगानामा कम्तीमा 1 XLM पठाउनुहोस्।",
-      "entry_not_found": "यो सामग्री अब अवस्थित छैन।",
-      "entry_not_resellable": "यो सामग्री पुनर्विक्री गर्न सकिँदैन।",
-      "own_content": "तपाईंले आफ्नै सामग्रीको लागि पुनर्विक्रेता लिङ्क सिर्जना गर्न सक्नुहुन्न।",
-      "not_found": "पुनर्विक्रेता लिङ्क फेला परेन।",
-      "forbidden": "जारी राख्न लग इन गर्नुहोस्।"
-    }
-  },
-  "ResellerLinks": {
-    "title": "मेरा पुनर्विक्रेता लिङ्कहरू",
-    "subtitle": "तपाईंले पुनर्विक्री गरिरहनुभएको सामग्री। प्रत्येक बिक्रीमा कमिसन कमाउन यी लिङ्कहरू साझा गर्नुहोस्।",
-    "empty": "तपाईंसँग अझै कुनै पुनर्विक्रेता लिङ्क छैन।",
-    "emptyHint": "कुनै पनि भुक्तानी सामग्री खोल्नुहोस् र आफ्नो पहिलो लिङ्क सिर्जना गर्न “LUMENS कमाउनुहोस्” ट्याप गर्नुहोस्।",
-    "loginRequired": "आफ्ना पुनर्विक्रेता लिङ्कहरू हेर्न लग इन गर्नुहोस्।",
-    "commission": "कमिसन",
-    "payoutWallet": "भुक्तानी वालेट",
-    "changeWallet": "वालेट परिवर्तन गर्नुहोस्",
-    "useConnected": "जडान गरिएको वालेट प्रयोग गर्नुहोस्",
-    "saveWallet": "सुरक्षित गर्नुहोस्",
-    "cancel": "रद्द गर्नुहोस्",
-    "copyLink": "लिङ्क प्रतिलिपि गर्नुहोस्",
-    "linkCopied": "लिङ्क प्रतिलिपि भयो",
-    "walletUpdated": "भुक्तानी वालेट अद्यावधिक भयो",
-    "resaleDisabled": "पुनर्विक्री अक्षम",
-    "resaleDisabledHint": "सर्जकले यो सामग्रीको लागि पुनर्विक्री अक्षम गर्नुभयो। लिङ्कले अझै सामग्री खोल्छ, तर नयाँ बिक्रीले कमिसन कमाउँदैन।",
-    "openContent": "सामग्री खोल्नुहोस्",
-    "loadError": "तपाईंका पुनर्विक्रेता लिङ्कहरू लोड गर्न सकिएन।",
-    "retry": "फेरि प्रयास गर्नुहोस्"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

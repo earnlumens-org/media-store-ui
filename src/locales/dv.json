@@ -25,8 +25,13 @@
     "fieldAccent": "އެކްސެންޓް ކުލަ (އިޚްތިޔާރީ)",
     "acceptTerms": "އަޅުގަނޑު ގަބޫލުކުރަނީ ފްރެންޗައިޒް ޝަރުތުތައް، މަތީގައި ދައްކާފައިވާ ކޮމިޝަން ހިމެނޭ ގޮތަށް.",
     "createCta": "އަހަރެންގެ ފްރެންޗައިޒް އުފައްދާށެވެ",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "ތިޔަ ފްރެންޗައިޒް ލައިވް!",
     "savedOk": "ބްރޭންޑިންގ އަޕްޑޭޓް ކޮށްފި",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "ބަދަލުތައް ސޭވްކުރުން",
     "brandingTitle": "ސްޓޯރފްރަންޓް ބްރޭންޑިންގ",
     "previewTitle": "ޕްރިވިއު",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "މި މާކެޓްޕްލޭސްގައި ފްރެންޗައިޒްތަކެއް ނުދެއެވެ.",
       "franchises_paused": "އަލަށް ފްރެންޗައިޒް ސޮއިކުރުން މިވަގުތު މަޑުޖައްސާލާފައިވެ އެވެ.",
       "user_banned": "މި މާކެޓްޕްލޭސްގައި ފްރެންޗައިޒެއް ނުއުފެއްދޭނެ.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "ސްޓޯރފްރަންޓް އެޑްރެހެއް ހޮވާށެވެ.",
       "slug_format": "3-30 ކުދި އަކުރު، ނަންބަރު ނުވަތަ ހައިފެން ބޭނުންކުރުން.",
       "slug_taken": "އެ ސްޓޯރފްރަންޓް އެޑްރެސް މިހާރުވެސް ނަގާފައި އެބަހުރި.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "މި ވޮލެޓް އަދި Stellar ނެޓްވޯކްގައި އެކްޓިވް ނުވެއެވެ. މި އެޑްރެހަށް މަދުވެގެން 1 XLM ފޮނުވައިގެން އެކްޓިވޭޓް ކުރުން."
     }
   },
+  "Reseller": {
+    "title": "Lumens ހޯއްދަވާ",
+    "cta": "LUMENS ހޯއްދަވާ",
+    "intro": "މި ކޮންޓެންޓް ތިޔަ ބޭފުޅާގެ އޯޑިއަންސާ ހިއްސާކުރައްވާ، އަދި ތިޔަ ބޭފުޅާގެ ލިންކް މެދުވެރިކޮށް މީހަކު ގަންނަ ކޮންމެ ފަހަރަކު ކޮމިޝަން ހޯއްދަވާ.",
+    "yourCommission": "ތިޔަ ބޭފުޅާގެ ކޮމިޝަން",
+    "commissionOrientative": "މި ރޭޓަކީ ބެލުމަށްޓަކައި ދެވިފައިވާ އެއްޗެކެވެ. ތިޔަ ބޭފުޅާގެ ހަގީގީ ކޮމިޝަން ހިސާބުކުރެވެނީ ކޮންމެ ވިޔަފާރިއެއްގެ ވަގުތުގައެވެ. މިހާރުގެ އަގު އަބަދުވެސް ދައްކަނީ އެކައުންޓް → ރީސެލަރުން ގައެވެ.",
+    "payoutWallet": "ފައިސާ ދެއްކުމުގެ ވޮލެޓް",
+    "walletHint": "ތިޔަ ބޭފުޅާގެ ކޮމިޝަން ފޮނުވޭނެ Stellar ވޮލެޓް. މިއީ ހަރަކާތްތެރި އެކައުންޓަކަށް ވާންޖެހޭނެއެވެ.",
+    "walletLabel": "Stellar ޕަބްލިކް ކީ",
+    "connectWallet": "ވޮލެޓް ގުޅުވާ",
+    "walletVerified": "ވޮލެޓް ސާބިތުކުރެވިއްޖެ — Stellar ނެޓްވޯކްގައި ހަރަކާތްތެރި.",
+    "walletNotActivated": "މި ވޮލެޓް އަދި Stellar ނެޓްވޯކްގައި ހަރަކާތްތެރި ނުވެއެވެ. ހަރަކާތްތެރި ކުރުމަށް މި އެޑްރެހަށް މަދުވެގެން 1 XLM ފޮނުވުމަށްފަހު އަލުން މަސައްކަތްކުރައްވާ.",
+    "generateLink": "ލިންކް އުފައްދާ",
+    "linkReady": "ތިޔަ ބޭފުޅާގެ ރީސެލަރ ލިންކް ތައްޔާރު. ކޮންމެ ތަނެއްގައި ހިއްސާކުރައްވާ.",
+    "manageHint": "ތިޔަ ބޭފުޅާގެ ހުރިހާ ރީސެލަރ ލިންކްތައް ކޮންމެ ވަގުތެއްގައިވެސް އެކައުންޓް → ރީސެލަރުން ގައި ހޯއްދަވައި މެނޭޖްކުރެއްވިދާނެއެވެ.",
+    "ownContent": "ތިޔަ ބޭފުޅާގެ އަމިއްލަ ކޮންޓެންޓަށް ރީސެލަރ ލިންކެއް އުފެއްދެވޭކަށް ނެތެވެ.",
+    "disabledForContent": "އުފެއްދި ފަރާތުން މި ކޮންޓެންޓަށް އަލުން ވިއްކުން ނިއްވާލާފައިވާތީ، މިހާރު ލިންކެއް އުފެއްދެވޭކަށް ނެތެވެ.",
+    "errors": {
+      "loadFailed": "ރީސެލަރ ތަފްސީލުތައް ލޯޑް ނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.",
+      "connectFailed": "ތިޔަ ބޭފުޅާގެ ވޮލެޓް ގުޅުވައި ނުދެވުނު. އަލުން މަސައްކަތްކުރައްވާ.",
+      "copyFailed": "ލިންކް ކޮޕީ ނުކުރެވުނު. އަތުން ކޮޕީކުރައްވާ.",
+      "generic": "ކޮންމެވެސް ކަމެއް ގޯސްވެއްޖެ. އަލުން މަސައްކަތްކުރައްވާ.",
+      "verifyFailed": "Stellar ނެޓްވޯކްގައި ވޮލެޓް ސާބިތުނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.",
+      "wallet_format": "ސައްހަ Stellar ޕަބްލިކް ކީއެއް ޖައްސަވާ (G އިން ފެށޭ).",
+      "wallet_not_activated": "މި ވޮލެޓް އަދި Stellar ނެޓްވޯކްގައި ހަރަކާތްތެރި ނުވެއެވެ. ހަރަކާތްތެރި ކުރުމަށް މި އެޑްރެހަށް މަދުވެގެން 1 XLM ފޮނުވާ.",
+      "entry_not_found": "މި ކޮންޓެންޓް މިހާރު ނެތެވެ.",
+      "entry_not_resellable": "މި ކޮންޓެންޓް އަލުން ވިއްކޭކަށް ނެތެވެ.",
+      "own_content": "ތިޔަ ބޭފުޅާގެ އަމިއްލަ ކޮންޓެންޓަށް ރީސެލަރ ލިންކެއް އުފެއްދެވޭކަށް ނެތެވެ.",
+      "not_found": "ރީސެލަރ ލިންކް ނުފެނުނު.",
+      "forbidden": "ކުރިއަށް ދިއުމަށް ލޮގިން ވެލައްވާ."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "އަޅުގަނޑުގެ ރީސެލަރ ލިންކްތައް",
+    "subtitle": "ތިޔަ ބޭފުޅާ އަލުން ވިއްކަމުންދާ ކޮންޓެންޓް. ކޮންމެ ވިޔަފާރިއަކުން ކޮމިޝަން ހޯއްދެވުމަށް މި ލިންކްތައް ހިއްސާކުރައްވާ.",
+    "empty": "ތިޔަ ބޭފުޅާގެ އަދި އެއްވެސް ރީސެލަރ ލިންކެއް ނެތެވެ.",
+    "emptyHint": "ފައިސާ ދައްކާ ކޮންމެވެސް ކޮންޓެންޓެއް ހުޅުވައި ފުރަތަމަ ލިންކް އުފެއްދެވުމަށް “LUMENS ހޯއްދަވާ” އަށް ފިއްތަވާ.",
+    "loginRequired": "ތިޔަ ބޭފުޅާގެ ރީސެލަރ ލިންކްތައް ބެއްލެވުމަށް ލޮގިން ވެލައްވާ.",
+    "commission": "ކޮމިޝަން",
+    "payoutWallet": "ފައިސާ ދެއްކުމުގެ ވޮލެޓް",
+    "changeWallet": "ވޮލެޓް ބަދަލުކުރައްވާ",
+    "useConnected": "ގުޅުވާފައިވާ ވޮލެޓް ބޭނުންކުރައްވާ",
+    "saveWallet": "ރައްކާކުރައްވާ",
+    "cancel": "ކެންސަލް",
+    "copyLink": "ލިންކް ކޮޕީ",
+    "linkCopied": "ލިންކް ކޮޕީކުރެވިއްޖެ",
+    "walletUpdated": "ފައިސާ ދެއްކުމުގެ ވޮލެޓް އަޕްޑޭޓްކުރެވިއްޖެ",
+    "resaleDisabled": "އަލުން ވިއްކުން ނިއްވާލެވިފައި",
+    "resaleDisabledHint": "އުފެއްދި ފަރާތުން މި ކޮންޓެންޓަށް އަލުން ވިއްކުން ނިއްވާލައިފި. ލިންކުން އަދިވެސް ކޮންޓެންޓް ހުޅުވައެވެ، ނަމަވެސް އައު ވިޔަފާރިތަކުން ކޮމިޝަން ނުލިބޭނެއެވެ.",
+    "openContent": "ކޮންޓެންޓް ހުޅުވާ",
+    "loadError": "ތިޔަ ބޭފުޅާގެ ރީސެލަރ ލިންކްތައް ލޯޑް ނުކުރެވުނު.",
+    "retry": "އަލުން މަސައްކަތްކުރައްވާ"
+  },
   "TenantNotFound": {
     "title": "މި ކުއްޔަށް ހިފާ މީހާއެއް ނެތެވެ",
     "body": "ތިބާ ވާސިލްވާން މަސައްކަތްކުރާ ސަބްޑޮމެއިން އަކީ EarnLumens ގައިވާ އެއްވެސް އެކްޓިވް މާކެޓްޕްލޭސްއަކާ ދިމާވާ އެއްޗެއް ނޫނެވެ.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "earnlumens.org އަށް ވަޑައިގަންނަވާށެވެ"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens ގައި ބޭނުންކުރަނީ އެންމެ ބޮޑެތި ވީޑިއޯ ޕްލެޓްފޯމްތަކުން އިންސްޕަޔަރ ކޮށްފައިވާ 3 ސްޓްރައިކް ސިސްޓަމެކެވެ. ކޮންމެ ކުށެއް ހަޅުތާލެއް ރެކޯޑް ކުރުމުގެ ކުރިން އިންސާނީ މޮޑެރޭޓަރަކު މުރާޖައާ ކުރެ އެވެ.",
@@ -129,6 +222,10 @@
     "includeMulti": "ބަހަކުން އެއްކިބާވެފައިވާ ކޮންޓެންޓް ހިމަނާށެވެ",
     "includeMultiHint": "ޑޮމިނޭންޓް ބަހެއް ނެތް ކޮންޓެންޓް: އިންސްޓްރޫމެންޓަލް މިއުޒިކް، އެބްސްޓްރެކްޓް އިމޭޖްސް/އާޓް، ނުވަތަ ގާތްގަނޑަކަށް އެއްވަރަކަށް ބައެއް ބަސްތައް އެއްކޮށްލާ މެޓީރިއަލް. ލަފާދެވިފައިވުން.",
     "warnEmpty": "އެއްވެސް ބަހެއް ހޮވައި، ބަސް ނުހިމެނޭ ކޮންޓެންޓް ޑިސެބިލް ނުކުރެވިއްޖެނަމަ ތިބާގެ ފީޑް ހުސްވާނެއެވެ. މަދުވެގެން އެއް ބަހެއް ހޮވުން ނުވަތަ ބަސް ނުހިމެނޭ ކޮންޓެންޓް އެނެބަލްކުރުން.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} ލަންގްސް",
     "gridChipTooltip": "މި ގްރިޑް ފިލްޓަރ ކުރެވެނީ ކޮންޓެންޓް ލޭންގުއޭޖް އިންނެވެ. ބަދަލު ކުރުމަށް ކްލިކް ކުރާށެވެ.",
     "emptyByLanguageTitle": "ތިޔަބޭފުޅުންގެ ބަސްބަހުން ކޮންޓެންޓެއް ނެތެވެ",
@@ -148,6 +245,8 @@
     "themes": "ތީމްތަކެވެ",
     "close": "ލެއްޕުން",
     "cancel": "ކެންސަލް",
+    "copy": "ކޮޕީ",
+    "copied": "ކޮޕީކުރެވިއްޖެ",
     "pleaseWait": "މަޑުކޮށްލައްވާ",
     "operationFailedPleaseTryAgain": "އޮޕަރޭޝަން ފެއިލްވެއްޖެއެވެ. އަނެއްކާވެސް މަސައްކަތް ކުރައްވާށެވެ",
     "save": "ރައްކާކުރުން",
@@ -229,6 +328,8 @@
     "titleAZ": "ސުރުޚީ އޭ-ޒެޑް",
     "noItemsMatchFilters": "އެއްވެސް އެއްޗެއް ތިބާގެ ފިލްޓަރުތަކާ ނުގުޅެއެވެ",
     "collectionEmpty": "މި ކަލެކްޝަން ހުރީ ހުސްކޮށެވެ",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "ފިލްޓަރުތައް ސާފުކުރުން",
     "aboutThisCollection": "މި ކަލެކްޝަނާ ބެހޭގޮތުން",
     "total": "ޖުމްލަ",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "ފޭވަރިޓްސް އިން ނަގާފައި",
     "linkCopied": "ލިންކް ކޮޕީކޮށްފައިވަނީ ކްލިޕްބޯޑަށެވެ",
     "tooManyRequests": "މާ ގިނަ ރިކުއެސްޓްތަކެވެ. ކުޑައިރުކޮޅަކު މަޑުކޮށްލާފައި އަނެއްކާވެސް މަސައްކަތް ކޮށްލައްވާށެވެ.",
-    "copy": "ކޮޕީ",
-    "copied": "ކޮޕީކުރެވިއްޖެ",
     "installBannerTitle": "{name} އިންސްޓޯލްކުރޭ",
     "installBannerSubtitle": "އެއް ފިއްތުމުން ވަދޭ",
-    "installBannerCta": "އިންސްޓޯލް"
+    "installBannerCta": "އިންސްޓޯލް",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "ތީމް ސެލެކްޓަރ",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "މައި ކުއްޔަށް ދޫކުރާ ފަރާތާއި ކުރިއަށް އޮތް ތަނުގައި ކޮންޓެންޓް ޝާއިއުކުރުމުގެ ގަވާއިދު",
     "myFranchise": "އަހަރެންގެ ފްރެންޗައިޒް",
     "myFranchiseHint": "މި މާކެޓްޕްލޭސްގެ ދަށުން އަމިއްލައަށް ސްޓޯރފްރަންޓް ހުޅުވައި ބެލެހެއްޓުން",
+    "myResellerLinks": "ރީސެލަރުން",
+    "myResellerLinksHint": "ތިޔަ ބޭފުޅާ އަލުން ވިއްކަމުންދާ ކޮންޓެންޓާއި ތިޔަ ބޭފުޅާގެ ކޮމިޝަން ލިންކްތައް މެނޭޖްކުރައްވާ",
     "badgeSection": "ބްލޫ ކްރެޑިޝަނަލް އެވެ",
     "badgeActive": "ތިބާގެ ބްލޫ ކްރެޑިޝަން އެކްޓިވް ވެފައި ހުރެއެވެ",
     "badgeType": "ކްރެޑިޝަނަލް ޓައިޕް",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "މުއްދަތު ހަމަނުވާނެ",
     "badgeNone": "ތިބާގެ އަތުގައި އަދި އެކްޓިވް ބްލޫ ކްރެޑިޝަންއެއް ނެތެވެ",
     "badgeNoneHint": "ޓެނެންޓް އުފެއްދުމަށް އެދި، އެޑްވާންސް ޓޫލްސް އަށް އެކްސެސް ކުރުމަށް ބްލޫ ކްރެޑެންޝަލް އެކްޓިވޭޓް ކުރާށެވެ.",
-    "badgeGetAccess": "ބްލޫ ކްރެޑެންޝަލް އެކްޓިވޭޓް ކުރުން",
-    "myResellerLinks": "ރީސެލަރުން",
-    "myResellerLinksHint": "ތިޔަ ބޭފުޅާ އަލުން ވިއްކަމުންދާ ކޮންޓެންޓާއި ތިޔަ ބޭފުޅާގެ ކޮމިޝަން ލިންކްތައް މެނޭޖްކުރައްވާ"
+    "badgeGetAccess": "ބްލޫ ކްރެޑެންޝަލް އެކްޓިވޭޓް ކުރުން"
   },
   "AppBar": {
     "home": "ގެ",
@@ -604,6 +705,17 @@
       "goToWallet": "ވޮލެޓަށް ދާށެވެ",
       "addAnother": "އެހެން ވޮލެޓެއް އިތުރުކޮށްލާށެވެ"
     },
+    "reseller": {
+      "title": "ރީސެލަރުން",
+      "hint": "އެހެން މީހުންނަށް ތިޔަ ބޭފުޅާގެ ކޮންޓެންޓް ހިއްސާކޮށް، ކޮންމެ ވިޔަފާރިއަކުން ތިޔަ ބޭފުޅާގެ ބައިން ނަގާ ކޮމިޝަން ހޯއްދެވުމުގެ ފުރުސަތު ދެއްވާ.",
+      "commissionLabel": "ރީސެލަރ ކޮމިޝަން",
+      "commissionHint": "ޖުމްލަ އަގުގެ 5% އާއި 20% އާ ދެމެދު. ޑިފޯލްޓް 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "އަޕްލޯޑް ކުރުން",
       "uploading": "އަޕްލޯޑް ކުރަނީ...",
@@ -657,12 +769,6 @@
       "title": "އަޕްލޯޑް ނިމިއްޖެ!",
       "draftMessage": "ތިޔަބޭފުޅުންގެ {type} ޑްރާފްޓެއްގެ ގޮތުގައި ސޭވް ކުރެވިފައިވެއެވެ. Creator Studio އިން ކޮންމެ ވަގުތަކުވެސް އެޑިޓް ނުވަތަ ހުށަހެޅޭނެއެވެ.",
       "reviewMessage": "ތިޔަބޭފުޅުންގެ {type} ރިވިއު ކުރުމަށް ހުށަހަޅާފައިވެއެވެ. އެކަން ފާސްވުމުން އެކަން އަންގާނެ."
-    },
-    "reseller": {
-      "title": "ރީސެލަރުން",
-      "hint": "އެހެން މީހުންނަށް ތިޔަ ބޭފުޅާގެ ކޮންޓެންޓް ހިއްސާކޮށް، ކޮންމެ ވިޔަފާރިއަކުން ތިޔަ ބޭފުޅާގެ ބައިން ނަގާ ކޮމިޝަން ހޯއްދެވުމުގެ ފުރުސަތު ދެއްވާ.",
-      "commissionLabel": "ރީސެލަރ ކޮމިޝަން",
-      "commissionHint": "ޖުމްލަ އަގުގެ 5% އާއި 20% އާ ދެމެދު. ޑިފޯލްޓް 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "އަނެއްކާވެސް މަސައްކަތް ކުރާށެވެ",
     "walletNotActivated": "ތިބާގެ ވޮލެޓް އަދި Stellar ނެޓްވޯކްގައި އެކްޓިވް ނުވެއެވެ. ގަތުމުގެ ކުރިން އެކްޓިވޭޓް ކުރުމަށް މަދުވެގެން 1 XLM ފޮނުއްވާށެވެ.",
     "contentWalletInactive": "މި ކޮންޓެންޓް މިވަގުތު ގަނެވޭކަށް ނެތް: އޭގެ ޕޭއައުޓް ވޮލެޓްތަކުގެ ތެރެއިން އެއް ވޮލެޓް މިހާރު Stellar ނެޓްވޯކުގައި އެކްޓިވް ނުވެއެވެ. ފަހުން އަނެއްކާވެސް މަސައްކަތް ކުރައްވާށެވެ.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "ވޮލެޓަށް ދާށެވެ",
     "paymentInProgress": "ކުރިން ދެއްކި ފައިސާ އަދިވެސް ކޮންފަރމް ކުރަމުންދަނީ Stellar ނެޓްވޯކުންނެވެ. ދެތިން މިނެޓް މަޑުކޮށްލާފައި އަލުން މަސައްކަތް ކޮށްލައްވާށެވެ.",
     "walletAccountMismatch": "އެ ވޮލެޓް ސޮއިކުރީ ހޮވާފައިވާ އެކައުންޓާ ތަފާތު އެކައުންޓަކުންނެވެ. ވޮލެޓްގައި ހުންނަ ހޮވާފައިވާ އެކައުންޓަށް ބަދަލުވެ އަލުން މަސައްކަތް ކުރާށެވެ.",
     "walletReconnectRequired": "ތިބާގެ ވޮލެޓް ސެޝަން މުއްދަތު ހަމަވެއްޖެ ނުވަތަ ނުލިބިއްޖެއެވެ. ވޮލެޓް އަލުން ގުޅުވައިގެން އަލުން މަސައްކަތް ކުރައްވާށެވެ.",
     "franchiseSelfPurchase": "ފްރެންޗައިޒް އޯނަރުންނަށް އަމިއްލަ ފްރެންޗައިޒް މެދުވެރިކޮށް ގަނެވޭކަށް ނެތެވެ. އޭގެ ބަދަލުގައި މައި ފިހާރައިން ގަންނަވާށެވެ.",
     "confirmingPayment": "Stellar ނެޓްވޯކުން ފައިސާ ދެއްކިކަން ކަށަވަރުކުރުން... މިއީ އާންމުކޮށް މަދު ސިކުންތުކޮޅެކެވެ.",
-    "paymentConfirmTimeout": "އަޅުގަނޑުމެންނަށް އަދި ތިޔަބޭފުޅުންގެ ފައިސާ ކޮންފަރމް ނުކުރެވުނެވެ. އެކަން ދިޔަނަމަ، ތިބާގެ ކޮންޓެންޓް އޮޓޮމެޓިކުން މަދު މިނިޓެއްގެ ތެރޭގައި އަންލޮކް ވާނެއެވެ."
+    "paymentConfirmTimeout": "އަޅުގަނޑުމެންނަށް އަދި ތިޔަބޭފުޅުންގެ ފައިސާ ކޮންފަރމް ނުކުރެވުނެވެ. އެކަން ދިޔަނަމަ، ތިބާގެ ކޮންޓެންޓް އޮޓޮމެޓިކުން މަދު މިނިޓެއްގެ ތެރޭގައި އަންލޮކް ވާނެއެވެ.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "އަދި ފޭވަރިޓެއް ނެތެވެ",
@@ -830,16 +940,20 @@
       "delete": "ޑިލީޓް",
       "restoreDeleted": "ރީސްޓޯރ",
       "submitReview": "ރިވިއު ކުރުމަށް ހުށަހެޅުން",
+      "resellerSettings": "ރީސެލަރ ސެޓިންގްސް",
       "publish": "ޝާއިއުކުރުން",
       "publishSubtitle": "ޕްރޮފައިލްގައި ފެންނަ ގޮތަށް ހަދާށެވެ",
       "transcodingDisabled": "ޓްރާންސްކޯޑިންގ ނިމުމުން ލިބެން ހުންނާނެއެވެ",
       "transcodingError": "ވީޑިއޯ ޓްރާންސްކޯޑް ކުރަމުންދާއިރު އެޑިޓް ނުވަތަ ޕަބްލިޝް ނުކުރެވޭނެއެވެ. ނިމުމުން އަނެއްކާވެސް މަސައްކަތް ކުރައްވާށެވެ.",
       "viewFeedback": "ރިޖެކްޝަން ސަބަބު ބަލާށެވެ",
       "publishSuccess": "އެންޓްރީ ކާމިޔާބުކަމާއެކު ޝާއިއުކޮށްފި",
-      "publishError": "އެންޓްރީ ޝާއިއު ނުކުރެވިއްޖެ. އަނެއްކާވެސް މަސައްކަތް ކުރައްވާށެވެ.",
-      "resellerSettings": "ރީސެލަރ ސެޓިންގްސް"
+      "publishError": "އެންޓްރީ ޝާއިއު ނުކުރެވިއްޖެ. އަނެއްކާވެސް މަސައްކަތް ކުރައްވާށެވެ."
     },
     "approvedHint": "ފާސްކޮށްފި · ޝާއިޢުކުރަން ތައްޔާރު (އަދި ނުފެންނަ)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "އެޑިޓް އެންޓްރީ",
     "editSuccess": "އެންޓްރީ ކާމިޔާބުކަމާއެކު އަޕްޑޭޓް ކުރެވިއްޖެއެވެ",
     "editError": "އެންޓްރީ އަޕްޑޭޓް ނުކުރެވުނެވެ. އަނެއްކާވެސް މަސައްކަތް ކުރައްވާށެވެ.",
@@ -1056,6 +1170,64 @@
       "views": "އެންމެ ގިނައިން ބަލާފައި"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "ޓިޕް އެއް ފޮނުވާށެވެ",
     "heading": "ހެއްދެވި ފަރާތަށް ތާއީދު ކުރާށެވެ",
@@ -1074,57 +1246,15 @@
     "done": "ނިމިއްޖު",
     "processing": "ތިޔަ ޓިޕް ފޮނުވަމުން..."
   },
-  "Reseller": {
-    "title": "Lumens ހޯއްދަވާ",
-    "cta": "LUMENS ހޯއްދަވާ",
-    "intro": "މި ކޮންޓެންޓް ތިޔަ ބޭފުޅާގެ އޯޑިއަންސާ ހިއްސާކުރައްވާ، އަދި ތިޔަ ބޭފުޅާގެ ލިންކް މެދުވެރިކޮށް މީހަކު ގަންނަ ކޮންމެ ފަހަރަކު ކޮމިޝަން ހޯއްދަވާ.",
-    "yourCommission": "ތިޔަ ބޭފުޅާގެ ކޮމިޝަން",
-    "commissionOrientative": "މި ރޭޓަކީ ބެލުމަށްޓަކައި ދެވިފައިވާ އެއްޗެކެވެ. ތިޔަ ބޭފުޅާގެ ހަގީގީ ކޮމިޝަން ހިސާބުކުރެވެނީ ކޮންމެ ވިޔަފާރިއެއްގެ ވަގުތުގައެވެ. މިހާރުގެ އަގު އަބަދުވެސް ދައްކަނީ އެކައުންޓް → ރީސެލަރުން ގައެވެ.",
-    "payoutWallet": "ފައިސާ ދެއްކުމުގެ ވޮލެޓް",
-    "walletHint": "ތިޔަ ބޭފުޅާގެ ކޮމިޝަން ފޮނުވޭނެ Stellar ވޮލެޓް. މިއީ ހަރަކާތްތެރި އެކައުންޓަކަށް ވާންޖެހޭނެއެވެ.",
-    "walletLabel": "Stellar ޕަބްލިކް ކީ",
-    "connectWallet": "ވޮލެޓް ގުޅުވާ",
-    "walletVerified": "ވޮލެޓް ސާބިތުކުރެވިއްޖެ — Stellar ނެޓްވޯކްގައި ހަރަކާތްތެރި.",
-    "walletNotActivated": "މި ވޮލެޓް އަދި Stellar ނެޓްވޯކްގައި ހަރަކާތްތެރި ނުވެއެވެ. ހަރަކާތްތެރި ކުރުމަށް މި އެޑްރެހަށް މަދުވެގެން 1 XLM ފޮނުވުމަށްފަހު އަލުން މަސައްކަތްކުރައްވާ.",
-    "generateLink": "ލިންކް އުފައްދާ",
-    "linkReady": "ތިޔަ ބޭފުޅާގެ ރީސެލަރ ލިންކް ތައްޔާރު. ކޮންމެ ތަނެއްގައި ހިއްސާކުރައްވާ.",
-    "manageHint": "ތިޔަ ބޭފުޅާގެ ހުރިހާ ރީސެލަރ ލިންކްތައް ކޮންމެ ވަގުތެއްގައިވެސް އެކައުންޓް → ރީސެލަރުން ގައި ހޯއްދަވައި މެނޭޖްކުރެއްވިދާނެއެވެ.",
-    "ownContent": "ތިޔަ ބޭފުޅާގެ އަމިއްލަ ކޮންޓެންޓަށް ރީސެލަރ ލިންކެއް އުފެއްދެވޭކަށް ނެތެވެ.",
-    "disabledForContent": "އުފެއްދި ފަރާތުން މި ކޮންޓެންޓަށް އަލުން ވިއްކުން ނިއްވާލާފައިވާތީ، މިހާރު ލިންކެއް އުފެއްދެވޭކަށް ނެތެވެ.",
-    "errors": {
-      "loadFailed": "ރީސެލަރ ތަފްސީލުތައް ލޯޑް ނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.",
-      "connectFailed": "ތިޔަ ބޭފުޅާގެ ވޮލެޓް ގުޅުވައި ނުދެވުނު. އަލުން މަސައްކަތްކުރައްވާ.",
-      "copyFailed": "ލިންކް ކޮޕީ ނުކުރެވުނު. އަތުން ކޮޕީކުރައްވާ.",
-      "generic": "ކޮންމެވެސް ކަމެއް ގޯސްވެއްޖެ. އަލުން މަސައްކަތްކުރައްވާ.",
-      "verifyFailed": "Stellar ނެޓްވޯކްގައި ވޮލެޓް ސާބިތުނުކުރެވުނު. އަލުން މަސައްކަތްކުރައްވާ.",
-      "wallet_format": "ސައްހަ Stellar ޕަބްލިކް ކީއެއް ޖައްސަވާ (G އިން ފެށޭ).",
-      "wallet_not_activated": "މި ވޮލެޓް އަދި Stellar ނެޓްވޯކްގައި ހަރަކާތްތެރި ނުވެއެވެ. ހަރަކާތްތެރި ކުރުމަށް މި އެޑްރެހަށް މަދުވެގެން 1 XLM ފޮނުވާ.",
-      "entry_not_found": "މި ކޮންޓެންޓް މިހާރު ނެތެވެ.",
-      "entry_not_resellable": "މި ކޮންޓެންޓް އަލުން ވިއްކޭކަށް ނެތެވެ.",
-      "own_content": "ތިޔަ ބޭފުޅާގެ އަމިއްލަ ކޮންޓެންޓަށް ރީސެލަރ ލިންކެއް އުފެއްދެވޭކަށް ނެތެވެ.",
-      "not_found": "ރީސެލަރ ލިންކް ނުފެނުނު.",
-      "forbidden": "ކުރިއަށް ދިއުމަށް ލޮގިން ވެލައްވާ."
-    }
-  },
-  "ResellerLinks": {
-    "title": "އަޅުގަނޑުގެ ރީސެލަރ ލިންކްތައް",
-    "subtitle": "ތިޔަ ބޭފުޅާ އަލުން ވިއްކަމުންދާ ކޮންޓެންޓް. ކޮންމެ ވިޔަފާރިއަކުން ކޮމިޝަން ހޯއްދެވުމަށް މި ލިންކްތައް ހިއްސާކުރައްވާ.",
-    "empty": "ތިޔަ ބޭފުޅާގެ އަދި އެއްވެސް ރީސެލަރ ލިންކެއް ނެތެވެ.",
-    "emptyHint": "ފައިސާ ދައްކާ ކޮންމެވެސް ކޮންޓެންޓެއް ހުޅުވައި ފުރަތަމަ ލިންކް އުފެއްދެވުމަށް “LUMENS ހޯއްދަވާ” އަށް ފިއްތަވާ.",
-    "loginRequired": "ތިޔަ ބޭފުޅާގެ ރީސެލަރ ލިންކްތައް ބެއްލެވުމަށް ލޮގިން ވެލައްވާ.",
-    "commission": "ކޮމިޝަން",
-    "payoutWallet": "ފައިސާ ދެއްކުމުގެ ވޮލެޓް",
-    "changeWallet": "ވޮލެޓް ބަދަލުކުރައްވާ",
-    "useConnected": "ގުޅުވާފައިވާ ވޮލެޓް ބޭނުންކުރައްވާ",
-    "saveWallet": "ރައްކާކުރައްވާ",
-    "cancel": "ކެންސަލް",
-    "copyLink": "ލިންކް ކޮޕީ",
-    "linkCopied": "ލިންކް ކޮޕީކުރެވިއްޖެ",
-    "walletUpdated": "ފައިސާ ދެއްކުމުގެ ވޮލެޓް އަޕްޑޭޓްކުރެވިއްޖެ",
-    "resaleDisabled": "އަލުން ވިއްކުން ނިއްވާލެވިފައި",
-    "resaleDisabledHint": "އުފެއްދި ފަރާތުން މި ކޮންޓެންޓަށް އަލުން ވިއްކުން ނިއްވާލައިފި. ލިންކުން އަދިވެސް ކޮންޓެންޓް ހުޅުވައެވެ، ނަމަވެސް އައު ވިޔަފާރިތަކުން ކޮމިޝަން ނުލިބޭނެއެވެ.",
-    "openContent": "ކޮންޓެންޓް ހުޅުވާ",
-    "loadError": "ތިޔަ ބޭފުޅާގެ ރީސެލަރ ލިންކްތައް ލޯޑް ނުކުރެވުނު.",
-    "retry": "އަލުން މަސައްކަތްކުރައްވާ"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

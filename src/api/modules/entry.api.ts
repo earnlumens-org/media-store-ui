@@ -8,6 +8,7 @@ import type { FeedRequestParams, PublicFeedPageDto, PublicFeedPageModel } from '
 
 import { getToken } from '@/services/tokenWorkerClient'
 
+import { apiRequest } from '../apiRequest'
 import axiosClient from '../axios/axiosClient'
 import { mapPublicEntryDtoToModel, mapPublicEntryPageDtoToModel } from '../mappers/entry.mapper'
 import { mapFeedPageDtoToModel } from '../mappers/feed.mapper'
@@ -93,4 +94,23 @@ export async function getExploreFeed (params: FeedRequestParams = {}, signal?: A
   }
   const response = await axiosClient.get<PublicFeedPageDto>(`${BASE_PATH}/feed`, { params, signal, headers })
   return mapFeedPageDtoToModel(response.data)
+}
+
+export interface StreamTokenResponseDto {
+  token: string
+  hlsReady: boolean
+  contentType: string | null
+  expiresAt: number
+}
+
+/**
+ * Mints a signed `HMAC-SHA512` (`v1.`) stream token for remote playback
+ * receivers (Chromecast / AirPlay). Works for authenticated buyers (Bearer JWT
+ * + refresh-cookie fallback) as well as anonymous visitors on free content.
+ */
+export async function createStreamToken (entryId: string): Promise<StreamTokenResponseDto> {
+  return apiRequest<StreamTokenResponseDto>(
+    `/api/media/stream-tokens/${encodeURIComponent(entryId)}`,
+    { method: 'POST' },
+  )
 }

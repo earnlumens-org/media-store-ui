@@ -25,8 +25,13 @@
     "fieldAccent": "ڕەنگی لەهجە (ئیختیاری)",
     "acceptTerms": "من مەرجەکانی فرەنچایز قبوڵ دەکەم، بەو کۆمیسیۆنەشەوە کە لە سەرەوە نیشان دراوە.",
     "createCta": "فرەنچایزەکەم دروست بکە",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "فرەنچایزەکەت ڕاستەوخۆیە!",
     "savedOk": "براندکردن نوێکرایەوە",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "گۆڕانکارییەکان پاشەکەوت بکە",
     "brandingTitle": "براندکردنی پێشەوەی فرۆشگاکان",
     "previewTitle": "پێشبینی",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "ئەم بازاڕە فرەنچایز پێشکەش ناکات.",
       "franchises_paused": "ناو تۆمارکردنی نوێی فرەنچایز لە ئێستادا وەستاوە.",
       "user_banned": "ناتوانیت فرەنچایز لەم بازاڕەدا دروست بکەیت.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "ناونیشانی پێشانگای فرۆشگا هەڵبژێرە.",
       "slug_format": "٣-٣٠ پیتی بچووک، ژمارە یان هێڵکاری بەکاربهێنە.",
       "slug_taken": "ئەو ناونیشانەی پێشانگای فرۆشگاکە پێشتر وەرگیراوە.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "ئەم جزدانە هێشتا لە تۆڕی Stellar چالاک نییە. بەلایەنی کەمەوە 1 XLM بنێرە بۆ ئەم ناونیشانە بۆ چالاککردنی."
     }
   },
+  "Reseller": {
+    "title": "Lumens بەدەست بهێنە",
+    "cta": "LUMENS بەدەست بهێنە",
+    "intro": "ئەم ناوەڕۆکە لەگەڵ بینەرانت هاوبەش بکە و هەر جارێک کەسێک لە ڕێگەی بەستەرەکەتەوە بیکڕێت کۆمیسیۆن بەدەست بهێنە.",
+    "yourCommission": "کۆمیسیۆنەکەت",
+    "commissionOrientative": "ئەم ڕێژەیە ڕێنمایییە. کۆمیسیۆنی ڕاستەقینەت لە کاتی هەر فرۆشتنێکدا هەژمار دەکرێت. بەهای ئێستا هەمیشە لە هەژمار → فرۆشتنەوەکان پیشان دەدرێت.",
+    "payoutWallet": "جزدانی پارەدان",
+    "walletHint": "ئەو جزدانی Stellar کە کۆمیسیۆنەکەت بۆی دەنێردرێت. دەبێت هەژمارێکی چالاک بێت.",
+    "walletLabel": "کلیلی گشتی Stellar",
+    "connectWallet": "جزدان پەیوەست بکە",
+    "walletVerified": "جزدان پشتڕاست کرایەوە — چالاکە لە تۆڕی Stellar.",
+    "walletNotActivated": "ئەم جزدانە هێشتا لە تۆڕی Stellar چالاک نییە. بۆ چالاککردنی لانیکەم ١ XLM بۆ ئەم ناونیشانە بنێرە، پاشان دووبارە هەوڵ بدەرەوە.",
+    "generateLink": "بەستەر دروست بکە",
+    "linkReady": "بەستەری فرۆشتنەوەکەت ئامادەیە. لە هەر شوێنێک هاوبەشی بکە.",
+    "manageHint": "دەتوانیت هەموو بەستەرەکانی فرۆشتنەوەت هەر کاتێک لە هەژمار → فرۆشتنەوەکان بدۆزیتەوە و بەڕێوەیان ببەیت.",
+    "ownContent": "ناتوانیت بەستەری فرۆشتنەوە بۆ ناوەڕۆکی خۆت دروست بکەیت.",
+    "disabledForContent": "دروستکەر فرۆشتنەوەی بۆ ئەم ناوەڕۆکە ناچالاک کردووە، بۆیە ئێستا ناتوانرێت بەستەر دروست بکرێت.",
+    "errors": {
+      "loadFailed": "نەتوانرا وردەکارییەکانی فرۆشتنەوە باربکرێن. تکایە دووبارە هەوڵ بدەرەوە.",
+      "connectFailed": "نەتوانرا جزدانەکەت پەیوەست بکرێت. تکایە دووبارە هەوڵ بدەرەوە.",
+      "copyFailed": "نەتوانرا بەستەرەکە کۆپی بکرێت. بە دەست کۆپیی بکە.",
+      "generic": "شتێک هەڵە ڕوویدا. تکایە دووبارە هەوڵ بدەرەوە.",
+      "verifyFailed": "نەتوانرا جزدانەکە لە تۆڕی Stellar پشتڕاست بکرێتەوە. تکایە دووبارە هەوڵ بدەرەوە.",
+      "wallet_format": "کلیلێکی گشتی Stellar ی دروست بنووسە (بە G دەست پێدەکات).",
+      "wallet_not_activated": "ئەم جزدانە هێشتا لە تۆڕی Stellar چالاک نییە. بۆ چالاککردنی لانیکەم ١ XLM بۆ ئەم ناونیشانە بنێرە.",
+      "entry_not_found": "ئەم ناوەڕۆکە چیتر بوونی نییە.",
+      "entry_not_resellable": "ئەم ناوەڕۆکە ناتوانرێت بفرۆشرێتەوە.",
+      "own_content": "ناتوانیت بەستەری فرۆشتنەوە بۆ ناوەڕۆکی خۆت دروست بکەیت.",
+      "not_found": "بەستەری فرۆشتنەوە نەدۆزرایەوە.",
+      "forbidden": "بۆ بەردەوامبوون بچۆرە ژوورەوە."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "بەستەرەکانی فرۆشتنەوەم",
+    "subtitle": "ئەو ناوەڕۆکەی کە دەیفرۆشیتەوە. ئەم بەستەرانە هاوبەش بکە بۆ بەدەستهێنانی کۆمیسیۆن لە هەر فرۆشتنێک.",
+    "empty": "هێشتا هیچ بەستەرێکی فرۆشتنەوەت نییە.",
+    "emptyHint": "هەر ناوەڕۆکێکی پارەدراو بکەرەوە و “LUMENS بەدەست بهێنە” لێ بدە بۆ دروستکردنی یەکەم بەستەرت.",
+    "loginRequired": "بۆ بینینی بەستەرەکانی فرۆشتنەوەت بچۆرە ژوورەوە.",
+    "commission": "کۆمیسیۆن",
+    "payoutWallet": "جزدانی پارەدان",
+    "changeWallet": "جزدان بگۆڕە",
+    "useConnected": "جزدانی پەیوەستکراو بەکاربهێنە",
+    "saveWallet": "پاشەکەوت بکە",
+    "cancel": "پاشگەزبوونەوە",
+    "copyLink": "بەستەر کۆپی بکە",
+    "linkCopied": "بەستەر کۆپی کرا",
+    "walletUpdated": "جزدانی پارەدان نوێکرایەوە",
+    "resaleDisabled": "فرۆشتنەوە ناچالاک کراوە",
+    "resaleDisabledHint": "دروستکەر فرۆشتنەوەی بۆ ئەم ناوەڕۆکە ناچالاک کرد. بەستەرەکە هێشتا ناوەڕۆکەکە دەکاتەوە، بەڵام فرۆشتنی نوێ کۆمیسیۆنی بۆ نایەت.",
+    "openContent": "ناوەڕۆک بکەرەوە",
+    "loadError": "نەتوانرا بەستەرەکانی فرۆشتنەوەت باربکرێن.",
+    "retry": "دووبارە هەوڵ بدەرەوە"
+  },
   "TenantNotFound": {
     "title": "ئەم tenant ـە بوونی نییە",
     "body": "ئەو ژێر دۆمەینەی کە هەوڵی گەیشتن پێی دەدەیت لەگەڵ هیچ بازاڕێکی چالاک لە EarnLumens ناگونجێت.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "بڕۆ بۆ earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens سیستەمێکی 3 لێدان بەکاردەهێنێت کە لە گەورەترین پلاتفۆرمە ڤیدیۆییەکانەوە ئیلهام وەرگیراوە. هەموو سەرپێچییەک لەلایەن بەڕێوەبەرێکی مرۆییەوە پێداچوونەوەی بۆ دەکرێت پێش ئەوەی مانگرتن تۆمار بکرێت.",
@@ -129,6 +222,10 @@
     "includeMulti": "ناوەڕۆکی بێ زمان لەخۆ بگرێت",
     "includeMultiHint": "ناوەڕۆکێک کە زمانێکی باڵادەستی تێدا نییە: مۆسیقای ئامێری، وێنە/هونەری ئەبستراکت، یان ماددەیەک کە چەند زمانێک بە نزیکەیی بە شێوەیەکی یەکسان تێکەڵ دەکات. پێشنیاری کرد.",
     "warnEmpty": "بەبێ ئەوەی هیچ زمانێک هەڵبژێردرابێت و ناوەڕۆکی بێ زمان لەکاربخرێت، فیدەکەت بەتاڵ دەبێت. بەلایەنی کەمەوە زمانێک هەڵبژێرە یان ناوەڕۆکی بێ زمان چالاک بکە.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} لانگس",
     "gridChipTooltip": "ئەم تۆڕە بەپێی زمانی ناوەڕۆک فلتەر دەکرێت. بۆ گۆڕینی کلیک بکە.",
     "emptyByLanguageTitle": "هیچ ناوەڕۆکێک بە زمانەکانتان نییە",
@@ -148,6 +245,8 @@
     "themes": "تەوەرەکان",
     "close": "داخستن",
     "cancel": "ڕەتکردنەوە",
+    "copy": "کۆپی",
+    "copied": "کۆپی کرا",
     "pleaseWait": "تکایە چاوەڕوان بن",
     "operationFailedPleaseTryAgain": "ئۆپەراسیۆنەکە شکستی هێنا. تکایە دووبارە هەوڵبدەرەوە",
     "save": "هەڵگرتن",
@@ -229,6 +328,8 @@
     "titleAZ": "ناونیشان A-Z",
     "noItemsMatchFilters": "هیچ شتێک لەگەڵ فلتەرەکانتدا ناگونجێت",
     "collectionEmpty": "ئەم کۆمەڵەیە بەتاڵە",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "فلتەرەکان پاک بکەرەوە",
     "aboutThisCollection": "دەربارەی ئەم کۆمەڵەیە",
     "total": "کۆ",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "لە دڵخوازەکان لابراوە",
     "linkCopied": "بەستەرەکە کۆپی کراوە بۆ کلیپبۆرد",
     "tooManyRequests": "داواکاری زۆر. تکایە ساتێک چاوەڕێ بکە و دووبارە هەوڵبدەرەوە.",
-    "copy": "کۆپی",
-    "copied": "کۆپی کرا",
     "installBannerTitle": "{name} دابمەزرێنە",
     "installBannerSubtitle": "بە یەک لێدان بچۆ ژوورەوە",
-    "installBannerCta": "دامەزراندن"
+    "installBannerCta": "دامەزراندن",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "هەڵبژێرەری تەوەر",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "یاساکانی بڵاوکردنەوەی ناوەڕۆک لە tenant ـی سەرەکی و نموونەکانی داهاتوودا",
     "myFranchise": "فرەنچایزی من",
     "myFranchiseHint": "لە ژێر ئەم بازاڕەدا پێشانگای فرۆشگای خۆت بکەرەوە و بەڕێوەی ببە",
+    "myResellerLinks": "فرۆشتنەوەکان",
+    "myResellerLinksHint": "ئەو ناوەڕۆکەی کە دەیفرۆشیتەوە و بەستەرەکانی کۆمیسیۆنت بەڕێوە ببە",
     "badgeSection": "بڕوانامەی شین",
     "badgeActive": "بڕوانامەی شینەکەت چالاکە",
     "badgeType": "جۆری بڕوانامە",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "هیچ ماوەی بەسەرچوون نییە",
     "badgeNone": "هێشتا بڕوانامەی شین چالاکت نییە",
     "badgeNoneHint": "بڕوانامەی شینەکەت چالاک بکە بۆ داوای دروستکردنی tenant و دەستگەیشتن بە ئامرازە پێشکەوتووەکان.",
-    "badgeGetAccess": "چالاککردنی بڕوانامەی شین",
-    "myResellerLinks": "فرۆشتنەوەکان",
-    "myResellerLinksHint": "ئەو ناوەڕۆکەی کە دەیفرۆشیتەوە و بەستەرەکانی کۆمیسیۆنت بەڕێوە ببە"
+    "badgeGetAccess": "چالاککردنی بڕوانامەی شین"
   },
   "AppBar": {
     "home": "ماڵەوە",
@@ -604,6 +705,17 @@
       "goToWallet": "بڕۆ بۆ جزدان",
       "addAnother": "جزدانێکی تر زیاد بکە"
     },
+    "reseller": {
+      "title": "فرۆشتنەوەکان",
+      "hint": "ڕێگە بە کەسانی تر بدە ناوەڕۆکەکەت هاوبەش بکەن و لە هەر فرۆشتنێک کۆمیسیۆن بەدەست بهێنن، کە لە بەشی تۆوە دەبڕدرێت.",
+      "commissionLabel": "کۆمیسیۆنی فرۆشتنەوە",
+      "commissionHint": "لە نێوان ٥٪ و ٢٠٪ی نرخی گشتی. بنەڕەت ١٠٪."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "بارکردن",
       "uploading": "بارکردن...",
@@ -657,12 +769,6 @@
       "title": "بارکردن تەواو بووە!",
       "draftMessage": "{type} ی تۆ وەک ڕەشنووسێک پاشەکەوت کراوە. دەتوانیت لە هەر کاتێکدا لە Creator Studio دەستکاری بکەیت یان پێشکەشی بکەیت.",
       "reviewMessage": "{type} ی تۆ پێشکەش کراوە بۆ پێداچوونەوە. کاتێک پەسەند کرا ئاگادار دەکرێیتەوە."
-    },
-    "reseller": {
-      "title": "فرۆشتنەوەکان",
-      "hint": "ڕێگە بە کەسانی تر بدە ناوەڕۆکەکەت هاوبەش بکەن و لە هەر فرۆشتنێک کۆمیسیۆن بەدەست بهێنن، کە لە بەشی تۆوە دەبڕدرێت.",
-      "commissionLabel": "کۆمیسیۆنی فرۆشتنەوە",
-      "commissionHint": "لە نێوان ٥٪ و ٢٠٪ی نرخی گشتی. بنەڕەت ١٠٪."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "دووبارە هەوڵبدەرەوە",
     "walletNotActivated": "جزدانەکەت هێشتا لە تۆڕی Stellar چالاک نییە. پێش کڕین بەلایەنی کەمەوە 1 XLM بنێرە بۆ چالاککردنی.",
     "contentWalletInactive": "ئەم ناوەڕۆکە لە ئێستادا ناتوانرێت بکڕدرێت: یەکێک لە جزدانەکانی پارەدانەکەی لە تۆڕی Stellar چالاک نەماوە. تکایە دواتر هەوڵبدەرەوە.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "بڕۆ بۆ جزدان",
     "paymentInProgress": "هێشتا پارەی پێشووت لە تۆڕی Stellar پشتڕاست دەکرێتەوە. تکایە چەند خولەکێک چاوەڕێ بکە و دووبارە هەوڵبدەرەوە.",
     "walletAccountMismatch": "ئەو جزدانەی کە بە ئەکاونتێکی جیاواز واژۆ کراوە لەوەی کە هەڵبژێردراوە. بگۆڕە بۆ ئەو ئەکاونتە هەڵبژێردراوەی لە جزدانەکەتدا هەیە و دووبارە هەوڵبدەرەوە.",
     "walletReconnectRequired": "دانیشتنی جزدانەکەت بەسەرچووە یان بەردەست نییە. تکایە جزدانەکەت بەیەکەوە ببەستەوە و دووبارە هەوڵبدەرەوە.",
     "franchiseSelfPurchase": "خاوەن فرەنچایزەکان ناتوانن لە ڕێگەی فرەنچایزی خۆیانەوە بکڕن. تکایە لەبری ئەوە لە فرۆشگای سەرەکی بکڕە.",
     "confirmingPayment": "پشتڕاستکردنەوەی پارەکەت لەسەر تۆڕی Stellar... ئەمە بەزۆری چەند چرکەیەکی دەوێت.",
-    "paymentConfirmTimeout": "هێشتا نەمانتوانی پارەکەت پشتڕاست بکەینەوە. ئەگەر تێپەڕی، ناوەڕۆکەکەت لە ماوەی چەند خولەکێکدا بە شێوەیەکی ئۆتۆماتیکی دەکرێتەوە."
+    "paymentConfirmTimeout": "هێشتا نەمانتوانی پارەکەت پشتڕاست بکەینەوە. ئەگەر تێپەڕی، ناوەڕۆکەکەت لە ماوەی چەند خولەکێکدا بە شێوەیەکی ئۆتۆماتیکی دەکرێتەوە.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "هێشتا هیچ شتێکی دڵخواز نییە",
@@ -830,16 +940,20 @@
       "delete": "سڕینەوە",
       "restoreDeleted": "گەڕاندنەوە",
       "submitReview": "پێشکەشکردن بۆ پێداچوونەوە",
+      "resellerSettings": "ڕێکخستنەکانی فرۆشتنەوە",
       "publish": "بڵاوکردنەوە",
       "publishSubtitle": "بیکە لە پڕۆفایلی خۆتدا دیار بێت",
       "transcodingDisabled": "بەردەستە کاتێک ترانسکۆد تەواو بوو",
       "transcodingError": "ناتوانرێت دەستکاری بکرێت یان بڵاوبکرێتەوە لەکاتێکدا ڤیدیۆکە کۆد دەگۆڕێت. تکایە کاتێک تەواو بوو دووبارە هەوڵبدەرەوە.",
       "viewFeedback": "بینینی هۆکاری ڕەتکردنەوە",
       "publishSuccess": "نووسینەکە بە سەرکەوتوویی بڵاوکرایەوە",
-      "publishError": "شکستی هێنا لە بڵاوکردنەوەی نووسینەکە. تکایە دووبارە هەوڵبدەرەوە.",
-      "resellerSettings": "ڕێکخستنەکانی فرۆشتنەوە"
+      "publishError": "شکستی هێنا لە بڵاوکردنەوەی نووسینەکە. تکایە دووبارە هەوڵبدەرەوە."
     },
     "approvedHint": "پەسەندکراوە · ئامادەیە بۆ بڵاوکردنەوە (هێشتا دیار نییە)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "دەستکاریکردنی زانیاری",
     "editSuccess": "نووسینەکە بە سەرکەوتوویی نوێکرایەوە",
     "editError": "شکستی هێنا لە نوێکردنەوەی نووسینەکە. تکایە دووبارە هەوڵبدەرەوە.",
@@ -1056,6 +1170,64 @@
       "views": "زۆرترین بینراو"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "ئامۆژگارییەک بنێرە",
     "heading": "پشتگیری دروستکەر بکە",
@@ -1074,57 +1246,15 @@
     "done": "تەواو بوو",
     "processing": "ناردنی ئامۆژگاریەکەت..."
   },
-  "Reseller": {
-    "title": "Lumens بەدەست بهێنە",
-    "cta": "LUMENS بەدەست بهێنە",
-    "intro": "ئەم ناوەڕۆکە لەگەڵ بینەرانت هاوبەش بکە و هەر جارێک کەسێک لە ڕێگەی بەستەرەکەتەوە بیکڕێت کۆمیسیۆن بەدەست بهێنە.",
-    "yourCommission": "کۆمیسیۆنەکەت",
-    "commissionOrientative": "ئەم ڕێژەیە ڕێنمایییە. کۆمیسیۆنی ڕاستەقینەت لە کاتی هەر فرۆشتنێکدا هەژمار دەکرێت. بەهای ئێستا هەمیشە لە هەژمار → فرۆشتنەوەکان پیشان دەدرێت.",
-    "payoutWallet": "جزدانی پارەدان",
-    "walletHint": "ئەو جزدانی Stellar کە کۆمیسیۆنەکەت بۆی دەنێردرێت. دەبێت هەژمارێکی چالاک بێت.",
-    "walletLabel": "کلیلی گشتی Stellar",
-    "connectWallet": "جزدان پەیوەست بکە",
-    "walletVerified": "جزدان پشتڕاست کرایەوە — چالاکە لە تۆڕی Stellar.",
-    "walletNotActivated": "ئەم جزدانە هێشتا لە تۆڕی Stellar چالاک نییە. بۆ چالاککردنی لانیکەم ١ XLM بۆ ئەم ناونیشانە بنێرە، پاشان دووبارە هەوڵ بدەرەوە.",
-    "generateLink": "بەستەر دروست بکە",
-    "linkReady": "بەستەری فرۆشتنەوەکەت ئامادەیە. لە هەر شوێنێک هاوبەشی بکە.",
-    "manageHint": "دەتوانیت هەموو بەستەرەکانی فرۆشتنەوەت هەر کاتێک لە هەژمار → فرۆشتنەوەکان بدۆزیتەوە و بەڕێوەیان ببەیت.",
-    "ownContent": "ناتوانیت بەستەری فرۆشتنەوە بۆ ناوەڕۆکی خۆت دروست بکەیت.",
-    "disabledForContent": "دروستکەر فرۆشتنەوەی بۆ ئەم ناوەڕۆکە ناچالاک کردووە، بۆیە ئێستا ناتوانرێت بەستەر دروست بکرێت.",
-    "errors": {
-      "loadFailed": "نەتوانرا وردەکارییەکانی فرۆشتنەوە باربکرێن. تکایە دووبارە هەوڵ بدەرەوە.",
-      "connectFailed": "نەتوانرا جزدانەکەت پەیوەست بکرێت. تکایە دووبارە هەوڵ بدەرەوە.",
-      "copyFailed": "نەتوانرا بەستەرەکە کۆپی بکرێت. بە دەست کۆپیی بکە.",
-      "generic": "شتێک هەڵە ڕوویدا. تکایە دووبارە هەوڵ بدەرەوە.",
-      "verifyFailed": "نەتوانرا جزدانەکە لە تۆڕی Stellar پشتڕاست بکرێتەوە. تکایە دووبارە هەوڵ بدەرەوە.",
-      "wallet_format": "کلیلێکی گشتی Stellar ی دروست بنووسە (بە G دەست پێدەکات).",
-      "wallet_not_activated": "ئەم جزدانە هێشتا لە تۆڕی Stellar چالاک نییە. بۆ چالاککردنی لانیکەم ١ XLM بۆ ئەم ناونیشانە بنێرە.",
-      "entry_not_found": "ئەم ناوەڕۆکە چیتر بوونی نییە.",
-      "entry_not_resellable": "ئەم ناوەڕۆکە ناتوانرێت بفرۆشرێتەوە.",
-      "own_content": "ناتوانیت بەستەری فرۆشتنەوە بۆ ناوەڕۆکی خۆت دروست بکەیت.",
-      "not_found": "بەستەری فرۆشتنەوە نەدۆزرایەوە.",
-      "forbidden": "بۆ بەردەوامبوون بچۆرە ژوورەوە."
-    }
-  },
-  "ResellerLinks": {
-    "title": "بەستەرەکانی فرۆشتنەوەم",
-    "subtitle": "ئەو ناوەڕۆکەی کە دەیفرۆشیتەوە. ئەم بەستەرانە هاوبەش بکە بۆ بەدەستهێنانی کۆمیسیۆن لە هەر فرۆشتنێک.",
-    "empty": "هێشتا هیچ بەستەرێکی فرۆشتنەوەت نییە.",
-    "emptyHint": "هەر ناوەڕۆکێکی پارەدراو بکەرەوە و “LUMENS بەدەست بهێنە” لێ بدە بۆ دروستکردنی یەکەم بەستەرت.",
-    "loginRequired": "بۆ بینینی بەستەرەکانی فرۆشتنەوەت بچۆرە ژوورەوە.",
-    "commission": "کۆمیسیۆن",
-    "payoutWallet": "جزدانی پارەدان",
-    "changeWallet": "جزدان بگۆڕە",
-    "useConnected": "جزدانی پەیوەستکراو بەکاربهێنە",
-    "saveWallet": "پاشەکەوت بکە",
-    "cancel": "پاشگەزبوونەوە",
-    "copyLink": "بەستەر کۆپی بکە",
-    "linkCopied": "بەستەر کۆپی کرا",
-    "walletUpdated": "جزدانی پارەدان نوێکرایەوە",
-    "resaleDisabled": "فرۆشتنەوە ناچالاک کراوە",
-    "resaleDisabledHint": "دروستکەر فرۆشتنەوەی بۆ ئەم ناوەڕۆکە ناچالاک کرد. بەستەرەکە هێشتا ناوەڕۆکەکە دەکاتەوە، بەڵام فرۆشتنی نوێ کۆمیسیۆنی بۆ نایەت.",
-    "openContent": "ناوەڕۆک بکەرەوە",
-    "loadError": "نەتوانرا بەستەرەکانی فرۆشتنەوەت باربکرێن.",
-    "retry": "دووبارە هەوڵ بدەرەوە"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

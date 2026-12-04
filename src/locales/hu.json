@@ -25,8 +25,13 @@
     "fieldAccent": "Kiemelő szín (opcionális)",
     "acceptTerms": "Elfogadom a franchise feltételeit, beleértve a fent látható jutalékot is.",
     "createCta": "Saját franchise létrehozása",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "A franchise-od él!",
     "savedOk": "A márkaarculat frissítve",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Módosítások mentése",
     "brandingTitle": "Kirakat márkaarculata",
     "previewTitle": "Előnézet",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Ez a piactér nem kínál franchise-okat.",
       "franchises_paused": "Az új franchise-regisztrációk jelenleg szünetelnek.",
       "user_banned": "Ezen a piactéren nem hozhatsz létre franchise-t.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Válassz kirakatcímet.",
       "slug_format": "Használj 3–30 kisbetűt, számot vagy kötőjelet.",
       "slug_taken": "Ez a kirakatcím már foglalt.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Ez a tárca még nem aktív a Stellar hálózaton. Küldj legalább 1 XLM-et erre a címre az aktiválásához."
     }
   },
+  "Reseller": {
+    "title": "Keress Lumenst",
+    "cta": "KERESS LUMENST",
+    "intro": "Oszd meg ezt a tartalmat a közönségeddel, és keress jutalékot minden alkalommal, amikor valaki a linkeden keresztül vásárol.",
+    "yourCommission": "A jutalékod",
+    "commissionOrientative": "Ez az arány tájékoztató jellegű. A tényleges jutalékodat minden eladáskor számítjuk ki. Az aktuális érték mindig a Fiók → Viszonteladók menüben látható.",
+    "payoutWallet": "Kifizetési tárca",
+    "walletHint": "A Stellar-tárca, ahová a jutalékodat küldjük. Aktív fióknak kell lennie.",
+    "walletLabel": "Stellar nyilvános kulcs",
+    "connectWallet": "Tárca csatlakoztatása",
+    "walletVerified": "Tárca ellenőrizve — aktív a Stellar-hálózaton.",
+    "walletNotActivated": "Ez a tárca még nem aktív a Stellar-hálózaton. Küldj legalább 1 XLM-et erre a címre az aktiváláshoz, majd próbáld újra.",
+    "generateLink": "Link létrehozása",
+    "linkReady": "A viszonteladói linked készen áll. Oszd meg bárhol.",
+    "manageHint": "Az összes viszonteladói linkedet bármikor megtalálhatod és kezelheted a Fiók → Viszonteladók menüben.",
+    "ownContent": "Nem hozhatsz létre viszonteladói linket a saját tartalmadhoz.",
+    "disabledForContent": "A készítő letiltotta a viszonteladást ehhez a tartalomhoz, ezért most nem hozható létre link.",
+    "errors": {
+      "loadFailed": "Nem sikerült betölteni a viszonteladói adatokat. Próbáld újra.",
+      "connectFailed": "Nem sikerült csatlakoztatni a tárcádat. Próbáld újra.",
+      "copyFailed": "Nem sikerült másolni a linket. Másold ki kézzel.",
+      "generic": "Valami hiba történt. Próbáld újra.",
+      "verifyFailed": "Nem sikerült ellenőrizni a tárcát a Stellar-hálózaton. Próbáld újra.",
+      "wallet_format": "Adj meg egy érvényes Stellar nyilvános kulcsot (G-vel kezdődik).",
+      "wallet_not_activated": "Ez a tárca még nem aktív a Stellar-hálózaton. Küldj legalább 1 XLM-et erre a címre az aktiváláshoz.",
+      "entry_not_found": "Ez a tartalom már nem létezik.",
+      "entry_not_resellable": "Ez a tartalom nem értékesíthető tovább.",
+      "own_content": "Nem hozhatsz létre viszonteladói linket a saját tartalmadhoz.",
+      "not_found": "A viszonteladói link nem található.",
+      "forbidden": "A folytatáshoz jelentkezz be."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Viszonteladói linkjeim",
+    "subtitle": "Tartalom, amelyet viszonteladsz. Oszd meg ezeket a linkeket, hogy minden eladás után jutalékot keress.",
+    "empty": "Még nincsenek viszonteladói linkjeid.",
+    "emptyHint": "Nyiss meg bármilyen fizetős tartalmat, és koppints a „KERESS LUMENST” gombra az első linked létrehozásához.",
+    "loginRequired": "Jelentkezz be a viszonteladói linkjeid megtekintéséhez.",
+    "commission": "Jutalék",
+    "payoutWallet": "Kifizetési tárca",
+    "changeWallet": "Tárca módosítása",
+    "useConnected": "Csatlakoztatott tárca használata",
+    "saveWallet": "Mentés",
+    "cancel": "Mégse",
+    "copyLink": "Link másolása",
+    "linkCopied": "Link másolva",
+    "walletUpdated": "Kifizetési tárca frissítve",
+    "resaleDisabled": "Viszonteladás letiltva",
+    "resaleDisabledHint": "A készítő letiltotta a viszonteladást ehhez a tartalomhoz. A link továbbra is megnyitja a tartalmat, de az új eladások nem hoznak jutalékot.",
+    "openContent": "Tartalom megnyitása",
+    "loadError": "Nem sikerült betölteni a viszonteladói linkjeidet.",
+    "retry": "Újra"
+  },
   "TenantNotFound": {
     "title": "Ez a tenant nem létezik",
     "body": "Az elérni kívánt aldomain nem egyezik egyetlen aktív EarnLumens piactérrel sem.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Ugrás az earnlumens.org oldalra"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "Az EarnLumens a legnagyobb videóplatformok által ihletett 3 figyelmeztetéses rendszert használ. Minden szabálysértést emberi moderátor vizsgál felül, mielőtt a figyelmeztetés rögzül.",
@@ -129,6 +222,10 @@
     "includeMulti": "Nyelvfüggetlen tartalom megjelenítése",
     "includeMultiHint": "Domináns nyelv nélküli tartalom: instrumentális zene, absztrakt képek/művészet, vagy több nyelvet nagyjából egyenlően keverő anyag. Ajánlott.",
     "warnEmpty": "Ha nincs kiválasztott nyelv, és a nyelvfüggetlen tartalom ki van kapcsolva, a hírfolyamod üres lenne. Válassz legalább egy nyelvet, vagy engedélyezd a nyelvfüggetlen tartalmat.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} nyelv",
     "gridChipTooltip": "Ez a rács tartalmi nyelv szerint van szűrve. Kattints a módosításhoz.",
     "emptyByLanguageTitle": "Nincs tartalom a nyelveiden",
@@ -148,6 +245,8 @@
     "themes": "Témák",
     "close": "Bezárás",
     "cancel": "Mégse",
+    "copy": "Másolás",
+    "copied": "Másolva",
     "pleaseWait": "Kérjük, várj",
     "operationFailedPleaseTryAgain": "A művelet sikertelen. Kérjük, próbáld újra",
     "save": "Mentés",
@@ -229,6 +328,8 @@
     "titleAZ": "Cím A-Z",
     "noItemsMatchFilters": "Nincs a szűrőknek megfelelő elem",
     "collectionEmpty": "Ez a gyűjtemény üres",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Szűrők törlése",
     "aboutThisCollection": "A gyűjteményről",
     "total": "összesen",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Eltávolítva a kedvencekből",
     "linkCopied": "Hivatkozás a vágólapra másolva",
     "tooManyRequests": "Túl sok kérés. Kérjük, várj egy kicsit, majd próbáld újra.",
-    "copy": "Másolás",
-    "copied": "Másolva",
     "installBannerTitle": "Telepítse a {name} alkalmazást",
     "installBannerSubtitle": "Belépés egyetlen érintéssel",
-    "installBannerCta": "Telepítés"
+    "installBannerCta": "Telepítés",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Témaválasztó",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "A fő tenantban és a jövőbeli példányokban történő tartalomközzététel szabályai",
     "myFranchise": "Saját franchise",
     "myFranchiseHint": "Nyisd meg és kezeld saját kirakatodat ezen a piactéren belül",
+    "myResellerLinks": "Viszonteladók",
+    "myResellerLinksHint": "Kezeld a viszonteladott tartalmadat és a jutaléklinkjeidet",
     "badgeSection": "Kék hitelesítés",
     "badgeActive": "A kék hitelesítésed aktív",
     "badgeType": "Hitelesítés típusa",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Nincs lejárat",
     "badgeNone": "Még nincs aktív kék hitelesítésed",
     "badgeNoneHint": "Aktiváld a kék hitelesítésedet tenant létrehozásának kéréséhez és haladó eszközök eléréséhez.",
-    "badgeGetAccess": "Kék hitelesítés aktiválása",
-    "myResellerLinks": "Viszonteladók",
-    "myResellerLinksHint": "Kezeld a viszonteladott tartalmadat és a jutaléklinkjeidet"
+    "badgeGetAccess": "Kék hitelesítés aktiválása"
   },
   "AppBar": {
     "home": "Főoldal",
@@ -604,6 +705,17 @@
       "goToWallet": "Ugrás a tárcához",
       "addAnother": "Másik tárca hozzáadása"
     },
+    "reseller": {
+      "title": "Viszonteladók",
+      "hint": "Engedd, hogy mások megosszák a tartalmadat, és minden eladás után jutalékot keressenek, amelyet a te részesedésedből vonunk le.",
+      "commissionLabel": "Viszonteladói jutalék",
+      "commissionHint": "A teljes ár 5% és 20% között. Alapértelmezett 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Feltöltés",
       "uploading": "Feltöltés...",
@@ -657,12 +769,6 @@
       "title": "Feltöltés kész!",
       "draftMessage": "A(z) {type} piszkozatként mentve. Bármikor szerkesztheted vagy beküldheted a Creator Studio-ból.",
       "reviewMessage": "A(z) {type} beküldve felülvizsgálatra. Értesítést kapsz, amint jóváhagyták."
-    },
-    "reseller": {
-      "title": "Viszonteladók",
-      "hint": "Engedd, hogy mások megosszák a tartalmadat, és minden eladás után jutalékot keressenek, amelyet a te részesedésedből vonunk le.",
-      "commissionLabel": "Viszonteladói jutalék",
-      "commissionHint": "A teljes ár 5% és 20% között. Alapértelmezett 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Próbáld újra",
     "walletNotActivated": "A tárcád még nem aktív a Stellar hálózaton. Vásárlás előtt küldj legalább 1 XLM-et az aktiválásához.",
     "contentWalletInactive": "Ez a tartalom most nem vásárolható meg: az egyik kifizetési tárcája már nem aktív a Stellar hálózaton. Kérjük, próbáld újra később.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Ugrás a tárcához",
     "paymentInProgress": "Az előző fizetésed megerősítése még folyamatban van a Stellar hálózaton. Kérjük, várj néhány percet, majd próbáld újra.",
     "walletAccountMismatch": "A tárca másik fiókkal írt alá, mint amelyik ki volt választva. Válts a kiválasztott fiókra a tárcádban, és próbáld újra.",
     "walletReconnectRequired": "A tárcamunkameneted lejárt vagy nem érhető el. Kérjük, csatlakoztasd újra a tárcádat, és próbáld újra.",
     "franchiseSelfPurchase": "A franchise-tulajdonosok nem vásárolhatnak a saját franchise-ukon keresztül. Kérjük, vásárolj inkább a fő üzletből.",
     "confirmingPayment": "Fizetésed megerősítése a Stellar hálózaton… Ez általában néhány másodpercig tart.",
-    "paymentConfirmTimeout": "Még nem tudtuk megerősíteni a fizetésedet. Ha sikeresen átment, a tartalmad néhány percen belül automatikusan feloldódik."
+    "paymentConfirmTimeout": "Még nem tudtuk megerősíteni a fizetésedet. Ha sikeresen átment, a tartalmad néhány percen belül automatikusan feloldódik.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Még nincsenek kedvencek",
@@ -830,16 +940,20 @@
       "delete": "Törlés",
       "restoreDeleted": "Visszaállítás",
       "submitReview": "Beküldés felülvizsgálatra",
+      "resellerSettings": "Viszonteladói beállítások",
       "publish": "Közzététel",
       "publishSubtitle": "Láthatóvá teszi a profilodon",
       "transcodingDisabled": "Elérhető, amint az átkódolás befejeződik",
       "transcodingError": "A videó átkódolása közben nem szerkeszthető és nem tehető közzé. Próbáld újra, amikor befejeződik.",
       "viewFeedback": "Elutasítás okának megtekintése",
       "publishSuccess": "Bejegyzés sikeresen közzétéve",
-      "publishError": "Nem sikerült közzétenni a bejegyzést. Kérjük, próbáld újra.",
-      "resellerSettings": "Viszonteladói beállítások"
+      "publishError": "Nem sikerült közzétenni a bejegyzést. Kérjük, próbáld újra."
     },
     "approvedHint": "Jóváhagyva · közzétételre kész (még nem látható)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Bejegyzés szerkesztése",
     "editSuccess": "Bejegyzés sikeresen frissítve",
     "editError": "Nem sikerült frissíteni a bejegyzést. Kérjük, próbáld újra.",
@@ -1056,6 +1170,64 @@
       "views": "Legnézettebb"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Borravaló küldése",
     "heading": "Támogasd az alkotót",
@@ -1074,57 +1246,15 @@
     "done": "Kész",
     "processing": "Borravaló küldése…"
   },
-  "Reseller": {
-    "title": "Keress Lumenst",
-    "cta": "KERESS LUMENST",
-    "intro": "Oszd meg ezt a tartalmat a közönségeddel, és keress jutalékot minden alkalommal, amikor valaki a linkeden keresztül vásárol.",
-    "yourCommission": "A jutalékod",
-    "commissionOrientative": "Ez az arány tájékoztató jellegű. A tényleges jutalékodat minden eladáskor számítjuk ki. Az aktuális érték mindig a Fiók → Viszonteladók menüben látható.",
-    "payoutWallet": "Kifizetési tárca",
-    "walletHint": "A Stellar-tárca, ahová a jutalékodat küldjük. Aktív fióknak kell lennie.",
-    "walletLabel": "Stellar nyilvános kulcs",
-    "connectWallet": "Tárca csatlakoztatása",
-    "walletVerified": "Tárca ellenőrizve — aktív a Stellar-hálózaton.",
-    "walletNotActivated": "Ez a tárca még nem aktív a Stellar-hálózaton. Küldj legalább 1 XLM-et erre a címre az aktiváláshoz, majd próbáld újra.",
-    "generateLink": "Link létrehozása",
-    "linkReady": "A viszonteladói linked készen áll. Oszd meg bárhol.",
-    "manageHint": "Az összes viszonteladói linkedet bármikor megtalálhatod és kezelheted a Fiók → Viszonteladók menüben.",
-    "ownContent": "Nem hozhatsz létre viszonteladói linket a saját tartalmadhoz.",
-    "disabledForContent": "A készítő letiltotta a viszonteladást ehhez a tartalomhoz, ezért most nem hozható létre link.",
-    "errors": {
-      "loadFailed": "Nem sikerült betölteni a viszonteladói adatokat. Próbáld újra.",
-      "connectFailed": "Nem sikerült csatlakoztatni a tárcádat. Próbáld újra.",
-      "copyFailed": "Nem sikerült másolni a linket. Másold ki kézzel.",
-      "generic": "Valami hiba történt. Próbáld újra.",
-      "verifyFailed": "Nem sikerült ellenőrizni a tárcát a Stellar-hálózaton. Próbáld újra.",
-      "wallet_format": "Adj meg egy érvényes Stellar nyilvános kulcsot (G-vel kezdődik).",
-      "wallet_not_activated": "Ez a tárca még nem aktív a Stellar-hálózaton. Küldj legalább 1 XLM-et erre a címre az aktiváláshoz.",
-      "entry_not_found": "Ez a tartalom már nem létezik.",
-      "entry_not_resellable": "Ez a tartalom nem értékesíthető tovább.",
-      "own_content": "Nem hozhatsz létre viszonteladói linket a saját tartalmadhoz.",
-      "not_found": "A viszonteladói link nem található.",
-      "forbidden": "A folytatáshoz jelentkezz be."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Viszonteladói linkjeim",
-    "subtitle": "Tartalom, amelyet viszonteladsz. Oszd meg ezeket a linkeket, hogy minden eladás után jutalékot keress.",
-    "empty": "Még nincsenek viszonteladói linkjeid.",
-    "emptyHint": "Nyiss meg bármilyen fizetős tartalmat, és koppints a „KERESS LUMENST” gombra az első linked létrehozásához.",
-    "loginRequired": "Jelentkezz be a viszonteladói linkjeid megtekintéséhez.",
-    "commission": "Jutalék",
-    "payoutWallet": "Kifizetési tárca",
-    "changeWallet": "Tárca módosítása",
-    "useConnected": "Csatlakoztatott tárca használata",
-    "saveWallet": "Mentés",
-    "cancel": "Mégse",
-    "copyLink": "Link másolása",
-    "linkCopied": "Link másolva",
-    "walletUpdated": "Kifizetési tárca frissítve",
-    "resaleDisabled": "Viszonteladás letiltva",
-    "resaleDisabledHint": "A készítő letiltotta a viszonteladást ehhez a tartalomhoz. A link továbbra is megnyitja a tartalmat, de az új eladások nem hoznak jutalékot.",
-    "openContent": "Tartalom megnyitása",
-    "loadError": "Nem sikerült betölteni a viszonteladói linkjeidet.",
-    "retry": "Újra"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

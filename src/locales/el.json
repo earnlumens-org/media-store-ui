@@ -25,8 +25,13 @@
     "fieldAccent": "Χρώμα έμφασης (προαιρετικό)",
     "acceptTerms": "Αποδέχομαι τους όρους του franchise, συμπεριλαμβανομένης της προμήθειας που φαίνεται παραπάνω.",
     "createCta": "Δημιουργήστε το franchise μου",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Το franchise σας είναι ζωντανό!",
     "savedOk": "Η επωνυμία ενημερώθηκε",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Αποθήκευση αλλαγών",
     "brandingTitle": "Επωνυμία βιτρίνας",
     "previewTitle": "Πρεμιέρα",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Αυτή η αγορά δεν προσφέρει franchise.",
       "franchises_paused": "Οι εγγραφές νέων franchise έχουν τεθεί σε παύση αυτήν τη στιγμή.",
       "user_banned": "Δεν μπορείτε να δημιουργήσετε ένα franchise σε αυτήν την αγορά.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Επιλέξτε μια διεύθυνση βιτρίνας.",
       "slug_format": "Χρησιμοποιήστε 3–30 πεζά γράμματα, αριθμούς ή παύλες.",
       "slug_taken": "Αυτή η διεύθυνση βιτρίνας έχει ήδη ληφθεί.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Αυτό το πορτοφόλι δεν είναι ακόμη ενεργό στο δίκτυο Stellar. Στείλτε τουλάχιστον 1 XLM σε αυτή τη διεύθυνση για να το ενεργοποιήσετε."
     }
   },
+  "Reseller": {
+    "title": "Κερδίστε Lumens",
+    "cta": "ΚΕΡΔΙΣΤΕ LUMENS",
+    "intro": "Μοιραστείτε αυτό το περιεχόμενο με το κοινό σας και κερδίστε προμήθεια κάθε φορά που κάποιος αγοράζει μέσω του συνδέσμου σας.",
+    "yourCommission": "Η προμήθειά σας",
+    "commissionOrientative": "Αυτό το ποσοστό είναι ενδεικτικό. Η πραγματική σας προμήθεια υπολογίζεται τη στιγμή κάθε πώλησης. Η τρέχουσα τιμή εμφανίζεται πάντα στο Λογαριασμός → Μεταπωλητές.",
+    "payoutWallet": "Πορτοφόλι πληρωμής",
+    "walletHint": "Το πορτοφόλι Stellar στο οποίο θα σταλεί η προμήθειά σας. Πρέπει να είναι ενεργός λογαριασμός.",
+    "walletLabel": "Δημόσιο κλειδί Stellar",
+    "connectWallet": "Σύνδεση πορτοφολιού",
+    "walletVerified": "Το πορτοφόλι επαληθεύτηκε — ενεργό στο δίκτυο Stellar.",
+    "walletNotActivated": "Αυτό το πορτοφόλι δεν είναι ακόμη ενεργό στο δίκτυο Stellar. Στείλτε τουλάχιστον 1 XLM σε αυτή τη διεύθυνση για να το ενεργοποιήσετε και δοκιμάστε ξανά.",
+    "generateLink": "Δημιουργία συνδέσμου",
+    "linkReady": "Ο σύνδεσμος μεταπωλητή σας είναι έτοιμος. Μοιραστείτε τον οπουδήποτε.",
+    "manageHint": "Μπορείτε να βρείτε και να διαχειριστείτε όλους τους συνδέσμους μεταπωλητή σας οποιαδήποτε στιγμή στο Λογαριασμός → Μεταπωλητές.",
+    "ownContent": "Δεν μπορείτε να δημιουργήσετε σύνδεσμο μεταπωλητή για το δικό σας περιεχόμενο.",
+    "disabledForContent": "Ο δημιουργός έχει απενεργοποιήσει τη μεταπώληση για αυτό το περιεχόμενο, οπότε δεν μπορεί να δημιουργηθεί σύνδεσμος τώρα.",
+    "errors": {
+      "loadFailed": "Δεν ήταν δυνατή η φόρτωση των στοιχείων μεταπωλητή. Δοκιμάστε ξανά.",
+      "connectFailed": "Δεν ήταν δυνατή η σύνδεση του πορτοφολιού σας. Δοκιμάστε ξανά.",
+      "copyFailed": "Δεν ήταν δυνατή η αντιγραφή του συνδέσμου. Αντιγράψτε τον χειροκίνητα.",
+      "generic": "Κάτι πήγε στραβά. Δοκιμάστε ξανά.",
+      "verifyFailed": "Δεν ήταν δυνατή η επαλήθευση του πορτοφολιού στο δίκτυο Stellar. Δοκιμάστε ξανά.",
+      "wallet_format": "Εισαγάγετε ένα έγκυρο δημόσιο κλειδί Stellar (ξεκινά με G).",
+      "wallet_not_activated": "Αυτό το πορτοφόλι δεν είναι ακόμη ενεργό στο δίκτυο Stellar. Στείλτε τουλάχιστον 1 XLM σε αυτή τη διεύθυνση για να το ενεργοποιήσετε.",
+      "entry_not_found": "Αυτό το περιεχόμενο δεν υπάρχει πλέον.",
+      "entry_not_resellable": "Αυτό το περιεχόμενο δεν μπορεί να μεταπωληθεί.",
+      "own_content": "Δεν μπορείτε να δημιουργήσετε σύνδεσμο μεταπωλητή για το δικό σας περιεχόμενο.",
+      "not_found": "Ο σύνδεσμος μεταπωλητή δεν βρέθηκε.",
+      "forbidden": "Συνδεθείτε για να συνεχίσετε."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Οι σύνδεσμοι μεταπωλητή μου",
+    "subtitle": "Περιεχόμενο που μεταπωλείτε. Μοιραστείτε αυτούς τους συνδέσμους για να κερδίζετε προμήθεια σε κάθε πώληση.",
+    "empty": "Δεν έχετε ακόμη συνδέσμους μεταπωλητή.",
+    "emptyHint": "Ανοίξτε οποιοδήποτε επί πληρωμή περιεχόμενο και πατήστε «ΚΕΡΔΙΣΤΕ LUMENS» για να δημιουργήσετε τον πρώτο σας σύνδεσμο.",
+    "loginRequired": "Συνδεθείτε για να δείτε τους συνδέσμους μεταπωλητή σας.",
+    "commission": "Προμήθεια",
+    "payoutWallet": "Πορτοφόλι πληρωμής",
+    "changeWallet": "Αλλαγή πορτοφολιού",
+    "useConnected": "Χρήση συνδεδεμένου πορτοφολιού",
+    "saveWallet": "Αποθήκευση",
+    "cancel": "Ακύρωση",
+    "copyLink": "Αντιγραφή συνδέσμου",
+    "linkCopied": "Ο σύνδεσμος αντιγράφηκε",
+    "walletUpdated": "Το πορτοφόλι πληρωμής ενημερώθηκε",
+    "resaleDisabled": "Η μεταπώληση απενεργοποιήθηκε",
+    "resaleDisabledHint": "Ο δημιουργός απενεργοποίησε τη μεταπώληση για αυτό το περιεχόμενο. Ο σύνδεσμος εξακολουθεί να ανοίγει το περιεχόμενο, αλλά οι νέες πωλήσεις δεν θα αποφέρουν προμήθεια.",
+    "openContent": "Άνοιγμα περιεχομένου",
+    "loadError": "Δεν ήταν δυνατή η φόρτωση των συνδέσμων μεταπωλητή σας.",
+    "retry": "Επανάληψη"
+  },
   "TenantNotFound": {
     "title": "Αυτός ο ενοικιαστής δεν υπάρχει",
     "body": "Ο υποτομέας στον οποίο προσπαθείτε να προσεγγίσετε δεν ταιριάζει με καμία ενεργή αγορά στο EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Μεταβείτε στο gainlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "Το EarnLumens χρησιμοποιεί ένα σύστημα 3 χτυπημάτων εμπνευσμένο από τις μεγαλύτερες πλατφόρμες βίντεο. Κάθε παράβαση εξετάζεται από έναν άνθρωπο συντονιστή πριν καταγραφεί μια απεργία.",
@@ -129,6 +222,10 @@
     "includeMulti": "Συμπεριλάβετε περιεχόμενο χωρίς γλώσσα",
     "includeMultiHint": "Περιεχόμενο χωρίς κυρίαρχη γλώσσα: οργανική μουσική, αφηρημένες εικόνες/τέχνη ή υλικό που αναμειγνύει πολλές γλώσσες περίπου ομοιόμορφα. Συνιστάται.",
     "warnEmpty": "Χωρίς επιλεγμένες γλώσσες και απενεργοποιημένο περιεχόμενο χωρίς γλώσσα, η ροή σας θα ήταν άδεια. Επιλέξτε τουλάχιστον μία γλώσσα ή ενεργοποιήστε περιεχόμενο χωρίς γλώσσα.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} langs",
     "gridChipTooltip": "Αυτό το πλέγμα φιλτράρεται κατά γλώσσα περιεχομένου. Κάντε κλικ για αλλαγή.",
     "emptyByLanguageTitle": "Δεν υπάρχει περιεχόμενο στις γλώσσες σας",
@@ -148,6 +245,8 @@
     "themes": "Θέματα",
     "close": "Κοντά",
     "cancel": "Ματαίωση",
+    "copy": "Αντιγραφή",
+    "copied": "Αντιγράφηκε",
     "pleaseWait": "Παρακαλώ περιμένετε",
     "operationFailedPleaseTryAgain": "Η λειτουργία απέτυχε. Δοκιμάστε ξανά",
     "save": "Εκτός",
@@ -229,6 +328,8 @@
     "titleAZ": "Τίτλος Α-Ω",
     "noItemsMatchFilters": "Κανένα στοιχείο δεν ταιριάζει με τα φίλτρα σας",
     "collectionEmpty": "Αυτή η συλλογή είναι άδεια",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Καθαρίστε τα φίλτρα",
     "aboutThisCollection": "Σχετικά με αυτή τη συλλογή",
     "total": "σύνολο",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Καταργήθηκε από τα αγαπημένα",
     "linkCopied": "Ο σύνδεσμος αντιγράφηκε στο πρόχειρο",
     "tooManyRequests": "Πάρα πολλά αιτήματα. Περιμένετε λίγο και προσπαθήστε ξανά.",
-    "copy": "Αντιγραφή",
-    "copied": "Αντιγράφηκε",
     "installBannerTitle": "Εγκαταστήστε το {name}",
     "installBannerSubtitle": "Μπείτε με ένα άγγιγμα",
-    "installBannerCta": "Εγκατάσταση"
+    "installBannerCta": "Εγκατάσταση",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Επιλογέας θεμάτων",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Κανόνες για τη δημοσίευση περιεχομένου στον κύριο μισθωτή και μελλοντικές περιπτώσεις",
     "myFranchise": "Το Franchise μου",
     "myFranchiseHint": "Ανοίξτε και διαχειριστείτε τη δική σας βιτρίνα σε αυτήν την αγορά",
+    "myResellerLinks": "Μεταπωλητές",
+    "myResellerLinksHint": "Διαχειριστείτε το περιεχόμενο που μεταπωλείτε και τους συνδέσμους προμήθειάς σας",
     "badgeSection": "Μπλε διαπιστευτήριο",
     "badgeActive": "Το μπλε διαπιστευτήριό σας είναι ενεργό",
     "badgeType": "Τύπος διαπιστευτηρίου",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Χωρίς λήξη",
     "badgeNone": "Δεν έχετε ακόμη ενεργό μπλε διαπιστευτήριο",
     "badgeNoneHint": "Ενεργοποιήστε το μπλε διαπιστευτήριό σας για να ζητήσετε τη δημιουργία ενοικιαστή και να αποκτήσετε πρόσβαση σε προηγμένα εργαλεία.",
-    "badgeGetAccess": "Ενεργοποίηση μπλε διαπιστευτηρίου",
-    "myResellerLinks": "Μεταπωλητές",
-    "myResellerLinksHint": "Διαχειριστείτε το περιεχόμενο που μεταπωλείτε και τους συνδέσμους προμήθειάς σας"
+    "badgeGetAccess": "Ενεργοποίηση μπλε διαπιστευτηρίου"
   },
   "AppBar": {
     "home": "Σπίτι",
@@ -604,6 +705,17 @@
       "goToWallet": "Μεταβείτε στο Πορτοφόλι",
       "addAnother": "Προσθέστε ένα άλλο πορτοφόλι"
     },
+    "reseller": {
+      "title": "Μεταπωλητές",
+      "hint": "Επιτρέψτε σε άλλους να μοιράζονται το περιεχόμενό σας και να κερδίζουν προμήθεια σε κάθε πώληση, που αφαιρείται από το μερίδιό σας.",
+      "commissionLabel": "Προμήθεια μεταπωλητή",
+      "commissionHint": "Μεταξύ 5% και 20% της συνολικής τιμής. Προεπιλογή 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Μεταφόρτωση",
       "uploading": "Μεταφόρτωση...",
@@ -657,12 +769,6 @@
       "title": "Η μεταφόρτωση ολοκληρώθηκε!",
       "draftMessage": "Το {type} σας έχει αποθηκευτεί ως πρόχειρο. Μπορείτε να το επεξεργαστείτε ή να το υποβάλετε ανά πάσα στιγμή από το Creator Studio.",
       "reviewMessage": "Το {type} σας έχει υποβληθεί για έλεγχο. Θα ειδοποιηθείτε μόλις εγκριθεί."
-    },
-    "reseller": {
-      "title": "Μεταπωλητές",
-      "hint": "Επιτρέψτε σε άλλους να μοιράζονται το περιεχόμενό σας και να κερδίζουν προμήθεια σε κάθε πώληση, που αφαιρείται από το μερίδιό σας.",
-      "commissionLabel": "Προμήθεια μεταπωλητή",
-      "commissionHint": "Μεταξύ 5% και 20% της συνολικής τιμής. Προεπιλογή 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Προσπαθήστε ξανά",
     "walletNotActivated": "Το πορτοφόλι σας δεν είναι ακόμα ενεργό στο δίκτυο Stellar. Στείλτε τουλάχιστον 1 XLM για να το ενεργοποιήσετε πριν κάνετε μια αγορά.",
     "contentWalletInactive": "Δεν είναι δυνατή η αγορά αυτού του περιεχομένου αυτήν τη στιγμή: ένα από τα πορτοφόλια πληρωμών του δεν είναι πλέον ενεργό στο δίκτυο Stellar. Δοκιμάστε ξανά αργότερα.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Μεταβείτε στο Πορτοφόλι",
     "paymentInProgress": "Η προηγούμενη πληρωμή σας εξακολουθεί να επιβεβαιώνεται στο δίκτυο Stellar. Περιμένετε λίγα λεπτά και δοκιμάστε ξανά.",
     "walletAccountMismatch": "Το πορτοφόλι υπογράφηκε με διαφορετικό λογαριασμό από αυτόν που επιλέχθηκε. Μεταβείτε στον επιλεγμένο λογαριασμό στο πορτοφόλι σας και δοκιμάστε ξανά.",
     "walletReconnectRequired": "Η περίοδος λειτουργίας του πορτοφολιού σας έχει λήξει ή δεν είναι διαθέσιμη. Συνδέστε ξανά το πορτοφόλι σας και δοκιμάστε ξανά.",
     "franchiseSelfPurchase": "Οι ιδιοκτήτες franchise δεν μπορούν να αγοράσουν μέσω του δικού τους franchise. Αγοράστε από το κεντρικό κατάστημα.",
     "confirmingPayment": "Επιβεβαίωση της πληρωμής σας στο δίκτυο Stellar… Αυτό συνήθως διαρκεί μερικά δευτερόλεπτα.",
-    "paymentConfirmTimeout": "Δεν μπορέσαμε ακόμη να επιβεβαιώσουμε την πληρωμή σας. Εάν ολοκληρώθηκε, το περιεχόμενό σας θα ξεκλειδωθεί αυτόματα μέσα σε λίγα λεπτά."
+    "paymentConfirmTimeout": "Δεν μπορέσαμε ακόμη να επιβεβαιώσουμε την πληρωμή σας. Εάν ολοκληρώθηκε, το περιεχόμενό σας θα ξεκλειδωθεί αυτόματα μέσα σε λίγα λεπτά.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Δεν υπάρχουν ακόμα αγαπημένα",
@@ -830,16 +940,20 @@
       "delete": "Διαγραφή",
       "restoreDeleted": "Επαναφορά",
       "submitReview": "Υποβολή για έλεγχο",
+      "resellerSettings": "Ρυθμίσεις μεταπωλητών",
       "publish": "Δημοσίευση",
       "publishSubtitle": "Κάντε το ορατό στο προφίλ σας",
       "transcodingDisabled": "Διατίθεται μόλις ολοκληρωθεί η διακωδικοποίηση",
       "transcodingError": "Δεν είναι δυνατή η επεξεργασία ή η δημοσίευση κατά τη διακωδικοποίηση του βίντεο. Δοκιμάστε ξανά όταν τελειώσει.",
       "viewFeedback": "Δείτε τον λόγο απόρριψης",
       "publishSuccess": "Η καταχώρηση δημοσιεύτηκε με επιτυχία",
-      "publishError": "Η δημοσίευση της καταχώρισης απέτυχε. Δοκιμάστε ξανά.",
-      "resellerSettings": "Ρυθμίσεις μεταπωλητών"
+      "publishError": "Η δημοσίευση της καταχώρισης απέτυχε. Δοκιμάστε ξανά."
     },
     "approvedHint": "Εγκρίθηκε · έτοιμο για δημοσίευση (δεν είναι ακόμη ορατό)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Επεξεργασία καταχώρισης",
     "editSuccess": "Η καταχώριση ενημερώθηκε με επιτυχία",
     "editError": "Η ενημέρωση της καταχώρισης απέτυχε. Δοκιμάστε ξανά.",
@@ -1056,6 +1170,64 @@
       "views": "Οι περισσότερες προβολές"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Στείλτε μια συμβουλή",
     "heading": "Στηρίξτε τον δημιουργό",
@@ -1074,57 +1246,15 @@
     "done": "Γινώμενος",
     "processing": "Αποστολή της συμβουλής σας…"
   },
-  "Reseller": {
-    "title": "Κερδίστε Lumens",
-    "cta": "ΚΕΡΔΙΣΤΕ LUMENS",
-    "intro": "Μοιραστείτε αυτό το περιεχόμενο με το κοινό σας και κερδίστε προμήθεια κάθε φορά που κάποιος αγοράζει μέσω του συνδέσμου σας.",
-    "yourCommission": "Η προμήθειά σας",
-    "commissionOrientative": "Αυτό το ποσοστό είναι ενδεικτικό. Η πραγματική σας προμήθεια υπολογίζεται τη στιγμή κάθε πώλησης. Η τρέχουσα τιμή εμφανίζεται πάντα στο Λογαριασμός → Μεταπωλητές.",
-    "payoutWallet": "Πορτοφόλι πληρωμής",
-    "walletHint": "Το πορτοφόλι Stellar στο οποίο θα σταλεί η προμήθειά σας. Πρέπει να είναι ενεργός λογαριασμός.",
-    "walletLabel": "Δημόσιο κλειδί Stellar",
-    "connectWallet": "Σύνδεση πορτοφολιού",
-    "walletVerified": "Το πορτοφόλι επαληθεύτηκε — ενεργό στο δίκτυο Stellar.",
-    "walletNotActivated": "Αυτό το πορτοφόλι δεν είναι ακόμη ενεργό στο δίκτυο Stellar. Στείλτε τουλάχιστον 1 XLM σε αυτή τη διεύθυνση για να το ενεργοποιήσετε και δοκιμάστε ξανά.",
-    "generateLink": "Δημιουργία συνδέσμου",
-    "linkReady": "Ο σύνδεσμος μεταπωλητή σας είναι έτοιμος. Μοιραστείτε τον οπουδήποτε.",
-    "manageHint": "Μπορείτε να βρείτε και να διαχειριστείτε όλους τους συνδέσμους μεταπωλητή σας οποιαδήποτε στιγμή στο Λογαριασμός → Μεταπωλητές.",
-    "ownContent": "Δεν μπορείτε να δημιουργήσετε σύνδεσμο μεταπωλητή για το δικό σας περιεχόμενο.",
-    "disabledForContent": "Ο δημιουργός έχει απενεργοποιήσει τη μεταπώληση για αυτό το περιεχόμενο, οπότε δεν μπορεί να δημιουργηθεί σύνδεσμος τώρα.",
-    "errors": {
-      "loadFailed": "Δεν ήταν δυνατή η φόρτωση των στοιχείων μεταπωλητή. Δοκιμάστε ξανά.",
-      "connectFailed": "Δεν ήταν δυνατή η σύνδεση του πορτοφολιού σας. Δοκιμάστε ξανά.",
-      "copyFailed": "Δεν ήταν δυνατή η αντιγραφή του συνδέσμου. Αντιγράψτε τον χειροκίνητα.",
-      "generic": "Κάτι πήγε στραβά. Δοκιμάστε ξανά.",
-      "verifyFailed": "Δεν ήταν δυνατή η επαλήθευση του πορτοφολιού στο δίκτυο Stellar. Δοκιμάστε ξανά.",
-      "wallet_format": "Εισαγάγετε ένα έγκυρο δημόσιο κλειδί Stellar (ξεκινά με G).",
-      "wallet_not_activated": "Αυτό το πορτοφόλι δεν είναι ακόμη ενεργό στο δίκτυο Stellar. Στείλτε τουλάχιστον 1 XLM σε αυτή τη διεύθυνση για να το ενεργοποιήσετε.",
-      "entry_not_found": "Αυτό το περιεχόμενο δεν υπάρχει πλέον.",
-      "entry_not_resellable": "Αυτό το περιεχόμενο δεν μπορεί να μεταπωληθεί.",
-      "own_content": "Δεν μπορείτε να δημιουργήσετε σύνδεσμο μεταπωλητή για το δικό σας περιεχόμενο.",
-      "not_found": "Ο σύνδεσμος μεταπωλητή δεν βρέθηκε.",
-      "forbidden": "Συνδεθείτε για να συνεχίσετε."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Οι σύνδεσμοι μεταπωλητή μου",
-    "subtitle": "Περιεχόμενο που μεταπωλείτε. Μοιραστείτε αυτούς τους συνδέσμους για να κερδίζετε προμήθεια σε κάθε πώληση.",
-    "empty": "Δεν έχετε ακόμη συνδέσμους μεταπωλητή.",
-    "emptyHint": "Ανοίξτε οποιοδήποτε επί πληρωμή περιεχόμενο και πατήστε «ΚΕΡΔΙΣΤΕ LUMENS» για να δημιουργήσετε τον πρώτο σας σύνδεσμο.",
-    "loginRequired": "Συνδεθείτε για να δείτε τους συνδέσμους μεταπωλητή σας.",
-    "commission": "Προμήθεια",
-    "payoutWallet": "Πορτοφόλι πληρωμής",
-    "changeWallet": "Αλλαγή πορτοφολιού",
-    "useConnected": "Χρήση συνδεδεμένου πορτοφολιού",
-    "saveWallet": "Αποθήκευση",
-    "cancel": "Ακύρωση",
-    "copyLink": "Αντιγραφή συνδέσμου",
-    "linkCopied": "Ο σύνδεσμος αντιγράφηκε",
-    "walletUpdated": "Το πορτοφόλι πληρωμής ενημερώθηκε",
-    "resaleDisabled": "Η μεταπώληση απενεργοποιήθηκε",
-    "resaleDisabledHint": "Ο δημιουργός απενεργοποίησε τη μεταπώληση για αυτό το περιεχόμενο. Ο σύνδεσμος εξακολουθεί να ανοίγει το περιεχόμενο, αλλά οι νέες πωλήσεις δεν θα αποφέρουν προμήθεια.",
-    "openContent": "Άνοιγμα περιεχομένου",
-    "loadError": "Δεν ήταν δυνατή η φόρτωση των συνδέσμων μεταπωλητή σας.",
-    "retry": "Επανάληψη"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

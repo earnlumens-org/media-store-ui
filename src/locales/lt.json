@@ -25,8 +25,13 @@
     "fieldAccent": "Akcento spalva (neprivaloma)",
     "acceptTerms": "Sutinku su franšizės sąlygomis, įskaitant aukščiau nurodytus komisinius.",
     "createCta": "Sukurti mano franšizę",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Jūsų franšizė veikia tiesiogiai!",
     "savedOk": "Prekės ženklas atnaujintas",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Išsaugoti pakeitimus",
     "brandingTitle": "Parduotuvės prekės ženklas",
     "previewTitle": "Peržiūra",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Ši prekyvietė nesiūlo franšizių.",
       "franchises_paused": "Naujų franšizių registracija šiuo metu pristabdyta.",
       "user_banned": "Šioje prekyvietėje franšizės sukurti negalite.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Pasirinkite parduotuvės filialo adresą.",
       "slug_format": "Naudokite 3–30 mažųjų raidžių, skaičių arba brūkšnelių.",
       "slug_taken": "Šis parduotuvės filialo adresas jau užimtas.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Ši piniginė dar neaktyvi Stellar tinkle. Šiuo adresu atsiųskite bent 1 XLM, kad jį suaktyvintumėte."
     }
   },
+  "Reseller": {
+    "title": "Uždirbkite Lumens",
+    "cta": "UŽDIRBKITE LUMENS",
+    "intro": "Pasidalykite šiuo turiniu su savo auditorija ir gaukite komisinį kaskart, kai kas nors nusiperka per jūsų nuorodą.",
+    "yourCommission": "Jūsų komisinis",
+    "commissionOrientative": "Šis tarifas yra orientacinis. Tikrasis jūsų komisinis apskaičiuojamas kiekvieno pardavimo metu. Dabartinė vertė visada rodoma skiltyje Paskyra → Perpardavėjai.",
+    "payoutWallet": "Išmokų piniginė",
+    "walletHint": "Stellar piniginė, į kurią bus siunčiamas jūsų komisinis. Tai turi būti aktyvi paskyra.",
+    "walletLabel": "Stellar viešasis raktas",
+    "connectWallet": "Prijungti piniginę",
+    "walletVerified": "Piniginė patvirtinta — aktyvi Stellar tinkle.",
+    "walletNotActivated": "Ši piniginė dar neaktyvi Stellar tinkle. Nusiųskite bent 1 XLM į šį adresą, kad ją aktyvintumėte, tada bandykite dar kartą.",
+    "generateLink": "Sugeneruoti nuorodą",
+    "linkReady": "Jūsų perpardavėjo nuoroda paruošta. Dalykitės ja bet kur.",
+    "manageHint": "Visas savo perpardavėjo nuorodas bet kada galite rasti ir tvarkyti skiltyje Paskyra → Perpardavėjai.",
+    "ownContent": "Negalite sukurti perpardavėjo nuorodos savo paties turiniui.",
+    "disabledForContent": "Kūrėjas išjungė šio turinio perpardavimą, todėl nuorodos šiuo metu sukurti negalima.",
+    "errors": {
+      "loadFailed": "Nepavyko įkelti perpardavėjo informacijos. Bandykite dar kartą.",
+      "connectFailed": "Nepavyko prijungti jūsų piniginės. Bandykite dar kartą.",
+      "copyFailed": "Nepavyko nukopijuoti nuorodos. Nukopijuokite ją rankiniu būdu.",
+      "generic": "Kažkas nepavyko. Bandykite dar kartą.",
+      "verifyFailed": "Nepavyko patvirtinti piniginės Stellar tinkle. Bandykite dar kartą.",
+      "wallet_format": "Įveskite galiojantį Stellar viešąjį raktą (prasideda G).",
+      "wallet_not_activated": "Ši piniginė dar neaktyvi Stellar tinkle. Nusiųskite bent 1 XLM į šį adresą, kad ją aktyvintumėte.",
+      "entry_not_found": "Šio turinio nebėra.",
+      "entry_not_resellable": "Šio turinio negalima perparduoti.",
+      "own_content": "Negalite sukurti perpardavėjo nuorodos savo paties turiniui.",
+      "not_found": "Perpardavėjo nuoroda nerasta.",
+      "forbidden": "Norėdami tęsti, prisijunkite."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Mano perpardavėjo nuorodos",
+    "subtitle": "Turinys, kurį perparduodate. Dalykitės šiomis nuorodomis ir gaukite komisinį už kiekvieną pardavimą.",
+    "empty": "Dar neturite jokių perpardavėjo nuorodų.",
+    "emptyHint": "Atidarykite bet kokį mokamą turinį ir bakstelėkite „UŽDIRBKITE LUMENS“, kad sukurtumėte pirmąją nuorodą.",
+    "loginRequired": "Prisijunkite, kad pamatytumėte savo perpardavėjo nuorodas.",
+    "commission": "Komisinis",
+    "payoutWallet": "Išmokų piniginė",
+    "changeWallet": "Keisti piniginę",
+    "useConnected": "Naudoti prijungtą piniginę",
+    "saveWallet": "Išsaugoti",
+    "cancel": "Atšaukti",
+    "copyLink": "Kopijuoti nuorodą",
+    "linkCopied": "Nuoroda nukopijuota",
+    "walletUpdated": "Išmokų piniginė atnaujinta",
+    "resaleDisabled": "Perpardavimas išjungtas",
+    "resaleDisabledHint": "Kūrėjas išjungė šio turinio perpardavimą. Nuoroda vis dar atidaro turinį, bet nauji pardavimai neuždirbs komisinio.",
+    "openContent": "Atidaryti turinį",
+    "loadError": "Nepavyko įkelti jūsų perpardavėjo nuorodų.",
+    "retry": "Bandyti dar kartą"
+  },
   "TenantNotFound": {
     "title": "Šis nuomininkas neegzistuoja",
     "body": "Subdomenas, kurį bandote pasiekti, neatitinka jokios aktyvios prekyvietės EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Eikite į teenilumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens naudoja 3 smūgių sistemą, įkvėptą didžiausių vaizdo platformų. Prieš įrašant įspėjimą, kiekvieną pažeidimą peržiūri žmogaus moderatorius.",
@@ -129,6 +222,10 @@
     "includeMulti": "Įtraukite turinį be kalbos",
     "includeMultiHint": "Turinys be dominuojančios kalbos: instrumentinė muzika, abstraktūs vaizdai / menas arba medžiaga, kurioje maždaug tolygiai maišomos kelios kalbos. Rekomenduojama.",
     "warnEmpty": "Nepasirinkus kalbų ir išjungus turinį be kalbų, sklaidos kanalas būtų tuščias. Pasirinkite bent vieną kalbą arba įgalinkite turinį be kalbos.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} langs",
     "gridChipTooltip": "Šis tinklelis filtruojamas pagal turinio kalbą. Spustelėkite norėdami pakeisti.",
     "emptyByLanguageTitle": "Nėra turinio jūsų kalbomis",
@@ -148,6 +245,8 @@
     "themes": "Temos",
     "close": "Uždaryti",
     "cancel": "Atšaukti",
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
     "pleaseWait": "Palaukite",
     "operationFailedPleaseTryAgain": "Operacija nepavyko. Bandykite dar kartą",
     "save": "Išsaugoti",
@@ -229,6 +328,8 @@
     "titleAZ": "Pavadinimas A-Z",
     "noItemsMatchFilters": "Nėra elementų, atitinkančių jūsų filtrus",
     "collectionEmpty": "Ši kolekcija tuščia",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Išvalyti filtrai",
     "aboutThisCollection": "Apie šią kolekciją",
     "total": "viso",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Pašalinta iš mėgstamiausių",
     "linkCopied": "Nuoroda nukopijuota į mainų sritį",
     "tooManyRequests": "Per daug prašymų. Šiek tiek palaukite ir bandykite dar kartą.",
-    "copy": "Kopijuoti",
-    "copied": "Nukopijuota",
     "installBannerTitle": "Įdiekite {name}",
     "installBannerSubtitle": "Įeikite vienu palietimu",
-    "installBannerCta": "Įdiegti"
+    "installBannerCta": "Įdiegti",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Temos parinkiklis",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Turinio skelbimo pagrindiniame nuomininke ir būsimuose egzemplioriuose taisyklės",
     "myFranchise": "Mano franšizė",
     "myFranchiseHint": "Atidarykite ir tvarkykite savo parduotuvę šioje prekyvietėje",
+    "myResellerLinks": "Perpardavėjai",
+    "myResellerLinksHint": "Tvarkykite turinį, kurį perparduodate, ir savo komisinių nuorodas",
     "badgeSection": "Mėlynas kredencialas",
     "badgeActive": "Jūsų mėlynas kredencialas aktyvus",
     "badgeType": "Kredito tipas",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Nėra galiojimo pabaigos",
     "badgeNone": "Dar neturite aktyvių mėlynų kredencialų",
     "badgeNoneHint": "Suaktyvinkite mėlyną kredencialą, kad pateiktumėte nuomininko kūrimo ir pasiekite išplėstinius įrankius.",
-    "badgeGetAccess": "Suaktyvinkite mėlyną kredencialą",
-    "myResellerLinks": "Perpardavėjai",
-    "myResellerLinksHint": "Tvarkykite turinį, kurį perparduodate, ir savo komisinių nuorodas"
+    "badgeGetAccess": "Suaktyvinkite mėlyną kredencialą"
   },
   "AppBar": {
     "home": "Pradžia",
@@ -604,6 +705,17 @@
       "goToWallet": "Eikite į Piniginę",
       "addAnother": "Pridėkite kitą piniginę"
     },
+    "reseller": {
+      "title": "Perpardavėjai",
+      "hint": "Leiskite kitiems dalytis jūsų turiniu ir gauti komisinį už kiekvieną pardavimą, kuris paimamas iš jūsų dalies.",
+      "commissionLabel": "Perpardavėjo komisinis",
+      "commissionHint": "Nuo 5 % iki 20 % visos kainos. Numatytoji 10 %."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Įkelti",
       "uploading": "Įkeliama...",
@@ -657,12 +769,6 @@
       "title": "Įkėlimas baigtas!",
       "draftMessage": "Jūsų {type} buvo išsaugotas kaip juodraštis. Galite bet kada redaguoti arba pateikti iš Creator Studio.",
       "reviewMessage": "Jūsų {type} pateiktas peržiūrėti. Kai jis bus patvirtintas, jums bus pranešta."
-    },
-    "reseller": {
-      "title": "Perpardavėjai",
-      "hint": "Leiskite kitiems dalytis jūsų turiniu ir gauti komisinį už kiekvieną pardavimą, kuris paimamas iš jūsų dalies.",
-      "commissionLabel": "Perpardavėjo komisinis",
-      "commissionHint": "Nuo 5 % iki 20 % visos kainos. Numatytoji 10 %."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Bandykite dar kartą",
     "walletNotActivated": "Jūsų piniginė dar neaktyvi Stellar tinkle. Prieš pirkdami atsiųskite bent 1 XLM, kad jį suaktyvintumėte.",
     "contentWalletInactive": "Šio turinio šiuo metu įsigyti negalima: viena iš jo išmokėjimo piniginių Stellar tinkle nebeaktyvi. Bandykite dar kartą vėliau.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Eikite į Piniginę",
     "paymentInProgress": "Jūsų ankstesnis mokėjimas vis dar patvirtinamas Stellar tinkle. Palaukite kelias minutes ir bandykite dar kartą.",
     "walletAccountMismatch": "Piniginė pasirašyta naudojant kitą paskyrą nei pasirinkta. Perjunkite į pasirinktą paskyrą savo piniginėje ir bandykite dar kartą.",
     "walletReconnectRequired": "Jūsų piniginės seansas baigėsi arba nepasiekiamas. Iš naujo prijunkite piniginę ir bandykite dar kartą.",
     "franchiseSelfPurchase": "Franšizės savininkai negali pirkti per savo franšizę. Vietoj to pirkite iš pagrindinės parduotuvės.",
     "confirmingPayment": "Patvirtinamas mokėjimas Stellar tinkle... Tai paprastai užtrunka kelias sekundes.",
-    "paymentConfirmTimeout": "Dar negalėjome patvirtinti jūsų mokėjimo. Jei tai pavyko, jūsų turinys bus automatiškai atrakintas per kelias minutes."
+    "paymentConfirmTimeout": "Dar negalėjome patvirtinti jūsų mokėjimo. Jei tai pavyko, jūsų turinys bus automatiškai atrakintas per kelias minutes.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Mėgstamiausių dar nėra",
@@ -830,16 +940,20 @@
       "delete": "Ištrinti",
       "restoreDeleted": "Atkurti",
       "submitReview": "Pateikti peržiūrai",
+      "resellerSettings": "Perpardavėjų nustatymai",
       "publish": "Paskelbti",
       "publishSubtitle": "Padarykite tai matomą savo profilyje",
       "transcodingDisabled": "Galima, kai baigsis perkodavimas",
       "transcodingError": "Negalima redaguoti ar paskelbti, kol vaizdo įrašas perkoduojamas. Bandykite dar kartą, kai baigsis.",
       "viewFeedback": "Peržiūrėkite atmetimo priežastį",
       "publishSuccess": "Įrašas sėkmingai paskelbtas",
-      "publishError": "Nepavyko paskelbti įrašo. Bandykite dar kartą.",
-      "resellerSettings": "Perpardavėjų nustatymai"
+      "publishError": "Nepavyko paskelbti įrašo. Bandykite dar kartą."
     },
     "approvedHint": "Patvirtinta · paruošta publikuoti (dar nematoma)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Redaguoti įrašą",
     "editSuccess": "Įrašas sėkmingai atnaujintas",
     "editError": "Nepavyko atnaujinti įrašo. Bandykite dar kartą.",
@@ -1056,6 +1170,64 @@
       "views": "Labiausiai žiūrima"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Siųsk arbatpinigių",
     "heading": "Palaikykite kūrėją",
@@ -1074,57 +1246,15 @@
     "done": "Atlikta",
     "processing": "Siunčiamas jūsų patarimas…"
   },
-  "Reseller": {
-    "title": "Uždirbkite Lumens",
-    "cta": "UŽDIRBKITE LUMENS",
-    "intro": "Pasidalykite šiuo turiniu su savo auditorija ir gaukite komisinį kaskart, kai kas nors nusiperka per jūsų nuorodą.",
-    "yourCommission": "Jūsų komisinis",
-    "commissionOrientative": "Šis tarifas yra orientacinis. Tikrasis jūsų komisinis apskaičiuojamas kiekvieno pardavimo metu. Dabartinė vertė visada rodoma skiltyje Paskyra → Perpardavėjai.",
-    "payoutWallet": "Išmokų piniginė",
-    "walletHint": "Stellar piniginė, į kurią bus siunčiamas jūsų komisinis. Tai turi būti aktyvi paskyra.",
-    "walletLabel": "Stellar viešasis raktas",
-    "connectWallet": "Prijungti piniginę",
-    "walletVerified": "Piniginė patvirtinta — aktyvi Stellar tinkle.",
-    "walletNotActivated": "Ši piniginė dar neaktyvi Stellar tinkle. Nusiųskite bent 1 XLM į šį adresą, kad ją aktyvintumėte, tada bandykite dar kartą.",
-    "generateLink": "Sugeneruoti nuorodą",
-    "linkReady": "Jūsų perpardavėjo nuoroda paruošta. Dalykitės ja bet kur.",
-    "manageHint": "Visas savo perpardavėjo nuorodas bet kada galite rasti ir tvarkyti skiltyje Paskyra → Perpardavėjai.",
-    "ownContent": "Negalite sukurti perpardavėjo nuorodos savo paties turiniui.",
-    "disabledForContent": "Kūrėjas išjungė šio turinio perpardavimą, todėl nuorodos šiuo metu sukurti negalima.",
-    "errors": {
-      "loadFailed": "Nepavyko įkelti perpardavėjo informacijos. Bandykite dar kartą.",
-      "connectFailed": "Nepavyko prijungti jūsų piniginės. Bandykite dar kartą.",
-      "copyFailed": "Nepavyko nukopijuoti nuorodos. Nukopijuokite ją rankiniu būdu.",
-      "generic": "Kažkas nepavyko. Bandykite dar kartą.",
-      "verifyFailed": "Nepavyko patvirtinti piniginės Stellar tinkle. Bandykite dar kartą.",
-      "wallet_format": "Įveskite galiojantį Stellar viešąjį raktą (prasideda G).",
-      "wallet_not_activated": "Ši piniginė dar neaktyvi Stellar tinkle. Nusiųskite bent 1 XLM į šį adresą, kad ją aktyvintumėte.",
-      "entry_not_found": "Šio turinio nebėra.",
-      "entry_not_resellable": "Šio turinio negalima perparduoti.",
-      "own_content": "Negalite sukurti perpardavėjo nuorodos savo paties turiniui.",
-      "not_found": "Perpardavėjo nuoroda nerasta.",
-      "forbidden": "Norėdami tęsti, prisijunkite."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Mano perpardavėjo nuorodos",
-    "subtitle": "Turinys, kurį perparduodate. Dalykitės šiomis nuorodomis ir gaukite komisinį už kiekvieną pardavimą.",
-    "empty": "Dar neturite jokių perpardavėjo nuorodų.",
-    "emptyHint": "Atidarykite bet kokį mokamą turinį ir bakstelėkite „UŽDIRBKITE LUMENS“, kad sukurtumėte pirmąją nuorodą.",
-    "loginRequired": "Prisijunkite, kad pamatytumėte savo perpardavėjo nuorodas.",
-    "commission": "Komisinis",
-    "payoutWallet": "Išmokų piniginė",
-    "changeWallet": "Keisti piniginę",
-    "useConnected": "Naudoti prijungtą piniginę",
-    "saveWallet": "Išsaugoti",
-    "cancel": "Atšaukti",
-    "copyLink": "Kopijuoti nuorodą",
-    "linkCopied": "Nuoroda nukopijuota",
-    "walletUpdated": "Išmokų piniginė atnaujinta",
-    "resaleDisabled": "Perpardavimas išjungtas",
-    "resaleDisabledHint": "Kūrėjas išjungė šio turinio perpardavimą. Nuoroda vis dar atidaro turinį, bet nauji pardavimai neuždirbs komisinio.",
-    "openContent": "Atidaryti turinį",
-    "loadError": "Nepavyko įkelti jūsų perpardavėjo nuorodų.",
-    "retry": "Bandyti dar kartą"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

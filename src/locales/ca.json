@@ -25,8 +25,13 @@
     "fieldAccent": "Color d'accent (opcional)",
     "acceptTerms": "Accepto les condicions de la franquícia, inclosa la comissió mostrada més amunt.",
     "createCta": "Crea la meva franquícia",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "La teva franquícia ja està activa!",
     "savedOk": "Marca actualitzada",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Desa els canvis",
     "brandingTitle": "Marca de l'aparador",
     "previewTitle": "Previsualització",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Aquest mercat no ofereix franquícies.",
       "franchises_paused": "Les altes de franquícies noves estan pausades ara mateix.",
       "user_banned": "No pots crear una franquícia en aquest mercat.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Tria una adreça d'aparador.",
       "slug_format": "Fes servir de 3 a 30 lletres minúscules, números o guionets.",
       "slug_taken": "Aquesta adreça d'aparador ja està ocupada.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Aquesta cartera encara no està activa a la xarxa Stellar. Envia com a mínim 1 XLM a aquesta adreça per activar-la."
     }
   },
+  "Reseller": {
+    "title": "Guanya Lumens",
+    "cta": "GUANYA LUMENS",
+    "intro": "Comparteix aquest contingut amb la teva audiència i guanya una comissió cada vegada que algú compri a través del teu enllaç.",
+    "yourCommission": "La teva comissió",
+    "commissionOrientative": "Aquesta taxa és orientativa. La teva comissió real es calcula en el moment de cada venda. El valor actual es mostra sempre a Compte → Revenedors.",
+    "payoutWallet": "Cartera de pagament",
+    "walletHint": "La cartera Stellar on rebràs la teva comissió. Ha de ser un compte actiu.",
+    "walletLabel": "Clau pública de Stellar",
+    "connectWallet": "Connecta la cartera",
+    "walletVerified": "Cartera verificada — activa a la xarxa Stellar.",
+    "walletNotActivated": "Aquesta cartera encara no està activa a la xarxa Stellar. Envia almenys 1 XLM a aquesta adreça per activar-la i torna-ho a provar.",
+    "generateLink": "Genera l'enllaç",
+    "linkReady": "El teu enllaç de revenedor està a punt. Comparteix-lo on vulguis.",
+    "manageHint": "Pots trobar i gestionar tots els teus enllaços de revenedor en qualsevol moment a Compte → Revenedors.",
+    "ownContent": "No pots crear un enllaç de revenedor per al teu propi contingut.",
+    "disabledForContent": "El creador ha desactivat la revenda d'aquest contingut, així que ara no es pot generar cap enllaç.",
+    "errors": {
+      "loadFailed": "No s'han pogut carregar els detalls del revenedor. Torna-ho a provar.",
+      "connectFailed": "No s'ha pogut connectar la teva cartera. Torna-ho a provar.",
+      "copyFailed": "No s'ha pogut copiar l'enllaç. Copia'l manualment.",
+      "generic": "Alguna cosa ha anat malament. Torna-ho a provar.",
+      "verifyFailed": "No s'ha pogut verificar la cartera a la xarxa Stellar. Torna-ho a provar.",
+      "wallet_format": "Introdueix una clau pública de Stellar vàlida (comença per G).",
+      "wallet_not_activated": "Aquesta cartera encara no està activa a la xarxa Stellar. Envia almenys 1 XLM a aquesta adreça per activar-la.",
+      "entry_not_found": "Aquest contingut ja no existeix.",
+      "entry_not_resellable": "Aquest contingut no es pot revendre.",
+      "own_content": "No pots crear un enllaç de revenedor per al teu propi contingut.",
+      "not_found": "No s'ha trobat l'enllaç de revenedor.",
+      "forbidden": "Inicia la sessió per continuar."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Els meus enllaços de revenedor",
+    "subtitle": "Contingut que estàs revenent. Comparteix aquests enllaços per guanyar una comissió a cada venda.",
+    "empty": "Encara no tens cap enllaç de revenedor.",
+    "emptyHint": "Obre qualsevol contingut de pagament i toca «GUANYA LUMENS» per crear el teu primer enllaç.",
+    "loginRequired": "Inicia la sessió per veure els teus enllaços de revenedor.",
+    "commission": "Comissió",
+    "payoutWallet": "Cartera de pagament",
+    "changeWallet": "Canvia de cartera",
+    "useConnected": "Usa la cartera connectada",
+    "saveWallet": "Desa",
+    "cancel": "Cancel·la",
+    "copyLink": "Copia l'enllaç",
+    "linkCopied": "Enllaç copiat",
+    "walletUpdated": "Cartera de pagament actualitzada",
+    "resaleDisabled": "Revenda desactivada",
+    "resaleDisabledHint": "El creador ha desactivat la revenda d'aquest contingut. L'enllaç encara obre el contingut, però les vendes noves no generaran comissió.",
+    "openContent": "Obre el contingut",
+    "loadError": "No s'han pogut carregar els teus enllaços de revenedor.",
+    "retry": "Torna-ho a provar"
+  },
   "TenantNotFound": {
     "title": "Aquest tenant no existeix",
     "body": "El subdomini al qual intentes accedir no coincideix amb cap mercat actiu a EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Ves a earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens utilitza un sistema de 3 faltes inspirat en les plataformes de vídeo més grans. Cada infracció la revisa un moderador humà abans que es registri una falta.",
@@ -129,6 +222,10 @@
     "includeMulti": "Inclou contingut sense llengua",
     "includeMultiHint": "Contingut sense cap llengua dominant: música instrumental, imatges/art abstracte o material que barreja diverses llengües de manera aproximadament equilibrada. Recomanat.",
     "warnEmpty": "Sense cap llengua seleccionada i amb el contingut sense llengua desactivat, el teu feed quedaria buit. Tria com a mínim una llengua o activa el contingut sense llengua.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} lleng.",
     "gridChipTooltip": "Aquesta graella està filtrada per llengua del contingut. Fes clic per canviar-ho.",
     "emptyByLanguageTitle": "No hi ha contingut en les teves llengües",
@@ -148,6 +245,8 @@
     "themes": "Temes",
     "close": "Tanca",
     "cancel": "Cancel·la",
+    "copy": "Copia",
+    "copied": "Copiat",
     "pleaseWait": "Espera, si us plau",
     "operationFailedPleaseTryAgain": "L'operació ha fallat. Torna-ho a provar",
     "save": "Desa",
@@ -229,6 +328,8 @@
     "titleAZ": "Títol A-Z",
     "noItemsMatchFilters": "Cap element coincideix amb els filtres",
     "collectionEmpty": "Aquesta col·lecció està buida",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Neteja els filtres",
     "aboutThisCollection": "Sobre aquesta col·lecció",
     "total": "total",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Eliminat dels favorits",
     "linkCopied": "Enllaç copiat al porta-retalls",
     "tooManyRequests": "Massa sol·licituds. Espera un moment i torna-ho a provar.",
-    "copy": "Copia",
-    "copied": "Copiat",
     "installBannerTitle": "Instal·la {name}",
     "installBannerSubtitle": "Entra amb un toc",
-    "installBannerCta": "Instal·la"
+    "installBannerCta": "Instal·la",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Selector de tema",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Regles per publicar contingut al tenant principal i a futures instàncies",
     "myFranchise": "La meva franquícia",
     "myFranchiseHint": "Obre i gestiona el teu propi aparador dins d'aquest mercat",
+    "myResellerLinks": "Revenedors",
+    "myResellerLinksHint": "Gestiona el contingut que revens i els teus enllaços de comissió",
     "badgeSection": "Credencial blava",
     "badgeActive": "La teva credencial blava està activa",
     "badgeType": "Tipus de credencial",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Sense caducitat",
     "badgeNone": "Encara no tens cap credencial blava activa",
     "badgeNoneHint": "Activa la teva credencial blava per sol·licitar la creació d'un tenant i accedir a eines avançades.",
-    "badgeGetAccess": "Activa la credencial blava",
-    "myResellerLinks": "Revenedors",
-    "myResellerLinksHint": "Gestiona el contingut que revens i els teus enllaços de comissió"
+    "badgeGetAccess": "Activa la credencial blava"
   },
   "AppBar": {
     "home": "Inici",
@@ -604,6 +705,17 @@
       "goToWallet": "Ves a la cartera",
       "addAnother": "Afegeix una altra cartera"
     },
+    "reseller": {
+      "title": "Revenedors",
+      "hint": "Permet que altres comparteixin el teu contingut i guanyin una comissió a cada venda, presa de la teva part.",
+      "commissionLabel": "Comissió del revenedor",
+      "commissionHint": "Entre el 5% i el 20% del preu total. Per defecte, 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Puja",
       "uploading": "Pujant...",
@@ -657,12 +769,6 @@
       "title": "Pujada completada!",
       "draftMessage": "El teu {type} s'ha desat com a esborrany. Pots editar-lo o enviar-lo quan vulguis des de Creator Studio.",
       "reviewMessage": "El teu {type} s'ha enviat a revisió. Rebràs una notificació quan s'aprovi."
-    },
-    "reseller": {
-      "title": "Revenedors",
-      "hint": "Permet que altres comparteixin el teu contingut i guanyin una comissió a cada venda, presa de la teva part.",
-      "commissionLabel": "Comissió del revenedor",
-      "commissionHint": "Entre el 5% i el 20% del preu total. Per defecte, 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Torna-ho a provar",
     "walletNotActivated": "La teva cartera encara no està activa a la xarxa Stellar. Envia com a mínim 1 XLM per activar-la abans de fer una compra.",
     "contentWalletInactive": "Aquest contingut no es pot comprar ara mateix: una de les carteres de pagament ja no està activa a la xarxa Stellar. Torna-ho a provar més tard.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Ves a la cartera",
     "paymentInProgress": "El teu pagament anterior encara s'està confirmant a la xarxa Stellar. Espera uns minuts i torna-ho a provar.",
     "walletAccountMismatch": "La cartera ha signat amb un compte diferent del seleccionat. Canvia al compte seleccionat a la cartera i torna-ho a provar.",
     "walletReconnectRequired": "La sessió de la cartera ha caducat o no està disponible. Torna a connectar la cartera i prova-ho de nou.",
     "franchiseSelfPurchase": "Els propietaris de franquícia no poden comprar a través de la seva pròpia franquícia. Compra des de la botiga principal.",
     "confirmingPayment": "Confirmant el pagament a la xarxa Stellar... Normalment triga uns segons.",
-    "paymentConfirmTimeout": "Encara no hem pogut confirmar el pagament. Si s'ha processat, el contingut es desbloquejarà automàticament en uns minuts."
+    "paymentConfirmTimeout": "Encara no hem pogut confirmar el pagament. Si s'ha processat, el contingut es desbloquejarà automàticament en uns minuts.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Encara no hi ha favorits",
@@ -830,16 +940,20 @@
       "delete": "Elimina",
       "restoreDeleted": "Restaura",
       "submitReview": "Envia a revisió",
+      "resellerSettings": "Configuració de revenedors",
       "publish": "Publica",
       "publishSubtitle": "Fes-ho visible al teu perfil",
       "transcodingDisabled": "Disponible quan acabi la transcodificació",
       "transcodingError": "No es pot editar ni publicar mentre el vídeo s'està transcodificant. Torna-ho a provar quan acabi.",
       "viewFeedback": "Mostra el motiu del rebuig",
       "publishSuccess": "Entrada publicada correctament",
-      "publishError": "No s'ha pogut publicar l'entrada. Torna-ho a provar.",
-      "resellerSettings": "Configuració de revenedors"
+      "publishError": "No s'ha pogut publicar l'entrada. Torna-ho a provar."
     },
     "approvedHint": "Aprovat · a punt per publicar (encara no visible)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Edita l'entrada",
     "editSuccess": "Entrada actualitzada correctament",
     "editError": "No s'ha pogut actualitzar l'entrada. Torna-ho a provar.",
@@ -1056,6 +1170,64 @@
       "views": "Més vist"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Envia una propina",
     "heading": "Dona suport al creador",
@@ -1074,57 +1246,15 @@
     "done": "Fet",
     "processing": "Enviant la teva propina..."
   },
-  "Reseller": {
-    "title": "Guanya Lumens",
-    "cta": "GUANYA LUMENS",
-    "intro": "Comparteix aquest contingut amb la teva audiència i guanya una comissió cada vegada que algú compri a través del teu enllaç.",
-    "yourCommission": "La teva comissió",
-    "commissionOrientative": "Aquesta taxa és orientativa. La teva comissió real es calcula en el moment de cada venda. El valor actual es mostra sempre a Compte → Revenedors.",
-    "payoutWallet": "Cartera de pagament",
-    "walletHint": "La cartera Stellar on rebràs la teva comissió. Ha de ser un compte actiu.",
-    "walletLabel": "Clau pública de Stellar",
-    "connectWallet": "Connecta la cartera",
-    "walletVerified": "Cartera verificada — activa a la xarxa Stellar.",
-    "walletNotActivated": "Aquesta cartera encara no està activa a la xarxa Stellar. Envia almenys 1 XLM a aquesta adreça per activar-la i torna-ho a provar.",
-    "generateLink": "Genera l'enllaç",
-    "linkReady": "El teu enllaç de revenedor està a punt. Comparteix-lo on vulguis.",
-    "manageHint": "Pots trobar i gestionar tots els teus enllaços de revenedor en qualsevol moment a Compte → Revenedors.",
-    "ownContent": "No pots crear un enllaç de revenedor per al teu propi contingut.",
-    "disabledForContent": "El creador ha desactivat la revenda d'aquest contingut, així que ara no es pot generar cap enllaç.",
-    "errors": {
-      "loadFailed": "No s'han pogut carregar els detalls del revenedor. Torna-ho a provar.",
-      "connectFailed": "No s'ha pogut connectar la teva cartera. Torna-ho a provar.",
-      "copyFailed": "No s'ha pogut copiar l'enllaç. Copia'l manualment.",
-      "generic": "Alguna cosa ha anat malament. Torna-ho a provar.",
-      "verifyFailed": "No s'ha pogut verificar la cartera a la xarxa Stellar. Torna-ho a provar.",
-      "wallet_format": "Introdueix una clau pública de Stellar vàlida (comença per G).",
-      "wallet_not_activated": "Aquesta cartera encara no està activa a la xarxa Stellar. Envia almenys 1 XLM a aquesta adreça per activar-la.",
-      "entry_not_found": "Aquest contingut ja no existeix.",
-      "entry_not_resellable": "Aquest contingut no es pot revendre.",
-      "own_content": "No pots crear un enllaç de revenedor per al teu propi contingut.",
-      "not_found": "No s'ha trobat l'enllaç de revenedor.",
-      "forbidden": "Inicia la sessió per continuar."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Els meus enllaços de revenedor",
-    "subtitle": "Contingut que estàs revenent. Comparteix aquests enllaços per guanyar una comissió a cada venda.",
-    "empty": "Encara no tens cap enllaç de revenedor.",
-    "emptyHint": "Obre qualsevol contingut de pagament i toca «GUANYA LUMENS» per crear el teu primer enllaç.",
-    "loginRequired": "Inicia la sessió per veure els teus enllaços de revenedor.",
-    "commission": "Comissió",
-    "payoutWallet": "Cartera de pagament",
-    "changeWallet": "Canvia de cartera",
-    "useConnected": "Usa la cartera connectada",
-    "saveWallet": "Desa",
-    "cancel": "Cancel·la",
-    "copyLink": "Copia l'enllaç",
-    "linkCopied": "Enllaç copiat",
-    "walletUpdated": "Cartera de pagament actualitzada",
-    "resaleDisabled": "Revenda desactivada",
-    "resaleDisabledHint": "El creador ha desactivat la revenda d'aquest contingut. L'enllaç encara obre el contingut, però les vendes noves no generaran comissió.",
-    "openContent": "Obre el contingut",
-    "loadError": "No s'han pogut carregar els teus enllaços de revenedor.",
-    "retry": "Torna-ho a provar"
+  "Cast": {
+    "castToDevice": "Envia al televisor",
+    "playingOn": "Reproduint a {device}",
+    "connectingTo": "Connectant amb el televisor…",
+    "disconnect": "Atura l'enviament",
+    "airplay": "AirPlay",
+    "airplayActive": "Reproduint per AirPlay",
+    "errorLoading": "No s'ha pogut iniciar la reproducció remota. Torna-ho a provar.",
+    "mute": "Silencia el televisor",
+    "unmute": "Activa el so del televisor"
   }
 }

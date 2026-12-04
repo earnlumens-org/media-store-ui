@@ -25,8 +25,13 @@
     "fieldAccent": "Korostusväri (valinnainen)",
     "acceptTerms": "Hyväksyn franchising-ehdot, mukaan lukien yllä näytetyn provision.",
     "createCta": "Luo franchisingini",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Franchisingisi on julkaistu!",
     "savedOk": "Brändäys päivitetty",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Tallenna muutokset",
     "brandingTitle": "Kauppapaikan brändäys",
     "previewTitle": "Esikatselu",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Tämä markkinapaikka ei tarjoa franchisingeja.",
       "franchises_paused": "Uusien franchisingien rekisteröinnit ovat juuri nyt tauolla.",
       "user_banned": "Et voi luoda franchisingia tällä markkinapaikalla.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Valitse kauppapaikan osoite.",
       "slug_format": "Käytä 3–30 pientä kirjainta, numeroa tai yhdysmerkkiä.",
       "slug_taken": "Tämä kauppapaikan osoite on jo varattu.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Tämä lompakko ei ole vielä aktiivinen Stellar-verkossa. Lähetä vähintään 1 XLM tähän osoitteeseen aktivoidaksesi sen."
     }
   },
+  "Reseller": {
+    "title": "Ansaitse Lumensia",
+    "cta": "ANSAITSE LUMENSIA",
+    "intro": "Jaa tämä sisältö yleisöllesi ja ansaitse komissio joka kerta, kun joku ostaa linkkisi kautta.",
+    "yourCommission": "Komissiosi",
+    "commissionOrientative": "Tämä prosentti on ohjeellinen. Todellinen komissiosi lasketaan kunkin myynnin hetkellä. Nykyinen arvo näkyy aina kohdassa Tili → Jälleenmyyjät.",
+    "payoutWallet": "Maksulompakko",
+    "walletHint": "Stellar-lompakko, johon komissiosi lähetetään. Sen on oltava aktiivinen tili.",
+    "walletLabel": "Stellarin julkinen avain",
+    "connectWallet": "Yhdistä lompakko",
+    "walletVerified": "Lompakko vahvistettu — aktiivinen Stellar-verkossa.",
+    "walletNotActivated": "Tämä lompakko ei ole vielä aktiivinen Stellar-verkossa. Lähetä tähän osoitteeseen vähintään 1 XLM aktivoidaksesi sen ja yritä sitten uudelleen.",
+    "generateLink": "Luo linkki",
+    "linkReady": "Jälleenmyyntilinkkisi on valmis. Jaa se missä tahansa.",
+    "manageHint": "Löydät ja hallitset kaikkia jälleenmyyntilinkkejäsi milloin tahansa kohdassa Tili → Jälleenmyyjät.",
+    "ownContent": "Et voi luoda jälleenmyyntilinkkiä omalle sisällöllesi.",
+    "disabledForContent": "Tekijä on poistanut tämän sisällön jälleenmyynnin käytöstä, joten linkkiä ei voi luoda juuri nyt.",
+    "errors": {
+      "loadFailed": "Jälleenmyyjän tietoja ei voitu ladata. Yritä uudelleen.",
+      "connectFailed": "Lompakkoasi ei voitu yhdistää. Yritä uudelleen.",
+      "copyFailed": "Linkkiä ei voitu kopioida. Kopioi se manuaalisesti.",
+      "generic": "Jokin meni pieleen. Yritä uudelleen.",
+      "verifyFailed": "Lompakkoa ei voitu vahvistaa Stellar-verkossa. Yritä uudelleen.",
+      "wallet_format": "Anna kelvollinen Stellarin julkinen avain (alkaa G-kirjaimella).",
+      "wallet_not_activated": "Tämä lompakko ei ole vielä aktiivinen Stellar-verkossa. Lähetä tähän osoitteeseen vähintään 1 XLM aktivoidaksesi sen.",
+      "entry_not_found": "Tätä sisältöä ei ole enää olemassa.",
+      "entry_not_resellable": "Tätä sisältöä ei voi myydä edelleen.",
+      "own_content": "Et voi luoda jälleenmyyntilinkkiä omalle sisällöllesi.",
+      "not_found": "Jälleenmyyntilinkkiä ei löytynyt.",
+      "forbidden": "Kirjaudu sisään jatkaaksesi."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Omat jälleenmyyntilinkkini",
+    "subtitle": "Sisältö, jota myyt edelleen. Jaa nämä linkit ansaitaksesi komission jokaisesta myynnistä.",
+    "empty": "Sinulla ei ole vielä jälleenmyyntilinkkejä.",
+    "emptyHint": "Avaa mikä tahansa maksullinen sisältö ja luo ensimmäinen linkkisi napauttamalla ”ANSAITSE LUMENSIA”.",
+    "loginRequired": "Kirjaudu sisään nähdäksesi jälleenmyyntilinkkisi.",
+    "commission": "Komissio",
+    "payoutWallet": "Maksulompakko",
+    "changeWallet": "Vaihda lompakko",
+    "useConnected": "Käytä yhdistettyä lompakkoa",
+    "saveWallet": "Tallenna",
+    "cancel": "Peruuta",
+    "copyLink": "Kopioi linkki",
+    "linkCopied": "Linkki kopioitu",
+    "walletUpdated": "Maksulompakko päivitetty",
+    "resaleDisabled": "Jälleenmyynti poistettu käytöstä",
+    "resaleDisabledHint": "Tekijä poisti tämän sisällön jälleenmyynnin käytöstä. Linkki avaa sisällön edelleen, mutta uudet myynnit eivät tuota komissiota.",
+    "openContent": "Avaa sisältö",
+    "loadError": "Jälleenmyyntilinkkejäsi ei voitu ladata.",
+    "retry": "Yritä uudelleen"
+  },
   "TenantNotFound": {
     "title": "Tätä tenantia ei ole olemassa",
     "body": "Alidomain, johon yrität päästä, ei vastaa mitään aktiivista EarnLumens-markkinapaikkaa.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Siirry osoitteeseen earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens käyttää suurimpien videoalustojen inspiroimaa kolmen varoituksen järjestelmää. Ihmismodeeraattori tarkistaa jokaisen rikkomuksen ennen kuin varoitus kirjataan.",
@@ -129,6 +222,10 @@
     "includeMulti": "Sisällytä kielestä riippumaton sisältö",
     "includeMultiHint": "Sisältö, jossa ei ole hallitsevaa kieltä: instrumentaalimusiikki, abstraktit kuvat/taide tai materiaali, jossa useat kielet sekoittuvat suunnilleen tasaisesti. Suositeltu.",
     "warnEmpty": "Jos kieliä ei ole valittu ja kielestä riippumaton sisältö on pois käytöstä, syötteesi olisi tyhjä. Valitse vähintään yksi kieli tai ota kielestä riippumaton sisältö käyttöön.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} kieltä",
     "gridChipTooltip": "Tämä ruudukko on suodatettu sisällön kielen mukaan. Muuta napsauttamalla.",
     "emptyByLanguageTitle": "Ei sisältöä omilla kielilläsi",
@@ -148,6 +245,8 @@
     "themes": "Teemat",
     "close": "Sulje",
     "cancel": "Peruuta",
+    "copy": "Kopioi",
+    "copied": "Kopioitu",
     "pleaseWait": "Odota hetki",
     "operationFailedPleaseTryAgain": "Toiminto epäonnistui. Yritä uudelleen",
     "save": "Tallenna",
@@ -229,6 +328,8 @@
     "titleAZ": "Otsikko A-Z",
     "noItemsMatchFilters": "Mikään kohde ei vastaa suodattimiasi",
     "collectionEmpty": "Tämä kokoelma on tyhjä",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Tyhjennä suodattimet",
     "aboutThisCollection": "Tietoja tästä kokoelmasta",
     "total": "yhteensä",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Poistettu suosikeista",
     "linkCopied": "Linkki kopioitu leikepöydälle",
     "tooManyRequests": "Liian monta pyyntöä. Odota hetki ja yritä uudelleen.",
-    "copy": "Kopioi",
-    "copied": "Kopioitu",
     "installBannerTitle": "Asenna {name}",
     "installBannerSubtitle": "Sisään yhdellä napautuksella",
-    "installBannerCta": "Asenna"
+    "installBannerCta": "Asenna",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Teeman valitsin",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Säännöt sisällön julkaisemiseen päätenantissa ja tulevissa instansseissa",
     "myFranchise": "Oma franchising",
     "myFranchiseHint": "Avaa ja hallitse omaa kauppapaikkaasi tämän markkinapaikan alla",
+    "myResellerLinks": "Jälleenmyyjät",
+    "myResellerLinksHint": "Hallitse edelleen myymääsi sisältöä ja komissiolinkkejäsi",
     "badgeSection": "Sininen tunniste",
     "badgeActive": "Sininen tunnisteesi on aktiivinen",
     "badgeType": "Tunnisteen tyyppi",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Ei vanhenemista",
     "badgeNone": "Sinulla ei ole vielä aktiivista sinistä tunnistetta",
     "badgeNoneHint": "Aktivoi sininen tunnisteesi pyytääksesi tenantin luontia ja päästäksesi lisätyökaluihin.",
-    "badgeGetAccess": "Aktivoi sininen tunniste",
-    "myResellerLinks": "Jälleenmyyjät",
-    "myResellerLinksHint": "Hallitse edelleen myymääsi sisältöä ja komissiolinkkejäsi"
+    "badgeGetAccess": "Aktivoi sininen tunniste"
   },
   "AppBar": {
     "home": "Etusivu",
@@ -604,6 +705,17 @@
       "goToWallet": "Siirry lompakkoon",
       "addAnother": "Lisää toinen lompakko"
     },
+    "reseller": {
+      "title": "Jälleenmyyjät",
+      "hint": "Anna muiden jakaa sisältöäsi ja ansaita komissio jokaisesta myynnistä, joka otetaan osuudestasi.",
+      "commissionLabel": "Jälleenmyyjän komissio",
+      "commissionHint": "5–20 % kokonaishinnasta. Oletus 10 %."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Lataa palveluun",
       "uploading": "Ladataan...",
@@ -657,12 +769,6 @@
       "title": "Lataus valmis!",
       "draftMessage": "{type} on tallennettu luonnoksena. Voit muokata sitä tai lähettää sen milloin tahansa Creator Studiosta.",
       "reviewMessage": "{type} on lähetetty tarkistettavaksi. Saat ilmoituksen, kun se hyväksytään."
-    },
-    "reseller": {
-      "title": "Jälleenmyyjät",
-      "hint": "Anna muiden jakaa sisältöäsi ja ansaita komissio jokaisesta myynnistä, joka otetaan osuudestasi.",
-      "commissionLabel": "Jälleenmyyjän komissio",
-      "commissionHint": "5–20 % kokonaishinnasta. Oletus 10 %."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Yritä uudelleen",
     "walletNotActivated": "Lompakkosi ei ole vielä aktiivinen Stellar-verkossa. Lähetä vähintään 1 XLM aktivoidaksesi sen ennen ostoa.",
     "contentWalletInactive": "Tätä sisältöä ei voi ostaa juuri nyt: yksi sen maksujen vastaanottolompakoista ei ole enää aktiivinen Stellar-verkossa. Yritä myöhemmin uudelleen.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Siirry lompakkoon",
     "paymentInProgress": "Edellistä maksuasi vahvistetaan yhä Stellar-verkossa. Odota muutama minuutti ja yritä uudelleen.",
     "walletAccountMismatch": "Lompakko allekirjoitti eri tilillä kuin valittu tili. Vaihda lompakossasi valittuun tiliin ja yritä uudelleen.",
     "walletReconnectRequired": "Lompakkosessiosi on vanhentunut tai ei ole saatavilla. Yhdistä lompakkosi uudelleen ja yritä uudelleen.",
     "franchiseSelfPurchase": "Franchising-omistajat eivät voi ostaa oman franchisinginsa kautta. Osta sen sijaan pääkaupasta.",
     "confirmingPayment": "Vahvistetaan maksua Stellar-verkossa… Tämä kestää yleensä muutaman sekunnin.",
-    "paymentConfirmTimeout": "Emme voineet vielä vahvistaa maksuasi. Jos se meni läpi, sisältösi avautuu automaattisesti muutaman minuutin kuluessa."
+    "paymentConfirmTimeout": "Emme voineet vielä vahvistaa maksuasi. Jos se meni läpi, sisältösi avautuu automaattisesti muutaman minuutin kuluessa.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Ei vielä suosikkeja",
@@ -830,16 +940,20 @@
       "delete": "Poista",
       "restoreDeleted": "Palauta",
       "submitReview": "Lähetä tarkistettavaksi",
+      "resellerSettings": "Jälleenmyyjäasetukset",
       "publish": "Julkaise",
       "publishSubtitle": "Tee siitä näkyvä profiilissasi",
       "transcodingDisabled": "Saatavilla, kun transkoodaus valmistuu",
       "transcodingError": "Et voi muokata tai julkaista videon transkoodauksen aikana. Yritä uudelleen, kun se valmistuu.",
       "viewFeedback": "Näytä hylkäyksen syy",
       "publishSuccess": "Julkaisu julkaistu onnistuneesti",
-      "publishError": "Julkaisun julkaisu epäonnistui. Yritä uudelleen.",
-      "resellerSettings": "Jälleenmyyjäasetukset"
+      "publishError": "Julkaisun julkaisu epäonnistui. Yritä uudelleen."
     },
     "approvedHint": "Hyväksytty · valmis julkaistavaksi (ei vielä näkyvissä)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Muokkaa julkaisua",
     "editSuccess": "Julkaisu päivitetty onnistuneesti",
     "editError": "Julkaisun päivittäminen epäonnistui. Yritä uudelleen.",
@@ -1056,6 +1170,64 @@
       "views": "Katsotuimmat"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Lähetä tippi",
     "heading": "Tue tekijää",
@@ -1074,57 +1246,15 @@
     "done": "Valmis",
     "processing": "Lähetetään tippiäsi…"
   },
-  "Reseller": {
-    "title": "Ansaitse Lumensia",
-    "cta": "ANSAITSE LUMENSIA",
-    "intro": "Jaa tämä sisältö yleisöllesi ja ansaitse komissio joka kerta, kun joku ostaa linkkisi kautta.",
-    "yourCommission": "Komissiosi",
-    "commissionOrientative": "Tämä prosentti on ohjeellinen. Todellinen komissiosi lasketaan kunkin myynnin hetkellä. Nykyinen arvo näkyy aina kohdassa Tili → Jälleenmyyjät.",
-    "payoutWallet": "Maksulompakko",
-    "walletHint": "Stellar-lompakko, johon komissiosi lähetetään. Sen on oltava aktiivinen tili.",
-    "walletLabel": "Stellarin julkinen avain",
-    "connectWallet": "Yhdistä lompakko",
-    "walletVerified": "Lompakko vahvistettu — aktiivinen Stellar-verkossa.",
-    "walletNotActivated": "Tämä lompakko ei ole vielä aktiivinen Stellar-verkossa. Lähetä tähän osoitteeseen vähintään 1 XLM aktivoidaksesi sen ja yritä sitten uudelleen.",
-    "generateLink": "Luo linkki",
-    "linkReady": "Jälleenmyyntilinkkisi on valmis. Jaa se missä tahansa.",
-    "manageHint": "Löydät ja hallitset kaikkia jälleenmyyntilinkkejäsi milloin tahansa kohdassa Tili → Jälleenmyyjät.",
-    "ownContent": "Et voi luoda jälleenmyyntilinkkiä omalle sisällöllesi.",
-    "disabledForContent": "Tekijä on poistanut tämän sisällön jälleenmyynnin käytöstä, joten linkkiä ei voi luoda juuri nyt.",
-    "errors": {
-      "loadFailed": "Jälleenmyyjän tietoja ei voitu ladata. Yritä uudelleen.",
-      "connectFailed": "Lompakkoasi ei voitu yhdistää. Yritä uudelleen.",
-      "copyFailed": "Linkkiä ei voitu kopioida. Kopioi se manuaalisesti.",
-      "generic": "Jokin meni pieleen. Yritä uudelleen.",
-      "verifyFailed": "Lompakkoa ei voitu vahvistaa Stellar-verkossa. Yritä uudelleen.",
-      "wallet_format": "Anna kelvollinen Stellarin julkinen avain (alkaa G-kirjaimella).",
-      "wallet_not_activated": "Tämä lompakko ei ole vielä aktiivinen Stellar-verkossa. Lähetä tähän osoitteeseen vähintään 1 XLM aktivoidaksesi sen.",
-      "entry_not_found": "Tätä sisältöä ei ole enää olemassa.",
-      "entry_not_resellable": "Tätä sisältöä ei voi myydä edelleen.",
-      "own_content": "Et voi luoda jälleenmyyntilinkkiä omalle sisällöllesi.",
-      "not_found": "Jälleenmyyntilinkkiä ei löytynyt.",
-      "forbidden": "Kirjaudu sisään jatkaaksesi."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Omat jälleenmyyntilinkkini",
-    "subtitle": "Sisältö, jota myyt edelleen. Jaa nämä linkit ansaitaksesi komission jokaisesta myynnistä.",
-    "empty": "Sinulla ei ole vielä jälleenmyyntilinkkejä.",
-    "emptyHint": "Avaa mikä tahansa maksullinen sisältö ja luo ensimmäinen linkkisi napauttamalla ”ANSAITSE LUMENSIA”.",
-    "loginRequired": "Kirjaudu sisään nähdäksesi jälleenmyyntilinkkisi.",
-    "commission": "Komissio",
-    "payoutWallet": "Maksulompakko",
-    "changeWallet": "Vaihda lompakko",
-    "useConnected": "Käytä yhdistettyä lompakkoa",
-    "saveWallet": "Tallenna",
-    "cancel": "Peruuta",
-    "copyLink": "Kopioi linkki",
-    "linkCopied": "Linkki kopioitu",
-    "walletUpdated": "Maksulompakko päivitetty",
-    "resaleDisabled": "Jälleenmyynti poistettu käytöstä",
-    "resaleDisabledHint": "Tekijä poisti tämän sisällön jälleenmyynnin käytöstä. Linkki avaa sisällön edelleen, mutta uudet myynnit eivät tuota komissiota.",
-    "openContent": "Avaa sisältö",
-    "loadError": "Jälleenmyyntilinkkejäsi ei voitu ladata.",
-    "retry": "Yritä uudelleen"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

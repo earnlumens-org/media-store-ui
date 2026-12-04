@@ -278,6 +278,37 @@ export function cdnHlsUrl (entryId: string): string {
   return `${getCdnBaseUrl()}/media/${entryId}/hls/master.m3u8`
 }
 
+/** Default Google Cast Styled Media Receiver Application ID (CAST/PLAN.md §1). */
+const DEFAULT_CAST_APP_ID = '8526E540'
+
+/**
+ * Returns the Google Cast Receiver Application ID (`8526E540` by default,
+ * overridable via `VITE_CAST_APP_ID`).
+ */
+export function getCastAppId (): string {
+  const override = import.meta.env.VITE_CAST_APP_ID
+  return typeof override === 'string' && override.trim() !== ''
+    ? override.trim()
+    : DEFAULT_CAST_APP_ID
+}
+
+/**
+ * Builds a stateless, token-authenticated CDN URL for direct media playback
+ * (MP4, WebM, MP3, M4A, etc.) on cookie-less receivers (Chromecast / AirPlay).
+ */
+export function cdnStreamMediaUrl (token: string, entryId: string): string {
+  return `${getCdnBaseUrl()}/stream/${encodeURIComponent(token)}/media/${entryId}`
+}
+
+/**
+ * Builds a stateless, token-authenticated CDN URL for an entry's HLS master
+ * playlist on cookie-less receivers (Chromecast / AirPlay). Embedding the token
+ * as a path segment ensures RFC 3986 relative segment URLs inherit `/stream/<token>/`.
+ */
+export function cdnStreamHlsUrl (token: string, entryId: string): string {
+  return `${getCdnBaseUrl()}/stream/${encodeURIComponent(token)}/media/${entryId}/hls/master.m3u8`
+}
+
 /**
  * Returns the detected environment name (useful for debugging).
  */

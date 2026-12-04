@@ -25,8 +25,13 @@
     "fieldAccent": "ئېنىق رەڭ (ئىختىيارى)",
     "acceptTerms": "مەن يۇقىرىدا كۆرسىتىلگەن كومىسسىيەنى ئۆز ئىچىگە ئالغان ئالاھىدە ئىجازەتنامىسىنى قوبۇل قىلىمەن.",
     "createCta": "مېنىڭ ئالاھىدە ئىجازەتنامە تۈزۈڭ",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "ئالاھىدە ئىجازەتنامىڭىز نەق مەيدان!",
     "savedOk": "ماركا يېڭىلاندى",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "ئۆزگەرتىشلەرنى ساقلاڭ",
     "brandingTitle": "دۇكان ماركىسى",
     "previewTitle": "ئالدىن كۆرۈش",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "بۇ بازار ئالاھىدە ئىجازەتنامە بىلەن تەمىنلىمەيدۇ.",
       "franchises_paused": "يېڭى ئالاھىدە ئىجازەتنامە تىزىملىتىلىدۇ.",
       "user_banned": "بۇ بازاردا ئالاھىدە ئىجازەتنامە قۇرالمايسىز.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "دۇكان ئادرېسىنى تاللاڭ.",
       "slug_format": "3–30 كىچىك ھەرپ ، سان ياكى ھەرپلەرنى ئىشلىتىڭ.",
       "slug_taken": "ئۇ دۇكاننىڭ ئادرېسى ئاللىقاچان ئېلىندى.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "بۇ ھەميان Stellar تورىدا تېخى ئاكتىپ ئەمەس. ئۇنى ئاكتىپلاش ئۈچۈن بۇ ئادرېسقا كەم دېگەندە 1 XLM ئەۋەتىڭ."
     }
   },
+  "Reseller": {
+    "title": "Lumens تېپىڭ",
+    "cta": "LUMENS تېپىڭ",
+    "intro": "بۇ مەزمۇننى كۆرۈرمەنلىرىڭىز بىلەن ھەمبەھىرلەڭ ۋە بىرەيلەن ئۇلانمىڭىز ئارقىلىق سېتىۋالغان ھەر قېتىم كومىسسىيە تېپىڭ.",
+    "yourCommission": "كومىسسىيەڭىز",
+    "commissionOrientative": "بۇ نىسبەت پەقەت يول كۆرسىتىش ئۈچۈن. ھەقىقىي كومىسسىيەڭىز ھەر قېتىملىق سېتىش ۋاقتىدا ھېسابلىنىدۇ. نۆۋەتتىكى قىممەت ھەمىشە ھېسابات → قايتا ساتقۇچىلار دە كۆرسىتىلىدۇ.",
+    "payoutWallet": "پۇل تۆلەش ھەميانى",
+    "walletHint": "كومىسسىيەڭىز ئەۋەتىلىدىغان Stellar ھەميانى. ئۇ ئاكتىپ ھېسابات بولۇشى كېرەك.",
+    "walletLabel": "Stellar ئاممىۋى ئاچقۇچ",
+    "connectWallet": "ھەميان ئۇلاش",
+    "walletVerified": "ھەميان دەلىللەندى — Stellar تورىدا ئاكتىپ.",
+    "walletNotActivated": "بۇ ھەميان تېخى Stellar تورىدا ئاكتىپلاشمىغان. ئۇنى ئاكتىپلاش ئۈچۈن بۇ ئادرېسقا كەم دېگەندە 1 XLM ئەۋەتىڭ، ئاندىن قايتا سىناڭ.",
+    "generateLink": "ئۇلانما ھاسىل قىلىش",
+    "linkReady": "قايتا ساتقۇچى ئۇلانمىڭىز تەييار. ئۇنى خالىغان يەردە ھەمبەھىرلەڭ.",
+    "manageHint": "بارلىق قايتا ساتقۇچى ئۇلانمىلىرىڭىزنى خالىغان ۋاقىتتا ھېسابات → قايتا ساتقۇچىلار دە تېپىپ باشقۇرالايسىز.",
+    "ownContent": "ئۆزىڭىزنىڭ مەزمۇنى ئۈچۈن قايتا ساتقۇچى ئۇلانما ھاسىل قىلالمايسىز.",
+    "disabledForContent": "قۇرغۇچى بۇ مەزمۇن ئۈچۈن قايتا سېتىشنى چەكلىگەن، شۇڭا ھازىر ئۇلانما ھاسىل قىلغىلى بولمايدۇ.",
+    "errors": {
+      "loadFailed": "قايتا ساتقۇچى تەپسىلاتلىرىنى يۈكلىگىلى بولمىدى. قايتا سىناڭ.",
+      "connectFailed": "ھەميانىڭىزنى ئۇلىغىلى بولمىدى. قايتا سىناڭ.",
+      "copyFailed": "ئۇلانمىنى كۆچۈرگىلى بولمىدى. ئۇنى قولدا كۆچۈرۈڭ.",
+      "generic": "بىرەر خاتالىق كۆرۈلدى. قايتا سىناڭ.",
+      "verifyFailed": "Stellar تورىدا ھەمياننى دەلىللىگىلى بولمىدى. قايتا سىناڭ.",
+      "wallet_format": "ئىناۋەتلىك Stellar ئاممىۋى ئاچقۇچ كىرگۈزۈڭ (G دىن باشلىنىدۇ).",
+      "wallet_not_activated": "بۇ ھەميان تېخى Stellar تورىدا ئاكتىپلاشمىغان. ئۇنى ئاكتىپلاش ئۈچۈن بۇ ئادرېسقا كەم دېگەندە 1 XLM ئەۋەتىڭ.",
+      "entry_not_found": "بۇ مەزمۇن ئەمدى مەۋجۇت ئەمەس.",
+      "entry_not_resellable": "بۇ مەزمۇننى قايتا ساتقىلى بولمايدۇ.",
+      "own_content": "ئۆزىڭىزنىڭ مەزمۇنى ئۈچۈن قايتا ساتقۇچى ئۇلانما ھاسىل قىلالمايسىز.",
+      "not_found": "قايتا ساتقۇچى ئۇلانما تېپىلمىدى.",
+      "forbidden": "داۋاملاشتۇرۇش ئۈچۈن كىرىڭ."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "مېنىڭ قايتا ساتقۇچى ئۇلانمىلىرىم",
+    "subtitle": "سىز قايتا سېتىۋاتقان مەزمۇن. ھەر بىر سېتىشتىن كومىسسىيە تېپىش ئۈچۈن بۇ ئۇلانمىلارنى ھەمبەھىرلەڭ.",
+    "empty": "تېخى ھېچقانداق قايتا ساتقۇچى ئۇلانمىڭىز يوق.",
+    "emptyHint": "ھەرقانداق پۇل تۆلەنگەن مەزمۇننى ئېچىپ، تۇنجى ئۇلانمىڭىزنى ھاسىل قىلىش ئۈچۈن “LUMENS تېپىڭ” نى بېسىڭ.",
+    "loginRequired": "قايتا ساتقۇچى ئۇلانمىلىرىڭىزنى كۆرۈش ئۈچۈن كىرىڭ.",
+    "commission": "كومىسسىيە",
+    "payoutWallet": "پۇل تۆلەش ھەميانى",
+    "changeWallet": "ھەميان ئۆزگەرتىش",
+    "useConnected": "ئۇلانغان ھەمياننى ئىشلىتىش",
+    "saveWallet": "ساقلاش",
+    "cancel": "بىكار قىلىش",
+    "copyLink": "ئۇلانما كۆچۈرۈش",
+    "linkCopied": "ئۇلانما كۆچۈرۈلدى",
+    "walletUpdated": "پۇل تۆلەش ھەميانى يېڭىلاندى",
+    "resaleDisabled": "قايتا سېتىش چەكلەنگەن",
+    "resaleDisabledHint": "قۇرغۇچى بۇ مەزمۇن ئۈچۈن قايتا سېتىشنى چەكلىدى. ئۇلانما يەنىلا مەزمۇننى ئاچىدۇ، ئەمما يېڭى سېتىشلار كومىسسىيە تاپالمايدۇ.",
+    "openContent": "مەزمۇننى ئېچىش",
+    "loadError": "قايتا ساتقۇچى ئۇلانمىلىرىڭىزنى يۈكلىگىلى بولمىدى.",
+    "retry": "قايتا سىناش"
+  },
   "TenantNotFound": {
     "title": "بۇ ئىجارىگە ئالغۇچى مەۋجۇت ئەمەس",
     "body": "سىز ئېرىشمەكچى بولغان تارماق تور بېكەت EarnLumens دىكى ھېچقانداق ئاكتىپ بازارغا ماس كەلمەيدۇ.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Girlumens.org غا كىرىڭ"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens ئەڭ چوڭ سىن سۇپىسىدىن ئىلھام ئالغان 3 ئىش تاشلاش سىستېمىسىنى ئىشلىتىدۇ. ھەر بىر قائىدىگە خىلاپلىق قىلىش ئىش تاشلاش خاتىرىلىنىشتىن ئىلگىرى ئىنسان رىياسەتچىسى تەرىپىدىن تەكشۈرۈلىدۇ.",
@@ -129,6 +222,10 @@
     "includeMulti": "تىلسىز مەزمۇننى ئۆز ئىچىگە ئالىدۇ",
     "includeMultiHint": "ھۆكۈمرانلىق تىلى بولمىغان مەزمۇن: چالغۇ مۇزىكىسى ، ئابستراكت رەسىم / سەنئەت ياكى بىر نەچچە تىلنى ئاساسەن تەكشى ئارىلاشتۇرىدىغان ماتېرىيال. تەۋسىيە قىلىندى.",
     "warnEmpty": "ھېچقانداق تىل تاللانمىغان ۋە تىلسىز مەزمۇن چەكلەنگەن بولسا يەملىرىڭىز قۇرۇق بولىدۇ. كەم دېگەندە بىر تىل تاللاڭ ياكى تىلسىز مەزمۇننى قوزغىتىڭ.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} لاڭ",
     "gridChipTooltip": "بۇ كاتەكچە مەزمۇن تىلى ئارقىلىق سۈزۈلىدۇ. ئۆزگەرتىش ئۈچۈن چېكىڭ.",
     "emptyByLanguageTitle": "تىلىڭىزدا مەزمۇن يوق",
@@ -148,6 +245,8 @@
     "themes": "باشتېمىلار",
     "close": "تاقاش",
     "cancel": "بىكار قىلىش",
+    "copy": "كۆچۈرۈش",
+    "copied": "كۆچۈرۈلدى",
     "pleaseWait": "ساقلاپ تۇرۇڭ",
     "operationFailedPleaseTryAgain": "مەشغۇلات مەغلۇپ بولدى. قايتا سىناڭ",
     "save": "ساقلاش",
@@ -229,6 +328,8 @@
     "titleAZ": "ماۋزۇ A-Z",
     "noItemsMatchFilters": "ھېچقانداق سۈزگۈچكە ماس كەلمەيدۇ",
     "collectionEmpty": "بۇ توپلام قۇرۇق",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "سۈزگۈچنى تازىلاش",
     "aboutThisCollection": "بۇ توپلام ھەققىدە",
     "total": "ئومۇمىي",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "ياقتۇرىدىغانلاردىن ئۆچۈرۈلدى",
     "linkCopied": "ئۇلىنىش چاپلاش تاختىسىغا كۆچۈرۈلدى",
     "tooManyRequests": "بەك كۆپ تەلەپ. بىر ئاز ساقلاپ قايتا سىناڭ.",
-    "copy": "كۆچۈرۈش",
-    "copied": "كۆچۈرۈلدى",
     "installBannerTitle": "{name} نى قاچىلاڭ",
     "installBannerSubtitle": "بىر چېكىشتىلا كىرىڭ",
-    "installBannerCta": "قاچىلاش"
+    "installBannerCta": "قاچىلاش",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "باشتېما تاللىغۇچ",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "ئاساسلىق ئىجارىگە ئالغۇچى ۋە كەلگۈسىدىكى ئەھۋاللاردا مەزمۇن ئېلان قىلىش قائىدىسى",
     "myFranchise": "مېنىڭ ئالاھىدە ئىجازەتنامە",
     "myFranchiseHint": "بۇ بازارنىڭ ئاستىدا ئۆزىڭىزنىڭ دۇكىنىنى ئېچىڭ ۋە باشقۇرۇڭ",
+    "myResellerLinks": "قايتا ساتقۇچىلار",
+    "myResellerLinksHint": "سىز قايتا سېتىۋاتقان مەزمۇن ۋە كومىسسىيە ئۇلانمىلىرىڭىزنى باشقۇرۇڭ",
     "badgeSection": "كۆك كىنىشكا",
     "badgeActive": "كۆك كىنىشكىڭىز ئاكتىپ",
     "badgeType": "كىنىشكا تىپى",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "ۋاقتى توشمايدۇ",
     "badgeNone": "ھازىرچە ئاكتىپ كۆك كىنىشكىڭىز يوق",
     "badgeNoneHint": "ئىجارىگە ئالغۇچى قۇرۇش ۋە ئىلغار قوراللارنى زىيارەت قىلىش ئۈچۈن كۆك كىنىشكىڭىزنى قوزغىتىڭ.",
-    "badgeGetAccess": "كۆك كىنىشكىنى قوزغىتىڭ",
-    "myResellerLinks": "قايتا ساتقۇچىلار",
-    "myResellerLinksHint": "سىز قايتا سېتىۋاتقان مەزمۇن ۋە كومىسسىيە ئۇلانمىلىرىڭىزنى باشقۇرۇڭ"
+    "badgeGetAccess": "كۆك كىنىشكىنى قوزغىتىڭ"
   },
   "AppBar": {
     "home": "ئۆي",
@@ -604,6 +705,17 @@
       "goToWallet": "ھەميانغا بېرىڭ",
       "addAnother": "باشقا ھەميان قوشۇڭ"
     },
+    "reseller": {
+      "title": "قايتا ساتقۇچىلار",
+      "hint": "باشقىلارنىڭ مەزمۇنىڭىزنى ھەمبەھىرلىشى ۋە ھەر بىر سېتىشتىن ئۈلۈشىڭىزدىن ئېلىنغان كومىسسىيە تېپىشىغا يول قويۇڭ.",
+      "commissionLabel": "قايتا ساتقۇچى كومىسسىيەسى",
+      "commissionHint": "ئومۇمىي باھانىڭ 5% دىن 20% غىچە. سۈكۈتتىكى 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "يۈكلەش",
       "uploading": "يۈكلەش ...",
@@ -657,12 +769,6 @@
       "title": "يۈكلەش تامام!",
       "draftMessage": "سىزنىڭ {type} لايىھە سۈپىتىدە ساقلاندى. ئۇنى Creator Studio دىن خالىغان ۋاقىتتا تەھرىرلىيەلەيسىز ياكى يوللىيالايسىز.",
       "reviewMessage": "سىزنىڭ {type} تەكشۈرۈشىڭىزگە يوللاندى. ئۇ تەستىقلانغاندىن كېيىن سىزگە ئۇقتۇرۇلىدۇ."
-    },
-    "reseller": {
-      "title": "قايتا ساتقۇچىلار",
-      "hint": "باشقىلارنىڭ مەزمۇنىڭىزنى ھەمبەھىرلىشى ۋە ھەر بىر سېتىشتىن ئۈلۈشىڭىزدىن ئېلىنغان كومىسسىيە تېپىشىغا يول قويۇڭ.",
-      "commissionLabel": "قايتا ساتقۇچى كومىسسىيەسى",
-      "commissionHint": "ئومۇمىي باھانىڭ 5% دىن 20% غىچە. سۈكۈتتىكى 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "قايتا سىناڭ",
     "walletNotActivated": "ھەميان Stellar تورىدا تېخى ئاكتىپ ئەمەس. سېتىۋېلىشتىن بۇرۇن ئاكتىپلاش ئۈچۈن كەم دېگەندە 1 XLM ئەۋەتىڭ.",
     "contentWalletInactive": "بۇ مەزمۇننى ھازىرلا سېتىۋالغىلى بولمايدۇ: ئۇنىڭ پۇل تۆلەش ھەميانلىرىنىڭ بىرى Stellar تورىدا ئاكتىپلانمايدۇ. كېيىن قايتا سىناڭ.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "ھەميانغا بېرىڭ",
     "paymentInProgress": "ئالدىنقى ھەق تۆلىشىڭىز يەنىلا Stellar تورىدا جەزملەشتۈرۈلدى. بىر نەچچە مىنۇت ساقلاپ قايتا سىناڭ.",
     "walletAccountMismatch": "ھەميان تاللانغانغا ئوخشىمايدىغان ھېسابات بىلەن ئىمزا قويدى. ھەمياندىكى تاللانغان ھېساباتقا ئالماشتۇرۇپ قايتا سىناڭ.",
     "walletReconnectRequired": "پورتمالىڭىزنىڭ ۋاقتى توشتى ياكى ئىشلەتكىلى بولمايدۇ. ھەمياننى قايتا ئۇلاپ قايتا سىناڭ.",
     "franchiseSelfPurchase": "ئالاھىدە ئىجازەتلىك تىجارەتچىلەر ئۆزىنىڭ ئالاھىدە ئىجازەتنامىسى ئارقىلىق سېتىۋالالمايدۇ. ئۇنىڭ ئورنىغا ئاساسلىق دۇكاندىن سېتىۋېلىڭ.",
     "confirmingPayment": "Stellar تورىدا پۇل تۆلىگەنلىكىڭىزنى جەزملەشتۈرۈڭ… بۇنىڭغا ئادەتتە بىر نەچچە سېكۇنت ۋاقىت كېتىدۇ.",
-    "paymentConfirmTimeout": "ھەقنى تېخى جەزملەشتۈرەلمىدۇق. ئەگەر ئۇ ئۆتۈپ كەتكەن بولسا ، مەزمۇنلىرىڭىز بىر نەچچە مىنۇت ئىچىدە ئاپتوماتىك ئېچىلىدۇ."
+    "paymentConfirmTimeout": "ھەقنى تېخى جەزملەشتۈرەلمىدۇق. ئەگەر ئۇ ئۆتۈپ كەتكەن بولسا ، مەزمۇنلىرىڭىز بىر نەچچە مىنۇت ئىچىدە ئاپتوماتىك ئېچىلىدۇ.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "ياقتۇرىدىغانلار تېخى يوق",
@@ -830,16 +940,20 @@
       "delete": "ئۆچۈرۈش",
       "restoreDeleted": "ئەسلىگە كەلتۈرۈش",
       "submitReview": "تەكشۈرۈشكە يوللاڭ",
+      "resellerSettings": "قايتا ساتقۇچى تەڭشەكلىرى",
       "publish": "ئېلان قىلىش",
       "publishSubtitle": "ئارخىپىڭىزدا كۆرۈنسۇن",
       "transcodingDisabled": "كودلاش تاماملانغاندىن كېيىن ئىشلەتكىلى بولىدۇ",
       "transcodingError": "سىن ھالقىغان ۋاقىتتا تەھرىرلىيەلمەيدۇ ياكى ئېلان قىلالمايدۇ. ئۇ تۈگىگەندە قايتا سىناڭ.",
       "viewFeedback": "رەت قىلىش سەۋەبىنى كۆرۈڭ",
       "publishSuccess": "كىرىش مۇۋەپپەقىيەتلىك ئېلان قىلىندى",
-      "publishError": "كىرىشنى ئېلان قىلالمىدى. قايتا سىناڭ.",
-      "resellerSettings": "قايتا ساتقۇچى تەڭشەكلىرى"
+      "publishError": "كىرىشنى ئېلان قىلالمىدى. قايتا سىناڭ."
     },
     "approvedHint": "تەستىقلاندى · ئېلان قىلىشقا تەييار (تېخى كۆرۈنمەيدۇ)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "كىرگۈزۈشنى تەھرىرلەڭ",
     "editSuccess": "كىرىش مۇۋەپپەقىيەتلىك يېڭىلاندى",
     "editError": "كىرگۈزۈشنى يېڭىلاش مەغلۇب بولدى. قايتا سىناڭ.",
@@ -1056,6 +1170,64 @@
       "views": "كۆپ كۆرۈلىدۇ"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "تەكلىپ ئەۋەتىڭ",
     "heading": "ياراتقۇچىنى قوللاڭ",
@@ -1074,57 +1246,15 @@
     "done": "تامام",
     "processing": "ئۇچىڭىزنى ئەۋەتىش…"
   },
-  "Reseller": {
-    "title": "Lumens تېپىڭ",
-    "cta": "LUMENS تېپىڭ",
-    "intro": "بۇ مەزمۇننى كۆرۈرمەنلىرىڭىز بىلەن ھەمبەھىرلەڭ ۋە بىرەيلەن ئۇلانمىڭىز ئارقىلىق سېتىۋالغان ھەر قېتىم كومىسسىيە تېپىڭ.",
-    "yourCommission": "كومىسسىيەڭىز",
-    "commissionOrientative": "بۇ نىسبەت پەقەت يول كۆرسىتىش ئۈچۈن. ھەقىقىي كومىسسىيەڭىز ھەر قېتىملىق سېتىش ۋاقتىدا ھېسابلىنىدۇ. نۆۋەتتىكى قىممەت ھەمىشە ھېسابات → قايتا ساتقۇچىلار دە كۆرسىتىلىدۇ.",
-    "payoutWallet": "پۇل تۆلەش ھەميانى",
-    "walletHint": "كومىسسىيەڭىز ئەۋەتىلىدىغان Stellar ھەميانى. ئۇ ئاكتىپ ھېسابات بولۇشى كېرەك.",
-    "walletLabel": "Stellar ئاممىۋى ئاچقۇچ",
-    "connectWallet": "ھەميان ئۇلاش",
-    "walletVerified": "ھەميان دەلىللەندى — Stellar تورىدا ئاكتىپ.",
-    "walletNotActivated": "بۇ ھەميان تېخى Stellar تورىدا ئاكتىپلاشمىغان. ئۇنى ئاكتىپلاش ئۈچۈن بۇ ئادرېسقا كەم دېگەندە 1 XLM ئەۋەتىڭ، ئاندىن قايتا سىناڭ.",
-    "generateLink": "ئۇلانما ھاسىل قىلىش",
-    "linkReady": "قايتا ساتقۇچى ئۇلانمىڭىز تەييار. ئۇنى خالىغان يەردە ھەمبەھىرلەڭ.",
-    "manageHint": "بارلىق قايتا ساتقۇچى ئۇلانمىلىرىڭىزنى خالىغان ۋاقىتتا ھېسابات → قايتا ساتقۇچىلار دە تېپىپ باشقۇرالايسىز.",
-    "ownContent": "ئۆزىڭىزنىڭ مەزمۇنى ئۈچۈن قايتا ساتقۇچى ئۇلانما ھاسىل قىلالمايسىز.",
-    "disabledForContent": "قۇرغۇچى بۇ مەزمۇن ئۈچۈن قايتا سېتىشنى چەكلىگەن، شۇڭا ھازىر ئۇلانما ھاسىل قىلغىلى بولمايدۇ.",
-    "errors": {
-      "loadFailed": "قايتا ساتقۇچى تەپسىلاتلىرىنى يۈكلىگىلى بولمىدى. قايتا سىناڭ.",
-      "connectFailed": "ھەميانىڭىزنى ئۇلىغىلى بولمىدى. قايتا سىناڭ.",
-      "copyFailed": "ئۇلانمىنى كۆچۈرگىلى بولمىدى. ئۇنى قولدا كۆچۈرۈڭ.",
-      "generic": "بىرەر خاتالىق كۆرۈلدى. قايتا سىناڭ.",
-      "verifyFailed": "Stellar تورىدا ھەمياننى دەلىللىگىلى بولمىدى. قايتا سىناڭ.",
-      "wallet_format": "ئىناۋەتلىك Stellar ئاممىۋى ئاچقۇچ كىرگۈزۈڭ (G دىن باشلىنىدۇ).",
-      "wallet_not_activated": "بۇ ھەميان تېخى Stellar تورىدا ئاكتىپلاشمىغان. ئۇنى ئاكتىپلاش ئۈچۈن بۇ ئادرېسقا كەم دېگەندە 1 XLM ئەۋەتىڭ.",
-      "entry_not_found": "بۇ مەزمۇن ئەمدى مەۋجۇت ئەمەس.",
-      "entry_not_resellable": "بۇ مەزمۇننى قايتا ساتقىلى بولمايدۇ.",
-      "own_content": "ئۆزىڭىزنىڭ مەزمۇنى ئۈچۈن قايتا ساتقۇچى ئۇلانما ھاسىل قىلالمايسىز.",
-      "not_found": "قايتا ساتقۇچى ئۇلانما تېپىلمىدى.",
-      "forbidden": "داۋاملاشتۇرۇش ئۈچۈن كىرىڭ."
-    }
-  },
-  "ResellerLinks": {
-    "title": "مېنىڭ قايتا ساتقۇچى ئۇلانمىلىرىم",
-    "subtitle": "سىز قايتا سېتىۋاتقان مەزمۇن. ھەر بىر سېتىشتىن كومىسسىيە تېپىش ئۈچۈن بۇ ئۇلانمىلارنى ھەمبەھىرلەڭ.",
-    "empty": "تېخى ھېچقانداق قايتا ساتقۇچى ئۇلانمىڭىز يوق.",
-    "emptyHint": "ھەرقانداق پۇل تۆلەنگەن مەزمۇننى ئېچىپ، تۇنجى ئۇلانمىڭىزنى ھاسىل قىلىش ئۈچۈن “LUMENS تېپىڭ” نى بېسىڭ.",
-    "loginRequired": "قايتا ساتقۇچى ئۇلانمىلىرىڭىزنى كۆرۈش ئۈچۈن كىرىڭ.",
-    "commission": "كومىسسىيە",
-    "payoutWallet": "پۇل تۆلەش ھەميانى",
-    "changeWallet": "ھەميان ئۆزگەرتىش",
-    "useConnected": "ئۇلانغان ھەمياننى ئىشلىتىش",
-    "saveWallet": "ساقلاش",
-    "cancel": "بىكار قىلىش",
-    "copyLink": "ئۇلانما كۆچۈرۈش",
-    "linkCopied": "ئۇلانما كۆچۈرۈلدى",
-    "walletUpdated": "پۇل تۆلەش ھەميانى يېڭىلاندى",
-    "resaleDisabled": "قايتا سېتىش چەكلەنگەن",
-    "resaleDisabledHint": "قۇرغۇچى بۇ مەزمۇن ئۈچۈن قايتا سېتىشنى چەكلىدى. ئۇلانما يەنىلا مەزمۇننى ئاچىدۇ، ئەمما يېڭى سېتىشلار كومىسسىيە تاپالمايدۇ.",
-    "openContent": "مەزمۇننى ئېچىش",
-    "loadError": "قايتا ساتقۇچى ئۇلانمىلىرىڭىزنى يۈكلىگىلى بولمىدى.",
-    "retry": "قايتا سىناش"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

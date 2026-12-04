@@ -25,8 +25,13 @@
     "fieldAccent": "Акцентен цвят (по избор)",
     "acceptTerms": "Приемам условията за франчайз, включително показаната по-горе комисиона.",
     "createCta": "Създай моя франчайз",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Вашият франчайз е активен!",
     "savedOk": "Брандирането е обновено",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Запази промените",
     "brandingTitle": "Брандиране на витрината",
     "previewTitle": "Преглед",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Този marketplace не предлага франчайзи.",
       "franchises_paused": "Новите регистрации за франчайз са временно спрени.",
       "user_banned": "Не можете да създадете франчайз в този marketplace.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Изберете адрес на витрината.",
       "slug_format": "Използвайте 3–30 малки букви, цифри или тирета.",
       "slug_taken": "Този адрес на витрина вече е зает.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Този портфейл все още не е активен в мрежата Stellar. Изпратете поне 1 XLM на този адрес, за да го активирате."
     }
   },
+  "Reseller": {
+    "title": "Печелете Lumens",
+    "cta": "ПЕЧЕЛЕТЕ LUMENS",
+    "intro": "Споделете това съдържание с аудиторията си и печелете комисиона всеки път, когато някой купи чрез вашата връзка.",
+    "yourCommission": "Вашата комисиона",
+    "commissionOrientative": "Тази ставка е ориентировъчна. Действителната ви комисиона се изчислява в момента на всяка продажба. Текущата стойност винаги се показва в Акаунт → Дистрибутори.",
+    "payoutWallet": "Портфейл за плащане",
+    "walletHint": "Портфейлът Stellar, до който ще бъде изпратена комисионата ви. Трябва да е активен акаунт.",
+    "walletLabel": "Публичен ключ на Stellar",
+    "connectWallet": "Свързване на портфейл",
+    "walletVerified": "Портфейлът е потвърден — активен в мрежата Stellar.",
+    "walletNotActivated": "Този портфейл все още не е активен в мрежата Stellar. Изпратете поне 1 XLM на този адрес, за да го активирате, след което опитайте отново.",
+    "generateLink": "Генериране на връзка",
+    "linkReady": "Вашата дистрибуторска връзка е готова. Споделете я навсякъде.",
+    "manageHint": "Можете да намерите и управлявате всички свои дистрибуторски връзки по всяко време в Акаунт → Дистрибутори.",
+    "ownContent": "Не можете да създадете дистрибуторска връзка за собственото си съдържание.",
+    "disabledForContent": "Създателят е деактивирал препродажбата на това съдържание, затова в момента не може да се генерира връзка.",
+    "errors": {
+      "loadFailed": "Данните за дистрибутора не можаха да се заредят. Опитайте отново.",
+      "connectFailed": "Портфейлът ви не можа да се свърже. Опитайте отново.",
+      "copyFailed": "Връзката не можа да се копира. Копирайте я ръчно.",
+      "generic": "Нещо се обърка. Опитайте отново.",
+      "verifyFailed": "Портфейлът не можа да се потвърди в мрежата Stellar. Опитайте отново.",
+      "wallet_format": "Въведете валиден публичен ключ на Stellar (започва с G).",
+      "wallet_not_activated": "Този портфейл все още не е активен в мрежата Stellar. Изпратете поне 1 XLM на този адрес, за да го активирате.",
+      "entry_not_found": "Това съдържание вече не съществува.",
+      "entry_not_resellable": "Това съдържание не може да се препродава.",
+      "own_content": "Не можете да създадете дистрибуторска връзка за собственото си съдържание.",
+      "not_found": "Дистрибуторската връзка не е намерена.",
+      "forbidden": "Влезте, за да продължите."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Моите дистрибуторски връзки",
+    "subtitle": "Съдържание, което препродавате. Споделете тези връзки, за да печелите комисиона при всяка продажба.",
+    "empty": "Все още нямате дистрибуторски връзки.",
+    "emptyHint": "Отворете произволно платено съдържание и докоснете „ПЕЧЕЛЕТЕ LUMENS“, за да създадете първата си връзка.",
+    "loginRequired": "Влезте, за да видите дистрибуторските си връзки.",
+    "commission": "Комисиона",
+    "payoutWallet": "Портфейл за плащане",
+    "changeWallet": "Смяна на портфейл",
+    "useConnected": "Използване на свързания портфейл",
+    "saveWallet": "Запазване",
+    "cancel": "Отказ",
+    "copyLink": "Копиране на връзка",
+    "linkCopied": "Връзката е копирана",
+    "walletUpdated": "Портфейлът за плащане е актуализиран",
+    "resaleDisabled": "Препродажбата е деактивирана",
+    "resaleDisabledHint": "Създателят деактивира препродажбата на това съдържание. Връзката все още отваря съдържанието, но новите продажби няма да носят комисиона.",
+    "openContent": "Отваряне на съдържание",
+    "loadError": "Дистрибуторските ви връзки не можаха да се заредят.",
+    "retry": "Опитайте отново"
+  },
   "TenantNotFound": {
     "title": "Този tenant не съществува",
     "body": "Поддомейнът, който се опитвате да отворите, не съответства на активен marketplace в EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Към earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens използва система с 3 нарушения, вдъхновена от най-големите видео платформи. Всяко нарушение се преглежда от човешки модератор, преди да бъде записан strike.",
@@ -129,6 +222,10 @@
     "includeMulti": "Включи съдържание без език",
     "includeMultiHint": "Съдържание без доминиращ език: инструментална музика, абстрактни изображения/изкуство или материали, които смесват няколко езика приблизително равномерно. Препоръчва се.",
     "warnEmpty": "Ако не е избран език и съдържанието без език е изключено, фийдът ви ще бъде празен. Изберете поне един език или включете съдържание без език.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} езика",
     "gridChipTooltip": "Тази решетка е филтрирана по език на съдържанието. Щракнете, за да промените.",
     "emptyByLanguageTitle": "Няма съдържание на вашите езици",
@@ -148,6 +245,8 @@
     "themes": "Теми",
     "close": "Затвори",
     "cancel": "Отказ",
+    "copy": "Копиране",
+    "copied": "Копирано",
     "pleaseWait": "Моля, изчакайте",
     "operationFailedPleaseTryAgain": "Операцията не бе успешна. Моля, опитайте отново",
     "save": "Запази",
@@ -229,6 +328,8 @@
     "titleAZ": "Заглавие A-Z",
     "noItemsMatchFilters": "Няма елементи, които съвпадат с филтрите ви",
     "collectionEmpty": "Тази колекция е празна",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Изчисти филтрите",
     "aboutThisCollection": "За тази колекция",
     "total": "общо",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Премахнато от любими",
     "linkCopied": "Връзката е копирана в клипборда",
     "tooManyRequests": "Твърде много заявки. Моля, изчакайте малко и опитайте отново.",
-    "copy": "Копиране",
-    "copied": "Копирано",
     "installBannerTitle": "Инсталирайте {name}",
     "installBannerSubtitle": "Влизайте с едно докосване",
-    "installBannerCta": "Инсталиране"
+    "installBannerCta": "Инсталиране",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Избор на тема",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Правила за публикуване на съдържание в основния tenant и бъдещи инстанции",
     "myFranchise": "Моят франчайз",
     "myFranchiseHint": "Отворете и управлявайте собствена витрина в рамките на този marketplace",
+    "myResellerLinks": "Дистрибутори",
+    "myResellerLinksHint": "Управлявайте съдържанието, което препродавате, и връзките си за комисиона",
     "badgeSection": "Синя credential",
     "badgeActive": "Синята ви credential е активна",
     "badgeType": "Тип credential",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Без срок на изтичане",
     "badgeNone": "Все още нямате активна синя credential",
     "badgeNoneHint": "Активирайте синята си credential, за да заявите създаване на tenant и достъп до разширени инструменти.",
-    "badgeGetAccess": "Активирай синя credential",
-    "myResellerLinks": "Дистрибутори",
-    "myResellerLinksHint": "Управлявайте съдържанието, което препродавате, и връзките си за комисиона"
+    "badgeGetAccess": "Активирай синя credential"
   },
   "AppBar": {
     "home": "Начало",
@@ -604,6 +705,17 @@
       "goToWallet": "Към портфейла",
       "addAnother": "Добави друг портфейл"
     },
+    "reseller": {
+      "title": "Дистрибутори",
+      "hint": "Позволете на други да споделят съдържанието ви и да печелят комисиона при всяка продажба, взета от вашия дял.",
+      "commissionLabel": "Комисиона на дистрибутора",
+      "commissionHint": "Между 5% и 20% от общата цена. По подразбиране 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Качване",
       "uploading": "Качване...",
@@ -657,12 +769,6 @@
       "title": "Качването е завършено!",
       "draftMessage": "Вашият {type} е запазен като чернова. Можете да го редактирате или изпратите по всяко време от Creator Studio.",
       "reviewMessage": "Вашият {type} е изпратен за преглед. Ще бъдете уведомени, когато бъде одобрен."
-    },
-    "reseller": {
-      "title": "Дистрибутори",
-      "hint": "Позволете на други да споделят съдържанието ви и да печелят комисиона при всяка продажба, взета от вашия дял.",
-      "commissionLabel": "Комисиона на дистрибутора",
-      "commissionHint": "Между 5% и 20% от общата цена. По подразбиране 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Опитай отново",
     "walletNotActivated": "Портфейлът ви все още не е активен в мрежата Stellar. Изпратете поне 1 XLM, за да го активирате, преди да направите покупка.",
     "contentWalletInactive": "Това съдържание не може да бъде закупено в момента: един от портфейлите му за изплащане вече не е активен в мрежата Stellar. Моля, опитайте по-късно.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Към портфейла",
     "paymentInProgress": "Предишното ви плащане все още се потвърждава в мрежата Stellar. Моля, изчакайте няколко минути и опитайте отново.",
     "walletAccountMismatch": "Портфейлът подписа с акаунт, различен от избрания. Превключете към избрания акаунт в портфейла си и опитайте отново.",
     "walletReconnectRequired": "Сесията на портфейла ви е изтекла или не е налична. Моля, свържете портфейла си отново и опитайте пак.",
     "franchiseSelfPurchase": "Собствениците на франчайз не могат да купуват през собствения си франчайз. Моля, купете от основния магазин.",
     "confirmingPayment": "Потвърждаваме плащането ви в мрежата Stellar… Това обикновено отнема няколко секунди.",
-    "paymentConfirmTimeout": "Все още не можахме да потвърдим плащането ви. Ако е преминало, съдържанието ви ще се отключи автоматично до няколко минути."
+    "paymentConfirmTimeout": "Все още не можахме да потвърдим плащането ви. Ако е преминало, съдържанието ви ще се отключи автоматично до няколко минути.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Все още няма любими",
@@ -830,16 +940,20 @@
       "delete": "Изтрий",
       "restoreDeleted": "Възстанови",
       "submitReview": "Изпрати за преглед",
+      "resellerSettings": "Настройки за дистрибутори",
       "publish": "Публикувай",
       "publishSubtitle": "Направи го видимо в профила ви",
       "transcodingDisabled": "Налично след приключване на transcoding",
       "transcodingError": "Не можете да редактирате или публикувате, докато видеото е в transcoding. Моля, опитайте отново след приключване.",
       "viewFeedback": "Виж причината за отхвърляне",
       "publishSuccess": "Записът е публикуван успешно",
-      "publishError": "Записът не можа да бъде публикуван. Моля, опитайте отново.",
-      "resellerSettings": "Настройки за дистрибутори"
+      "publishError": "Записът не можа да бъде публикуван. Моля, опитайте отново."
     },
     "approvedHint": "Одобрено · готово за публикуване (все още не е видимо)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Редактирай запис",
     "editSuccess": "Записът е обновен успешно",
     "editError": "Записът не можа да бъде обновен. Моля, опитайте отново.",
@@ -1056,6 +1170,64 @@
       "views": "Най-гледани"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Изпрати бакшиш",
     "heading": "Подкрепете създателя",
@@ -1074,57 +1246,15 @@
     "done": "Готово",
     "processing": "Изпращане на бакшиша ви…"
   },
-  "Reseller": {
-    "title": "Печелете Lumens",
-    "cta": "ПЕЧЕЛЕТЕ LUMENS",
-    "intro": "Споделете това съдържание с аудиторията си и печелете комисиона всеки път, когато някой купи чрез вашата връзка.",
-    "yourCommission": "Вашата комисиона",
-    "commissionOrientative": "Тази ставка е ориентировъчна. Действителната ви комисиона се изчислява в момента на всяка продажба. Текущата стойност винаги се показва в Акаунт → Дистрибутори.",
-    "payoutWallet": "Портфейл за плащане",
-    "walletHint": "Портфейлът Stellar, до който ще бъде изпратена комисионата ви. Трябва да е активен акаунт.",
-    "walletLabel": "Публичен ключ на Stellar",
-    "connectWallet": "Свързване на портфейл",
-    "walletVerified": "Портфейлът е потвърден — активен в мрежата Stellar.",
-    "walletNotActivated": "Този портфейл все още не е активен в мрежата Stellar. Изпратете поне 1 XLM на този адрес, за да го активирате, след което опитайте отново.",
-    "generateLink": "Генериране на връзка",
-    "linkReady": "Вашата дистрибуторска връзка е готова. Споделете я навсякъде.",
-    "manageHint": "Можете да намерите и управлявате всички свои дистрибуторски връзки по всяко време в Акаунт → Дистрибутори.",
-    "ownContent": "Не можете да създадете дистрибуторска връзка за собственото си съдържание.",
-    "disabledForContent": "Създателят е деактивирал препродажбата на това съдържание, затова в момента не може да се генерира връзка.",
-    "errors": {
-      "loadFailed": "Данните за дистрибутора не можаха да се заредят. Опитайте отново.",
-      "connectFailed": "Портфейлът ви не можа да се свърже. Опитайте отново.",
-      "copyFailed": "Връзката не можа да се копира. Копирайте я ръчно.",
-      "generic": "Нещо се обърка. Опитайте отново.",
-      "verifyFailed": "Портфейлът не можа да се потвърди в мрежата Stellar. Опитайте отново.",
-      "wallet_format": "Въведете валиден публичен ключ на Stellar (започва с G).",
-      "wallet_not_activated": "Този портфейл все още не е активен в мрежата Stellar. Изпратете поне 1 XLM на този адрес, за да го активирате.",
-      "entry_not_found": "Това съдържание вече не съществува.",
-      "entry_not_resellable": "Това съдържание не може да се препродава.",
-      "own_content": "Не можете да създадете дистрибуторска връзка за собственото си съдържание.",
-      "not_found": "Дистрибуторската връзка не е намерена.",
-      "forbidden": "Влезте, за да продължите."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Моите дистрибуторски връзки",
-    "subtitle": "Съдържание, което препродавате. Споделете тези връзки, за да печелите комисиона при всяка продажба.",
-    "empty": "Все още нямате дистрибуторски връзки.",
-    "emptyHint": "Отворете произволно платено съдържание и докоснете „ПЕЧЕЛЕТЕ LUMENS“, за да създадете първата си връзка.",
-    "loginRequired": "Влезте, за да видите дистрибуторските си връзки.",
-    "commission": "Комисиона",
-    "payoutWallet": "Портфейл за плащане",
-    "changeWallet": "Смяна на портфейл",
-    "useConnected": "Използване на свързания портфейл",
-    "saveWallet": "Запазване",
-    "cancel": "Отказ",
-    "copyLink": "Копиране на връзка",
-    "linkCopied": "Връзката е копирана",
-    "walletUpdated": "Портфейлът за плащане е актуализиран",
-    "resaleDisabled": "Препродажбата е деактивирана",
-    "resaleDisabledHint": "Създателят деактивира препродажбата на това съдържание. Връзката все още отваря съдържанието, но новите продажби няма да носят комисиона.",
-    "openContent": "Отваряне на съдържание",
-    "loadError": "Дистрибуторските ви връзки не можаха да се заредят.",
-    "retry": "Опитайте отново"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

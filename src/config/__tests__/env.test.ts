@@ -173,3 +173,34 @@ describe('custom domains — unknown hostnames resolve to production same-origin
     expect(getCdnBaseUrl()).not.toContain('earnlumens.org')
   })
 })
+
+describe('Cast & AirPlay stream CDN URLs + Cast App ID', () => {
+  beforeEach(() => {
+    vi.stubEnv('VITE_CDN_BASE_URL', '')
+    vi.stubEnv('VITE_CAST_APP_ID', '')
+  })
+
+  it('defaults getCastAppId() to 8526E540 and respects VITE_CAST_APP_ID override', async () => {
+    stubLocation('earnlumens.org', 'https://earnlumens.org')
+    const envMod = await loadEnv()
+    expect(envMod.getCastAppId()).toBe('8526E540')
+
+    vi.stubEnv('VITE_CAST_APP_ID', '  CUSTOM12  ')
+    const overridden = await loadEnv()
+    expect(overridden.getCastAppId()).toBe('CUSTOM12')
+  })
+
+  it('composes path-embedded token URLs on tenant subdomains and local dev', async () => {
+    stubLocation('750.earnlumens.org', 'https://750.earnlumens.org')
+    const prodEnv = await loadEnv()
+    expect(prodEnv.cdnStreamMediaUrl('v1.pay.mac', 'a1b2c3d4e5f60718293a4b5c'))
+      .toBe('https://750.earnlumens.org/cdn/stream/v1.pay.mac/media/a1b2c3d4e5f60718293a4b5c')
+    expect(prodEnv.cdnStreamHlsUrl('v1.pay.mac', 'a1b2c3d4e5f60718293a4b5c'))
+      .toBe('https://750.earnlumens.org/cdn/stream/v1.pay.mac/media/a1b2c3d4e5f60718293a4b5c/hls/master.m3u8')
+
+    stubLocation('localhost', 'http://localhost:3000')
+    const localEnv = await loadEnv()
+    expect(localEnv.cdnStreamHlsUrl('v1.pay.mac', 'a1b2c3d4e5f60718293a4b5c'))
+      .toBe('https://cdn-dev.earnlumens.org/stream/v1.pay.mac/media/a1b2c3d4e5f60718293a4b5c/hls/master.m3u8')
+  })
+})

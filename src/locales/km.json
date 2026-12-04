@@ -25,8 +25,13 @@
     "fieldAccent": "ពណ៌សង្កត់សំឡេង (ជាជម្រើស)",
     "acceptTerms": "ខ្ញុំទទួលយកលក្ខខណ្ឌនៃសិទ្ធិអាជីវកម្ម រួមទាំងកម្រៃជើងសារដែលបានបង្ហាញខាងលើ។",
     "createCta": "បង្កើត Franchise របស់ខ្ញុំ",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "ហ្វ្រេនឆាយរបស់អ្នកបានផ្សាយបន្តផ្ទាល់ហើយ!",
     "savedOk": "ការធ្វើបច្ចុប្បន្នភាពម៉ាកយីហោ",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "រក្សាទុកការផ្លាស់ប្តូរ",
     "brandingTitle": "យីហោមុខហាង",
     "previewTitle": "មើលជាមុន",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "ទីផ្សារនេះមិនផ្តល់សិទ្ធិផ្តាច់មុខទេ។",
       "franchises_paused": "ការចុះឈ្មោះសិទ្ធិផ្តាច់មុខថ្មីត្រូវបានផ្អាកនៅពេលនេះ។",
       "user_banned": "អ្នកមិនអាចបង្កើត Franchise នៅលើទីផ្សារនេះបានទេ។",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "ជ្រើសរើសអាសយដ្ឋានមុខហាង។",
       "slug_format": "ប្រើអក្សរតូច លេខ ឬសហសញ្ញា 3-30។",
       "slug_taken": "អាសយដ្ឋានមុខហាងនោះត្រូវបានយករួចហើយ។",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "កាបូបនេះមិនទាន់ដំណើរការនៅលើបណ្តាញ Stellar ទេ។ ផ្ញើយ៉ាងហោចណាស់ 1 XLM ទៅកាន់អាសយដ្ឋាននេះ ដើម្បីដំណើរការវា។"
     }
   },
+  "Reseller": {
+    "title": "រកប្រាក់ Lumens",
+    "cta": "រកប្រាក់ LUMENS",
+    "intro": "ចែករំលែកមាតិកានេះជាមួយទស្សនិកជនរបស់អ្នក ហើយរកកម្រៃជើងសាររាល់ពេលដែលនរណាម្នាក់ទិញតាមរយៈតំណរបស់អ្នក។",
+    "yourCommission": "កម្រៃជើងសាររបស់អ្នក",
+    "commissionOrientative": "អត្រានេះគ្រាន់តែជាការណែនាំប៉ុណ្ណោះ។ កម្រៃជើងសារពិតប្រាកដរបស់អ្នកត្រូវបានគណនានៅពេលលក់នីមួយៗ។ តម្លៃបច្ចុប្បន្នត្រូវបានបង្ហាញជានិច្ចនៅ គណនី → អ្នកលក់បន្ត។",
+    "payoutWallet": "កាបូបទូទាត់",
+    "walletHint": "កាបូប Stellar ដែលកម្រៃជើងសាររបស់អ្នកនឹងត្រូវផ្ញើទៅ។ វាត្រូវតែជាគណនីសកម្ម។",
+    "walletLabel": "សោសាធារណៈ Stellar",
+    "connectWallet": "ភ្ជាប់កាបូប",
+    "walletVerified": "កាបូបបានផ្ទៀងផ្ទាត់ — សកម្មនៅលើបណ្តាញ Stellar។",
+    "walletNotActivated": "កាបូបនេះមិនទាន់សកម្មនៅលើបណ្តាញ Stellar នៅឡើយទេ។ សូមផ្ញើយ៉ាងតិច 1 XLM ទៅអាសយដ្ឋាននេះដើម្បីធ្វើឱ្យវាសកម្ម បន្ទាប់មកព្យាយាមម្តងទៀត។",
+    "generateLink": "បង្កើតតំណ",
+    "linkReady": "តំណអ្នកលក់បន្តរបស់អ្នករួចរាល់ហើយ។ ចែករំលែកវានៅកន្លែងណាក៏បាន។",
+    "manageHint": "អ្នកអាចរកមើល និងគ្រប់គ្រងតំណអ្នកលក់បន្តទាំងអស់របស់អ្នកនៅពេលណាក៏បាននៅ គណនី → អ្នកលក់បន្ត។",
+    "ownContent": "អ្នកមិនអាចបង្កើតតំណអ្នកលក់បន្តសម្រាប់មាតិការបស់អ្នកផ្ទាល់បានទេ។",
+    "disabledForContent": "អ្នកបង្កើតបានបិទការលក់បន្តសម្រាប់មាតិកានេះ ដូច្នេះមិនអាចបង្កើតតំណឥឡូវនេះបានទេ។",
+    "errors": {
+      "loadFailed": "មិនអាចផ្ទុកព័ត៌មានលម្អិតរបស់អ្នកលក់បន្តបានទេ។ សូមព្យាយាមម្តងទៀត។",
+      "connectFailed": "មិនអាចភ្ជាប់កាបូបរបស់អ្នកបានទេ។ សូមព្យាយាមម្តងទៀត។",
+      "copyFailed": "មិនអាចចម្លងតំណបានទេ។ សូមចម្លងវាដោយដៃ។",
+      "generic": "មានអ្វីមួយខុសប្រក្រតី។ សូមព្យាយាមម្តងទៀត។",
+      "verifyFailed": "មិនអាចផ្ទៀងផ្ទាត់កាបូបនៅលើបណ្តាញ Stellar បានទេ។ សូមព្យាយាមម្តងទៀត។",
+      "wallet_format": "បញ្ចូលសោសាធារណៈ Stellar ត្រឹមត្រូវ (ចាប់ផ្តើមដោយ G)។",
+      "wallet_not_activated": "កាបូបនេះមិនទាន់សកម្មនៅលើបណ្តាញ Stellar នៅឡើយទេ។ សូមផ្ញើយ៉ាងតិច 1 XLM ទៅអាសយដ្ឋាននេះដើម្បីធ្វើឱ្យវាសកម្ម។",
+      "entry_not_found": "មាតិកានេះលែងមានទៀតហើយ។",
+      "entry_not_resellable": "មាតិកានេះមិនអាចលក់បន្តបានទេ។",
+      "own_content": "អ្នកមិនអាចបង្កើតតំណអ្នកលក់បន្តសម្រាប់មាតិការបស់អ្នកផ្ទាល់បានទេ។",
+      "not_found": "រកមិនឃើញតំណអ្នកលក់បន្តទេ។",
+      "forbidden": "សូមចូលដើម្បីបន្ត។"
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "តំណអ្នកលក់បន្តរបស់ខ្ញុំ",
+    "subtitle": "មាតិកាដែលអ្នកកំពុងលក់បន្ត។ ចែករំលែកតំណទាំងនេះដើម្បីរកកម្រៃជើងសារលើការលក់នីមួយៗ។",
+    "empty": "អ្នកមិនទាន់មានតំណអ្នកលក់បន្តណាមួយនៅឡើយទេ។",
+    "emptyHint": "បើកមាតិកាដែលបង់ប្រាក់ណាមួយ ហើយចុច “រកប្រាក់ LUMENS” ដើម្បីបង្កើតតំណដំបូងរបស់អ្នក។",
+    "loginRequired": "សូមចូលដើម្បីមើលតំណអ្នកលក់បន្តរបស់អ្នក។",
+    "commission": "កម្រៃជើងសារ",
+    "payoutWallet": "កាបូបទូទាត់",
+    "changeWallet": "ប្តូរកាបូប",
+    "useConnected": "ប្រើកាបូបដែលបានភ្ជាប់",
+    "saveWallet": "រក្សាទុក",
+    "cancel": "បោះបង់",
+    "copyLink": "ចម្លងតំណ",
+    "linkCopied": "បានចម្លងតំណ",
+    "walletUpdated": "បានធ្វើបច្ចុប្បន្នភាពកាបូបទូទាត់",
+    "resaleDisabled": "ការលក់បន្តត្រូវបានបិទ",
+    "resaleDisabledHint": "អ្នកបង្កើតបានបិទការលក់បន្តសម្រាប់មាតិកានេះ។ តំណនៅតែបើកមាតិកា ប៉ុន្តែការលក់ថ្មីនឹងមិនរកកម្រៃជើងសារទេ។",
+    "openContent": "បើកមាតិកា",
+    "loadError": "មិនអាចផ្ទុកតំណអ្នកលក់បន្តរបស់អ្នកបានទេ។",
+    "retry": "ព្យាយាមម្តងទៀត"
+  },
   "TenantNotFound": {
     "title": "អ្នកជួលនេះមិនមានទេ។",
     "body": "ដែនរងដែលអ្នកកំពុងព្យាយាមទៅដល់មិនត្រូវគ្នានឹងទីផ្សារសកម្មណាមួយនៅលើ EarnLumens ទេ។",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "ចូលទៅកាន់គេហទំព័រ earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens ប្រើប្រព័ន្ធ 3-strike ដែលបំផុសគំនិតដោយវេទិកាវីដេអូធំបំផុត។ រាល់ការបំពាននានាត្រូវបានពិនិត្យដោយអ្នកសម្របសម្រួលមនុស្ស មុនពេលការព្រមានត្រូវបានកត់ត្រា។",
@@ -129,6 +222,10 @@
     "includeMulti": "រួមបញ្ចូលមាតិកាដែលគ្មានភាសា",
     "includeMultiHint": "ខ្លឹមសារ​ដែល​មិន​មាន​ភាសា​លេច​ធ្លោ៖ តន្ត្រី​ឧបករណ៍ រូបភាព/សិល្បៈ​អរូបី ឬ​សម្ភារៈ​ដែល​លាយ​ភាសា​ជា​ច្រើន​ប្រហែល​គ្នា។ បានណែនាំ។",
     "warnEmpty": "ដោយ​គ្មាន​ភាសា​ដែល​បាន​ជ្រើសរើស ហើយ​មាតិកា​គ្មាន​ភាសា​បាន​បិទ​ព័ត៌មាន​របស់​អ្នក​នឹង​ទទេ។ ជ្រើសរើសយ៉ាងហោចណាស់មួយភាសា ឬបើកមាតិកាដែលគ្មានភាសា។",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} ភាសា",
     "gridChipTooltip": "ក្រឡាចត្រង្គនេះត្រូវបានត្រងដោយភាសាមាតិកា។ ចុចដើម្បីផ្លាស់ប្តូរ។",
     "emptyByLanguageTitle": "មិនមានខ្លឹមសារជាភាសារបស់អ្នកទេ។",
@@ -148,6 +245,8 @@
     "themes": "ស្បែក",
     "close": "បិទ",
     "cancel": "បោះបង់",
+    "copy": "ចម្លង",
+    "copied": "បានចម្លង",
     "pleaseWait": "សូមរង់ចាំ",
     "operationFailedPleaseTryAgain": "ប្រតិបត្តិការបានបរាជ័យ។ សូមព្យាយាមម្តងទៀត",
     "save": "រក្សាទុក",
@@ -229,6 +328,8 @@
     "titleAZ": "ចំណងជើង A-Z",
     "noItemsMatchFilters": "គ្មានធាតុដែលត្រូវនឹងតម្រងរបស់អ្នកទេ។",
     "collectionEmpty": "ការប្រមូលនេះគឺទទេ",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "ជម្រះតម្រង",
     "aboutThisCollection": "អំពីការប្រមូលនេះ។",
     "total": "សរុប",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "បានដកចេញពីចំណូលចិត្ត",
     "linkCopied": "តំណត្រូវបានចម្លងទៅក្ដារតម្បៀតខ្ទាស់",
     "tooManyRequests": "សំណើច្រើនពេក។ សូមរង់ចាំមួយភ្លែត ហើយព្យាយាមម្តងទៀត។",
-    "copy": "ចម្លង",
-    "copied": "បានចម្លង",
     "installBannerTitle": "ដំឡើង {name}",
     "installBannerSubtitle": "ចូលដោយប៉ះម្តង",
-    "installBannerCta": "ដំឡើង"
+    "installBannerCta": "ដំឡើង",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "កម្មវិធីជ្រើសរើសប្រធានបទ",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "ច្បាប់សម្រាប់ការបោះពុម្ពផ្សាយខ្លឹមសារនៅក្នុងភតិកៈសំខាន់ និងករណីនាពេលអនាគត",
     "myFranchise": "Franchise របស់ខ្ញុំ",
     "myFranchiseHint": "បើក និងគ្រប់គ្រងមុខហាងផ្ទាល់ខ្លួនរបស់អ្នកនៅក្រោមទីផ្សារនេះ។",
+    "myResellerLinks": "អ្នកលក់បន្ត",
+    "myResellerLinksHint": "គ្រប់គ្រងមាតិកាដែលអ្នកកំពុងលក់បន្ត និងតំណកម្រៃជើងសាររបស់អ្នក",
     "badgeSection": "លិខិតសម្គាល់ពណ៌ខៀវ",
     "badgeActive": "លិខិតសម្គាល់ពណ៌ខៀវរបស់អ្នកសកម្ម",
     "badgeType": "ប្រភេទលិខិតសម្គាល់",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "គ្មានការផុតកំណត់",
     "badgeNone": "អ្នកមិនទាន់មានព័ត៌មានសម្ងាត់ពណ៌ខៀវសកម្មនៅឡើយទេ",
     "badgeNoneHint": "បើកដំណើរការព័ត៌មានសម្ងាត់ពណ៌ខៀវរបស់អ្នក ដើម្បីស្នើសុំការបង្កើតអ្នកជួល និងចូលប្រើឧបករណ៍កម្រិតខ្ពស់។",
-    "badgeGetAccess": "បើកដំណើរការព័ត៌មានសម្ងាត់ពណ៌ខៀវ",
-    "myResellerLinks": "អ្នកលក់បន្ត",
-    "myResellerLinksHint": "គ្រប់គ្រងមាតិកាដែលអ្នកកំពុងលក់បន្ត និងតំណកម្រៃជើងសាររបស់អ្នក"
+    "badgeGetAccess": "បើកដំណើរការព័ត៌មានសម្ងាត់ពណ៌ខៀវ"
   },
   "AppBar": {
     "home": "ផ្ទះ",
@@ -604,6 +705,17 @@
       "goToWallet": "ចូលទៅកាន់កាបូប",
       "addAnother": "បន្ថែមកាបូបមួយទៀត"
     },
+    "reseller": {
+      "title": "អ្នកលក់បន្ត",
+      "hint": "អនុញ្ញាតឱ្យអ្នកដទៃចែករំលែកមាតិការបស់អ្នក និងរកកម្រៃជើងសារលើការលក់នីមួយៗ ដែលយកចេញពីចំណែករបស់អ្នក។",
+      "commissionLabel": "កម្រៃជើងសារអ្នកលក់បន្ត",
+      "commissionHint": "ចន្លោះ 5% ដល់ 20% នៃតម្លៃសរុប។ លំនាំដើម 10%។"
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "ផ្ទុកឡើង",
       "uploading": "កំពុងបង្ហោះ...",
@@ -657,12 +769,6 @@
       "title": "បង្ហោះ​ចប់!",
       "draftMessage": "{type} របស់អ្នកត្រូវបានរក្សាទុកជាសេចក្តីព្រាង។ អ្នកអាចកែសម្រួល ឬបញ្ជូនវាគ្រប់ពេលពី Creator Studio។",
       "reviewMessage": "{type} របស់អ្នកត្រូវបានដាក់ជូនដើម្បីពិនិត្យ។ អ្នកនឹងត្រូវបានជូនដំណឹងនៅពេលដែលវាត្រូវបានអនុម័ត។"
-    },
-    "reseller": {
-      "title": "អ្នកលក់បន្ត",
-      "hint": "អនុញ្ញាតឱ្យអ្នកដទៃចែករំលែកមាតិការបស់អ្នក និងរកកម្រៃជើងសារលើការលក់នីមួយៗ ដែលយកចេញពីចំណែករបស់អ្នក។",
-      "commissionLabel": "កម្រៃជើងសារអ្នកលក់បន្ត",
-      "commissionHint": "ចន្លោះ 5% ដល់ 20% នៃតម្លៃសរុប។ លំនាំដើម 10%។"
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "ព្យាយាមម្តងទៀត",
     "walletNotActivated": "កាបូបរបស់អ្នកមិនទាន់ដំណើរការនៅលើបណ្តាញ Stellar ទេ។ ផ្ញើយ៉ាងហោចណាស់ 1 XLM ដើម្បីដំណើរការវាមុនពេលធ្វើការទិញ។",
     "contentWalletInactive": "មាតិកានេះមិនអាចទិញបានទេឥឡូវនេះ៖ កាបូបទូទាត់មួយរបស់វាលែងសកម្មនៅលើបណ្តាញ Stellar ទៀតហើយ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "ចូលទៅកាន់កាបូប",
     "paymentInProgress": "ការបង់ប្រាក់ពីមុនរបស់អ្នកនៅតែត្រូវបានបញ្ជាក់នៅលើបណ្តាញ Stellar។ សូមរង់ចាំពីរបីនាទី ហើយព្យាយាមម្តងទៀត។",
     "walletAccountMismatch": "កាបូបបានចុះហត្ថលេខាជាមួយគណនីផ្សេងពីគណនីដែលបានជ្រើសរើស។ ប្តូរទៅគណនីដែលបានជ្រើសរើសនៅក្នុងកាបូបរបស់អ្នក ហើយព្យាយាមម្តងទៀត។",
     "walletReconnectRequired": "វគ្គកាបូបរបស់អ្នកបានផុតកំណត់ ឬមិនមាន។ សូមភ្ជាប់កាបូបរបស់អ្នកឡើងវិញ ហើយព្យាយាមម្តងទៀត។",
     "franchiseSelfPurchase": "ម្ចាស់ Franchise មិនអាចទិញតាមរយៈ Franchise ផ្ទាល់របស់ពួកគេបានទេ។ សូមទិញពីហាងធំជំនួសវិញ។",
     "confirmingPayment": "ការបញ្ជាក់ការទូទាត់របស់អ្នកនៅលើបណ្តាញ Stellar… ជាធម្មតា វាចំណាយពេលពីរបីវិនាទី។",
-    "paymentConfirmTimeout": "យើងមិនទាន់អាចបញ្ជាក់ការបង់ប្រាក់របស់អ្នកនៅឡើយទេ។ ប្រសិនបើវាបានឆ្លងកាត់ ខ្លឹមសាររបស់អ្នកនឹងដោះសោដោយស្វ័យប្រវត្តិក្នុងរយៈពេលពីរបីនាទី។"
+    "paymentConfirmTimeout": "យើងមិនទាន់អាចបញ្ជាក់ការបង់ប្រាក់របស់អ្នកនៅឡើយទេ។ ប្រសិនបើវាបានឆ្លងកាត់ ខ្លឹមសាររបស់អ្នកនឹងដោះសោដោយស្វ័យប្រវត្តិក្នុងរយៈពេលពីរបីនាទី។",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "មិនទាន់មានចំណូលចិត្តនៅឡើយទេ",
@@ -830,16 +940,20 @@
       "delete": "លុប",
       "restoreDeleted": "ស្តារ",
       "submitReview": "ដាក់ស្នើសម្រាប់ការពិនិត្យឡើងវិញ",
+      "resellerSettings": "ការកំណត់អ្នកលក់បន្ត",
       "publish": "បោះពុម្ពផ្សាយ",
       "publishSubtitle": "ធ្វើឱ្យវាអាចមើលឃើញនៅលើកម្រងព័ត៌មានរបស់អ្នក។",
       "transcodingDisabled": "អាចប្រើបាននៅពេលការបំប្លែងកូដបញ្ចប់",
       "transcodingError": "មិន​អាច​កែ​សម្រួល ឬ​បោះផ្សាយ​ខណៈ​ពេល​ដែល​វីដេអូ​កំពុង​បំប្លែង​កូដ។ សូមព្យាយាមម្តងទៀតនៅពេលវាបញ្ចប់។",
       "viewFeedback": "មើលហេតុផលបដិសេធ",
       "publishSuccess": "ធាតុត្រូវបានបោះពុម្ពដោយជោគជ័យ",
-      "publishError": "បរាជ័យក្នុងការបោះផ្សាយធាតុ។ សូមព្យាយាមម្តងទៀត។",
-      "resellerSettings": "ការកំណត់អ្នកលក់បន្ត"
+      "publishError": "បរាជ័យក្នុងការបោះផ្សាយធាតុ។ សូមព្យាយាមម្តងទៀត។"
     },
     "approvedHint": "បាន​អនុម័ត · រួចរាល់​ក្នុង​ការ​បោះផ្សាយ (មិន​ទាន់​ឃើញ​នៅ​ឡើយ​ទេ)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "កែសម្រួលធាតុ",
     "editSuccess": "បានធ្វើបច្ចុប្បន្នភាពធាតុដោយជោគជ័យ",
     "editError": "បរាជ័យក្នុងការធ្វើបច្ចុប្បន្នភាពធាតុ។ សូមព្យាយាមម្តងទៀត។",
@@ -1056,6 +1170,64 @@
       "views": "បានមើលច្រើនបំផុត"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "ផ្ញើព័ត៌មានជំនួយ",
     "heading": "គាំទ្រអ្នកបង្កើត",
@@ -1074,57 +1246,15 @@
     "done": "រួចរាល់",
     "processing": "កំពុងផ្ញើព័ត៌មានជំនួយរបស់អ្នក..."
   },
-  "Reseller": {
-    "title": "រកប្រាក់ Lumens",
-    "cta": "រកប្រាក់ LUMENS",
-    "intro": "ចែករំលែកមាតិកានេះជាមួយទស្សនិកជនរបស់អ្នក ហើយរកកម្រៃជើងសាររាល់ពេលដែលនរណាម្នាក់ទិញតាមរយៈតំណរបស់អ្នក។",
-    "yourCommission": "កម្រៃជើងសាររបស់អ្នក",
-    "commissionOrientative": "អត្រានេះគ្រាន់តែជាការណែនាំប៉ុណ្ណោះ។ កម្រៃជើងសារពិតប្រាកដរបស់អ្នកត្រូវបានគណនានៅពេលលក់នីមួយៗ។ តម្លៃបច្ចុប្បន្នត្រូវបានបង្ហាញជានិច្ចនៅ គណនី → អ្នកលក់បន្ត។",
-    "payoutWallet": "កាបូបទូទាត់",
-    "walletHint": "កាបូប Stellar ដែលកម្រៃជើងសាររបស់អ្នកនឹងត្រូវផ្ញើទៅ។ វាត្រូវតែជាគណនីសកម្ម។",
-    "walletLabel": "សោសាធារណៈ Stellar",
-    "connectWallet": "ភ្ជាប់កាបូប",
-    "walletVerified": "កាបូបបានផ្ទៀងផ្ទាត់ — សកម្មនៅលើបណ្តាញ Stellar។",
-    "walletNotActivated": "កាបូបនេះមិនទាន់សកម្មនៅលើបណ្តាញ Stellar នៅឡើយទេ។ សូមផ្ញើយ៉ាងតិច 1 XLM ទៅអាសយដ្ឋាននេះដើម្បីធ្វើឱ្យវាសកម្ម បន្ទាប់មកព្យាយាមម្តងទៀត។",
-    "generateLink": "បង្កើតតំណ",
-    "linkReady": "តំណអ្នកលក់បន្តរបស់អ្នករួចរាល់ហើយ។ ចែករំលែកវានៅកន្លែងណាក៏បាន។",
-    "manageHint": "អ្នកអាចរកមើល និងគ្រប់គ្រងតំណអ្នកលក់បន្តទាំងអស់របស់អ្នកនៅពេលណាក៏បាននៅ គណនី → អ្នកលក់បន្ត។",
-    "ownContent": "អ្នកមិនអាចបង្កើតតំណអ្នកលក់បន្តសម្រាប់មាតិការបស់អ្នកផ្ទាល់បានទេ។",
-    "disabledForContent": "អ្នកបង្កើតបានបិទការលក់បន្តសម្រាប់មាតិកានេះ ដូច្នេះមិនអាចបង្កើតតំណឥឡូវនេះបានទេ។",
-    "errors": {
-      "loadFailed": "មិនអាចផ្ទុកព័ត៌មានលម្អិតរបស់អ្នកលក់បន្តបានទេ។ សូមព្យាយាមម្តងទៀត។",
-      "connectFailed": "មិនអាចភ្ជាប់កាបូបរបស់អ្នកបានទេ។ សូមព្យាយាមម្តងទៀត។",
-      "copyFailed": "មិនអាចចម្លងតំណបានទេ។ សូមចម្លងវាដោយដៃ។",
-      "generic": "មានអ្វីមួយខុសប្រក្រតី។ សូមព្យាយាមម្តងទៀត។",
-      "verifyFailed": "មិនអាចផ្ទៀងផ្ទាត់កាបូបនៅលើបណ្តាញ Stellar បានទេ។ សូមព្យាយាមម្តងទៀត។",
-      "wallet_format": "បញ្ចូលសោសាធារណៈ Stellar ត្រឹមត្រូវ (ចាប់ផ្តើមដោយ G)។",
-      "wallet_not_activated": "កាបូបនេះមិនទាន់សកម្មនៅលើបណ្តាញ Stellar នៅឡើយទេ។ សូមផ្ញើយ៉ាងតិច 1 XLM ទៅអាសយដ្ឋាននេះដើម្បីធ្វើឱ្យវាសកម្ម។",
-      "entry_not_found": "មាតិកានេះលែងមានទៀតហើយ។",
-      "entry_not_resellable": "មាតិកានេះមិនអាចលក់បន្តបានទេ។",
-      "own_content": "អ្នកមិនអាចបង្កើតតំណអ្នកលក់បន្តសម្រាប់មាតិការបស់អ្នកផ្ទាល់បានទេ។",
-      "not_found": "រកមិនឃើញតំណអ្នកលក់បន្តទេ។",
-      "forbidden": "សូមចូលដើម្បីបន្ត។"
-    }
-  },
-  "ResellerLinks": {
-    "title": "តំណអ្នកលក់បន្តរបស់ខ្ញុំ",
-    "subtitle": "មាតិកាដែលអ្នកកំពុងលក់បន្ត។ ចែករំលែកតំណទាំងនេះដើម្បីរកកម្រៃជើងសារលើការលក់នីមួយៗ។",
-    "empty": "អ្នកមិនទាន់មានតំណអ្នកលក់បន្តណាមួយនៅឡើយទេ។",
-    "emptyHint": "បើកមាតិកាដែលបង់ប្រាក់ណាមួយ ហើយចុច “រកប្រាក់ LUMENS” ដើម្បីបង្កើតតំណដំបូងរបស់អ្នក។",
-    "loginRequired": "សូមចូលដើម្បីមើលតំណអ្នកលក់បន្តរបស់អ្នក។",
-    "commission": "កម្រៃជើងសារ",
-    "payoutWallet": "កាបូបទូទាត់",
-    "changeWallet": "ប្តូរកាបូប",
-    "useConnected": "ប្រើកាបូបដែលបានភ្ជាប់",
-    "saveWallet": "រក្សាទុក",
-    "cancel": "បោះបង់",
-    "copyLink": "ចម្លងតំណ",
-    "linkCopied": "បានចម្លងតំណ",
-    "walletUpdated": "បានធ្វើបច្ចុប្បន្នភាពកាបូបទូទាត់",
-    "resaleDisabled": "ការលក់បន្តត្រូវបានបិទ",
-    "resaleDisabledHint": "អ្នកបង្កើតបានបិទការលក់បន្តសម្រាប់មាតិកានេះ។ តំណនៅតែបើកមាតិកា ប៉ុន្តែការលក់ថ្មីនឹងមិនរកកម្រៃជើងសារទេ។",
-    "openContent": "បើកមាតិកា",
-    "loadError": "មិនអាចផ្ទុកតំណអ្នកលក់បន្តរបស់អ្នកបានទេ។",
-    "retry": "ព្យាយាមម្តងទៀត"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

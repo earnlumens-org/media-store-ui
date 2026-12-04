@@ -25,8 +25,13 @@
     "fieldAccent": "Akcenta koloro (nedeviga)",
     "acceptTerms": "Mi akceptas la franĉizajn kondiĉojn, inkluzive la komisionon montritan supre.",
     "createCta": "Krei mian franĉizon",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Via franĉizo estas aktiva!",
     "savedOk": "Markigo ĝisdatigita",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Konservi ŝanĝojn",
     "brandingTitle": "Markigo de la vendejo",
     "previewTitle": "Antaŭrigardo",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "This marketplace doesn't offer franchises.",
       "franchises_paused": "New franchise sign-ups are paused right now.",
       "user_banned": "Vi ne povas krei franĉizon en ĉi tiu vendoplaco.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Elektu adreson de vendejo.",
       "slug_format": "Uzu 3–30 minusklajn literojn, ciferojn aŭ dividstrekojn.",
       "slug_taken": "Tiu vendeja adreso jam estas okupita.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Ĉi tiu monujo ankoraŭ ne estas aktiva en la reto Stellar. Sendu almenaŭ 1 XLM al ĉi tiu adreso por aktivigi ĝin."
     }
   },
+  "Reseller": {
+    "title": "Gajnu Lumens",
+    "cta": "GAJNU LUMENS",
+    "intro": "Kunhavigu ĉi tiun enhavon kun via publiko kaj gajnu komision ĉiufoje kiam iu aĉetas per via ligilo.",
+    "yourCommission": "Via komisio",
+    "commissionOrientative": "Ĉi tiu tarifo estas orientiga. Via reala komisio estas kalkulata en la momento de ĉiu vendo. La nuna valoro ĉiam montriĝas en Konto → Revendantoj.",
+    "payoutWallet": "Pagmonujo",
+    "walletHint": "La Stellar-monujo al kiu via komisio estos sendita. Ĝi devas esti aktiva konto.",
+    "walletLabel": "Stellar publika ŝlosilo",
+    "connectWallet": "Konekti monujon",
+    "walletVerified": "Monujo kontrolita — aktiva en la Stellar-reto.",
+    "walletNotActivated": "Ĉi tiu monujo ankoraŭ ne estas aktiva en la Stellar-reto. Sendu almenaŭ 1 XLM al ĉi tiu adreso por aktivigi ĝin, poste reprovu.",
+    "generateLink": "Generi ligilon",
+    "linkReady": "Via revenda ligilo pretas. Kunhavigu ĝin ie ajn.",
+    "manageHint": "Vi povas trovi kaj administri ĉiujn viajn revendajn ligilojn iam ajn en Konto → Revendantoj.",
+    "ownContent": "Vi ne povas krei revendan ligilon por via propra enhavo.",
+    "disabledForContent": "La kreinto malŝaltis revendon por ĉi tiu enhavo, do ligilo ne povas esti generita nun.",
+    "errors": {
+      "loadFailed": "Ne eblis ŝargi la revendantajn detalojn. Bonvolu reprovi.",
+      "connectFailed": "Ne eblis konekti vian monujon. Bonvolu reprovi.",
+      "copyFailed": "Ne eblis kopii la ligilon. Kopiu ĝin permane.",
+      "generic": "Io misfunkciis. Bonvolu reprovi.",
+      "verifyFailed": "Ne eblis kontroli la monujon en la Stellar-reto. Bonvolu reprovi.",
+      "wallet_format": "Enigu validan Stellar publikan ŝlosilon (komenciĝas per G).",
+      "wallet_not_activated": "Ĉi tiu monujo ankoraŭ ne estas aktiva en la Stellar-reto. Sendu almenaŭ 1 XLM al ĉi tiu adreso por aktivigi ĝin.",
+      "entry_not_found": "Ĉi tiu enhavo ne plu ekzistas.",
+      "entry_not_resellable": "Ĉi tiu enhavo ne povas esti revendita.",
+      "own_content": "Vi ne povas krei revendan ligilon por via propra enhavo.",
+      "not_found": "Revenda ligilo ne trovita.",
+      "forbidden": "Bonvolu ensaluti por daŭrigi."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Miaj revendaj ligiloj",
+    "subtitle": "Enhavo kiun vi revendas. Kunhavigu ĉi tiujn ligilojn por gajni komision ĉe ĉiu vendo.",
+    "empty": "Vi ankoraŭ ne havas revendajn ligilojn.",
+    "emptyHint": "Malfermu ajnan pagitan enhavon kaj tuŝu „GAJNU LUMENS“ por krei vian unuan ligilon.",
+    "loginRequired": "Ensalutu por vidi viajn revendajn ligilojn.",
+    "commission": "Komisio",
+    "payoutWallet": "Pagmonujo",
+    "changeWallet": "Ŝanĝi monujon",
+    "useConnected": "Uzi konektitan monujon",
+    "saveWallet": "Konservi",
+    "cancel": "Nuligi",
+    "copyLink": "Kopii ligilon",
+    "linkCopied": "Ligilo kopiita",
+    "walletUpdated": "Pagmonujo ĝisdatigita",
+    "resaleDisabled": "Revendo malŝaltita",
+    "resaleDisabledHint": "La kreinto malŝaltis revendon por ĉi tiu enhavo. La ligilo ankoraŭ malfermas la enhavon, sed novaj vendoj ne gajnos komision.",
+    "openContent": "Malfermi enhavon",
+    "loadError": "Ne eblis ŝargi viajn revendajn ligilojn.",
+    "retry": "Reprovi"
+  },
   "TenantNotFound": {
     "title": "Ĉi tiu tenant ne ekzistas",
     "body": "La subdomajno kiun vi provas atingi ne kongruas kun aktiva vendoplaco en EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Iri al earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens uzas 3-avertan sistemon inspiritan de la plej grandaj videoplatformoj. Ĉiu malobservo estas reviziata de homa moderiganto antaŭ ol averto estas registrita.",
@@ -129,6 +222,10 @@
     "includeMulti": "Inkluzivi senlingvan enhavon",
     "includeMultiHint": "Enhavo sen domina lingvo: instrumenta muziko, abstraktaj bildoj/arto, aŭ materialo kiu miksas plurajn lingvojn proksimume egale. Rekomendite.",
     "warnEmpty": "Sen elektitaj lingvoj kaj kun senlingva enhavo malŝaltita, via fluo estus malplena. Elektu almenaŭ unu lingvon aŭ ebligu senlingvan enhavon.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} lingvoj",
     "gridChipTooltip": "Ĉi tiu krado estas filtrita laŭ enhava lingvo. Alklaku por ŝanĝi.",
     "emptyByLanguageTitle": "Neniu enhavo en viaj lingvoj",
@@ -148,6 +245,8 @@
     "themes": "Etosoj",
     "close": "Fermi",
     "cancel": "Nuligi",
+    "copy": "Kopii",
+    "copied": "Kopiita",
     "pleaseWait": "Bonvolu atendi",
     "operationFailedPleaseTryAgain": "Operacio malsukcesis. Bonvolu reprovi",
     "save": "Konservi",
@@ -229,6 +328,8 @@
     "titleAZ": "Titolo A-Z",
     "noItemsMatchFilters": "Neniuj eroj kongruas kun viaj filtriloj",
     "collectionEmpty": "Ĉi tiu kolekto estas malplena",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Forigi filtrilojn",
     "aboutThisCollection": "Pri ĉi tiu kolekto",
     "total": "entute",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Forigita el preferataj",
     "linkCopied": "Ligilo kopiita al tondujo",
     "tooManyRequests": "Tro multaj petoj. Bonvolu atendi momenton kaj reprovi.",
-    "copy": "Kopii",
-    "copied": "Kopiita",
     "installBannerTitle": "Instalu {name}",
     "installBannerSubtitle": "Eniru per unu tuŝo",
-    "installBannerCta": "Instali"
+    "installBannerCta": "Instali",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Elektilo de etoso",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Reguloj por publikigi enhavon en la ĉefa tenant kaj estontaj instancoj",
     "myFranchise": "Mia franĉizo",
     "myFranchiseHint": "Malfermu kaj administru vian propran vendejon sub ĉi tiu vendoplaco",
+    "myResellerLinks": "Revendantoj",
+    "myResellerLinksHint": "Administru la enhavon kiun vi revendas kaj viajn komisiajn ligilojn",
     "badgeSection": "Blua akreditaĵo",
     "badgeActive": "Via blua akreditaĵo estas aktiva",
     "badgeType": "Tipo de akreditaĵo",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Sen eksvalidiĝo",
     "badgeNone": "Vi ankoraŭ ne havas aktivan bluan akreditaĵon",
     "badgeNoneHint": "Aktivigu vian bluan akreditaĵon por peti kreadon de tenant kaj aliri altnivelajn ilojn.",
-    "badgeGetAccess": "Aktivigi bluan akreditaĵon",
-    "myResellerLinks": "Revendantoj",
-    "myResellerLinksHint": "Administru la enhavon kiun vi revendas kaj viajn komisiajn ligilojn"
+    "badgeGetAccess": "Aktivigi bluan akreditaĵon"
   },
   "AppBar": {
     "home": "Hejmo",
@@ -604,6 +705,17 @@
       "goToWallet": "Iri al monujo",
       "addAnother": "Aldoni alian monujon"
     },
+    "reseller": {
+      "title": "Revendantoj",
+      "hint": "Permesu al aliaj kunhavigi vian enhavon kaj gajni komision ĉe ĉiu vendo, prenitan el via parto.",
+      "commissionLabel": "Revendanta komisio",
+      "commissionHint": "Inter 5% kaj 20% de la totala prezo. Defaŭlte 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Alŝuti",
       "uploading": "Alŝutante...",
@@ -657,12 +769,6 @@
       "title": "Alŝuto kompleta!",
       "draftMessage": "Via {type} estis konservita kiel malneto. Vi povas redakti aŭ sendi ĝin iam ajn el Creator Studio.",
       "reviewMessage": "Via {type} estis sendita por revizio. Vi estos sciigita kiam ĝi estos aprobita."
-    },
-    "reseller": {
-      "title": "Revendantoj",
-      "hint": "Permesu al aliaj kunhavigi vian enhavon kaj gajni komision ĉe ĉiu vendo, prenitan el via parto.",
-      "commissionLabel": "Revendanta komisio",
-      "commissionHint": "Inter 5% kaj 20% de la totala prezo. Defaŭlte 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Reprovi",
     "walletNotActivated": "Via monujo ankoraŭ ne estas aktiva en la reto Stellar. Sendu almenaŭ 1 XLM por aktivigi ĝin antaŭ aĉeto.",
     "contentWalletInactive": "Ĉi tiu enhavo ne povas esti aĉetita nun: unu el ĝiaj pagaj monujoj ne plu estas aktiva en la reto Stellar. Bonvolu reprovi poste.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Iri al monujo",
     "paymentInProgress": "Via antaŭa pago ankoraŭ estas konfirmata en la reto Stellar. Bonvolu atendi kelkajn minutojn kaj reprovi.",
     "walletAccountMismatch": "La monujo subskribis per alia konto ol la elektita. Ŝanĝu al la elektita konto en via monujo kaj reprovu.",
     "walletReconnectRequired": "Via monuja sesio eksvalidiĝis aŭ ne disponeblas. Bonvolu rekonekti vian monujon kaj reprovi.",
     "franchiseSelfPurchase": "Franĉizposedantoj ne povas aĉeti per sia propra franĉizo. Bonvolu aĉeti anstataŭe el la ĉefa vendejo.",
     "confirmingPayment": "Konfirmante vian pagon en la reto Stellar… Tio kutime daŭras kelkajn sekundojn.",
-    "paymentConfirmTimeout": "Ni ankoraŭ ne povis konfirmi vian pagon. Se ĝi sukcesis, via enhavo malŝlosiĝos aŭtomate post kelkaj minutoj."
+    "paymentConfirmTimeout": "Ni ankoraŭ ne povis konfirmi vian pagon. Se ĝi sukcesis, via enhavo malŝlosiĝos aŭtomate post kelkaj minutoj.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Ankoraŭ neniuj preferataj",
@@ -830,16 +940,20 @@
       "delete": "Forigi",
       "restoreDeleted": "Restarigi",
       "submitReview": "Sendi por revizio",
+      "resellerSettings": "Agordoj de revendantoj",
       "publish": "Publikigi",
       "publishSubtitle": "Igi ĝin videbla en via profilo",
       "transcodingDisabled": "Disponebla kiam transkodado finiĝos",
       "transcodingError": "Ne eblas redakti aŭ publikigi dum la video estas transkodata. Bonvolu reprovi kiam ĝi finiĝos.",
       "viewFeedback": "Vidi kialon de malakcepto",
       "publishSuccess": "Eniro sukcese publikigita",
-      "publishError": "Malsukcesis publikigi eniron. Bonvolu reprovi.",
-      "resellerSettings": "Agordoj de revendantoj"
+      "publishError": "Malsukcesis publikigi eniron. Bonvolu reprovi."
     },
     "approvedHint": "Aprobita · preta por publikigo (ankoraŭ ne videbla)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Redakti eniron",
     "editSuccess": "Eniro sukcese ĝisdatigita",
     "editError": "Malsukcesis ĝisdatigi eniron. Bonvolu reprovi.",
@@ -1056,6 +1170,64 @@
       "views": "Plej viditaj"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Sendi donacon",
     "heading": "Subteni la kreinton",
@@ -1074,57 +1246,15 @@
     "done": "Farite",
     "processing": "Sendante vian donacon…"
   },
-  "Reseller": {
-    "title": "Gajnu Lumens",
-    "cta": "GAJNU LUMENS",
-    "intro": "Kunhavigu ĉi tiun enhavon kun via publiko kaj gajnu komision ĉiufoje kiam iu aĉetas per via ligilo.",
-    "yourCommission": "Via komisio",
-    "commissionOrientative": "Ĉi tiu tarifo estas orientiga. Via reala komisio estas kalkulata en la momento de ĉiu vendo. La nuna valoro ĉiam montriĝas en Konto → Revendantoj.",
-    "payoutWallet": "Pagmonujo",
-    "walletHint": "La Stellar-monujo al kiu via komisio estos sendita. Ĝi devas esti aktiva konto.",
-    "walletLabel": "Stellar publika ŝlosilo",
-    "connectWallet": "Konekti monujon",
-    "walletVerified": "Monujo kontrolita — aktiva en la Stellar-reto.",
-    "walletNotActivated": "Ĉi tiu monujo ankoraŭ ne estas aktiva en la Stellar-reto. Sendu almenaŭ 1 XLM al ĉi tiu adreso por aktivigi ĝin, poste reprovu.",
-    "generateLink": "Generi ligilon",
-    "linkReady": "Via revenda ligilo pretas. Kunhavigu ĝin ie ajn.",
-    "manageHint": "Vi povas trovi kaj administri ĉiujn viajn revendajn ligilojn iam ajn en Konto → Revendantoj.",
-    "ownContent": "Vi ne povas krei revendan ligilon por via propra enhavo.",
-    "disabledForContent": "La kreinto malŝaltis revendon por ĉi tiu enhavo, do ligilo ne povas esti generita nun.",
-    "errors": {
-      "loadFailed": "Ne eblis ŝargi la revendantajn detalojn. Bonvolu reprovi.",
-      "connectFailed": "Ne eblis konekti vian monujon. Bonvolu reprovi.",
-      "copyFailed": "Ne eblis kopii la ligilon. Kopiu ĝin permane.",
-      "generic": "Io misfunkciis. Bonvolu reprovi.",
-      "verifyFailed": "Ne eblis kontroli la monujon en la Stellar-reto. Bonvolu reprovi.",
-      "wallet_format": "Enigu validan Stellar publikan ŝlosilon (komenciĝas per G).",
-      "wallet_not_activated": "Ĉi tiu monujo ankoraŭ ne estas aktiva en la Stellar-reto. Sendu almenaŭ 1 XLM al ĉi tiu adreso por aktivigi ĝin.",
-      "entry_not_found": "Ĉi tiu enhavo ne plu ekzistas.",
-      "entry_not_resellable": "Ĉi tiu enhavo ne povas esti revendita.",
-      "own_content": "Vi ne povas krei revendan ligilon por via propra enhavo.",
-      "not_found": "Revenda ligilo ne trovita.",
-      "forbidden": "Bonvolu ensaluti por daŭrigi."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Miaj revendaj ligiloj",
-    "subtitle": "Enhavo kiun vi revendas. Kunhavigu ĉi tiujn ligilojn por gajni komision ĉe ĉiu vendo.",
-    "empty": "Vi ankoraŭ ne havas revendajn ligilojn.",
-    "emptyHint": "Malfermu ajnan pagitan enhavon kaj tuŝu „GAJNU LUMENS“ por krei vian unuan ligilon.",
-    "loginRequired": "Ensalutu por vidi viajn revendajn ligilojn.",
-    "commission": "Komisio",
-    "payoutWallet": "Pagmonujo",
-    "changeWallet": "Ŝanĝi monujon",
-    "useConnected": "Uzi konektitan monujon",
-    "saveWallet": "Konservi",
-    "cancel": "Nuligi",
-    "copyLink": "Kopii ligilon",
-    "linkCopied": "Ligilo kopiita",
-    "walletUpdated": "Pagmonujo ĝisdatigita",
-    "resaleDisabled": "Revendo malŝaltita",
-    "resaleDisabledHint": "La kreinto malŝaltis revendon por ĉi tiu enhavo. La ligilo ankoraŭ malfermas la enhavon, sed novaj vendoj ne gajnos komision.",
-    "openContent": "Malfermi enhavon",
-    "loadError": "Ne eblis ŝargi viajn revendajn ligilojn.",
-    "retry": "Reprovi"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

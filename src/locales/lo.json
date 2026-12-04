@@ -25,8 +25,13 @@
     "fieldAccent": "ສີທີ່ເນັ້ນສຽງ (ເລືອກໄດ້)",
     "acceptTerms": "ຂ້ອຍຍອມຮັບເງື່ອນໄຂຂອງ franchise, ລວມທັງຄະນະກໍາມະການທີ່ສະແດງຂ້າງເທິງ.",
     "createCta": "ສ້າງ franchise ຂອງຂ້ອຍ",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "ແຟຣນໄຊສ໌ຂອງເຈົ້າສົດແລ້ວ!",
     "savedOk": "ອັບເດດຍີ່ຫໍ້ແລ້ວ",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "ບັນທຶກການປ່ຽນແປງ",
     "brandingTitle": "ຍີ່ຫໍ້ໜ້າຮ້ານ",
     "previewTitle": "ເບິ່ງຕົວຢ່າງ",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "ຕະຫຼາດນີ້ບໍ່ໄດ້ສະເຫນີໃຫ້ franchises.",
       "franchises_paused": "ການລົງທະບຽນ franchise ໃຫມ່ຖືກຢຸດຊົ່ວຄາວໃນຕອນນີ້.",
       "user_banned": "ທ່ານບໍ່ສາມາດສ້າງ franchise ໃນຕະຫຼາດນີ້ໄດ້.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "ເລືອກທີ່ຢູ່ໜ້າຮ້ານ.",
       "slug_format": "ໃຊ້ຕົວພິມນ້ອຍ, ຕົວເລກ ຫຼືຕົວພິມໃຫຍ່ 3–30 ຕົວ.",
       "slug_taken": "ທີ່ຢູ່ໜ້າຮ້ານນັ້ນຖືກເອົາໄປແລ້ວ.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "ກະເປົ໋າເງິນນີ້ຍັງບໍ່ທັນມີການເຄື່ອນໄຫວຢູ່ໃນເຄືອຂ່າຍ Stellar. ສົ່ງຢ່າງໜ້ອຍ 1 XLM ໄປຫາທີ່ຢູ່ນີ້ເພື່ອເປີດໃຊ້ມັນ."
     }
   },
+  "Reseller": {
+    "title": "ຫາເງິນ Lumens",
+    "cta": "ຫາເງິນ LUMENS",
+    "intro": "ແບ່ງປັນເນື້ອຫານີ້ກັບຜູ້ຊົມຂອງທ່ານ ແລະ ຫາຄ່ານາຍໜ້າທຸກຄັ້ງທີ່ມີຄົນຊື້ຜ່ານລິ້ງຂອງທ່ານ.",
+    "yourCommission": "ຄ່ານາຍໜ້າຂອງທ່ານ",
+    "commissionOrientative": "ອັດຕານີ້ເປັນພຽງແນວທາງ. ຄ່ານາຍໜ້າຕົວຈິງຂອງທ່ານຖືກຄິດໄລ່ໃນເວລາຂາຍແຕ່ລະຄັ້ງ. ຄ່າປັດຈຸບັນຈະສະແດງຢູ່ໃນ ບັນຊີ → ຜູ້ຂາຍຕໍ່ ສະເໝີ.",
+    "payoutWallet": "ກະເປົາເງິນຈ່າຍ",
+    "walletHint": "ກະເປົາເງິນ Stellar ທີ່ຄ່ານາຍໜ້າຂອງທ່ານຈະຖືກສົ່ງໄປ. ມັນຕ້ອງເປັນບັນຊີທີ່ໃຊ້ງານໄດ້.",
+    "walletLabel": "ກະແຈສາທາລະນະ Stellar",
+    "connectWallet": "ເຊື່ອມຕໍ່ກະເປົາເງິນ",
+    "walletVerified": "ກະເປົາເງິນຢືນຢັນແລ້ວ — ໃຊ້ງານໄດ້ໃນເຄືອຂ່າຍ Stellar.",
+    "walletNotActivated": "ກະເປົາເງິນນີ້ຍັງບໍ່ໄດ້ໃຊ້ງານໃນເຄືອຂ່າຍ Stellar ເທື່ອ. ສົ່ງຢ່າງໜ້ອຍ 1 XLM ໄປທີ່ຢູ່ນີ້ເພື່ອເປີດໃຊ້ງານມັນ, ຈາກນັ້ນລອງໃໝ່.",
+    "generateLink": "ສ້າງລິ້ງ",
+    "linkReady": "ລິ້ງຜູ້ຂາຍຕໍ່ຂອງທ່ານພ້ອມແລ້ວ. ແບ່ງປັນມັນຢູ່ບ່ອນໃດກໍໄດ້.",
+    "manageHint": "ທ່ານສາມາດຊອກຫາ ແລະ ຈັດການລິ້ງຜູ້ຂາຍຕໍ່ທັງໝົດຂອງທ່ານໄດ້ທຸກເວລາທີ່ ບັນຊີ → ຜູ້ຂາຍຕໍ່.",
+    "ownContent": "ທ່ານບໍ່ສາມາດສ້າງລິ້ງຜູ້ຂາຍຕໍ່ສຳລັບເນື້ອຫາຂອງທ່ານເອງໄດ້.",
+    "disabledForContent": "ຜູ້ສ້າງໄດ້ປິດການຂາຍຕໍ່ສຳລັບເນື້ອຫານີ້ ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດສ້າງລິ້ງໄດ້ໃນຕອນນີ້.",
+    "errors": {
+      "loadFailed": "ບໍ່ສາມາດໂຫຼດລາຍລະອຽດຜູ້ຂາຍຕໍ່ໄດ້. ກະລຸນາລອງໃໝ່.",
+      "connectFailed": "ບໍ່ສາມາດເຊື່ອມຕໍ່ກະເປົາເງິນຂອງທ່ານໄດ້. ກະລຸນາລອງໃໝ່.",
+      "copyFailed": "ບໍ່ສາມາດຄັດລອກລິ້ງໄດ້. ຄັດລອກມັນດ້ວຍຕົນເອງ.",
+      "generic": "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່.",
+      "verifyFailed": "ບໍ່ສາມາດຢືນຢັນກະເປົາເງິນໃນເຄືອຂ່າຍ Stellar ໄດ້. ກະລຸນາລອງໃໝ່.",
+      "wallet_format": "ໃສ່ກະແຈສາທາລະນະ Stellar ທີ່ຖືກຕ້ອງ (ເລີ່ມຕົ້ນດ້ວຍ G).",
+      "wallet_not_activated": "ກະເປົາເງິນນີ້ຍັງບໍ່ໄດ້ໃຊ້ງານໃນເຄືອຂ່າຍ Stellar ເທື່ອ. ສົ່ງຢ່າງໜ້ອຍ 1 XLM ໄປທີ່ຢູ່ນີ້ເພື່ອເປີດໃຊ້ງານມັນ.",
+      "entry_not_found": "ເນື້ອຫານີ້ບໍ່ມີອີກຕໍ່ໄປ.",
+      "entry_not_resellable": "ເນື້ອຫານີ້ບໍ່ສາມາດຂາຍຕໍ່ໄດ້.",
+      "own_content": "ທ່ານບໍ່ສາມາດສ້າງລິ້ງຜູ້ຂາຍຕໍ່ສຳລັບເນື້ອຫາຂອງທ່ານເອງໄດ້.",
+      "not_found": "ບໍ່ພົບລິ້ງຜູ້ຂາຍຕໍ່.",
+      "forbidden": "ກະລຸນາເຂົ້າສູ່ລະບົບເພື່ອສືບຕໍ່."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "ລິ້ງຜູ້ຂາຍຕໍ່ຂອງຂ້ອຍ",
+    "subtitle": "ເນື້ອຫາທີ່ທ່ານກຳລັງຂາຍຕໍ່. ແບ່ງປັນລິ້ງເຫຼົ່ານີ້ເພື່ອຫາຄ່ານາຍໜ້າໃນທຸກການຂາຍ.",
+    "empty": "ທ່ານຍັງບໍ່ມີລິ້ງຜູ້ຂາຍຕໍ່ເທື່ອ.",
+    "emptyHint": "ເປີດເນື້ອຫາທີ່ຈ່າຍເງິນໃດໆ ແລ້ວແຕະ “ຫາເງິນ LUMENS” ເພື່ອສ້າງລິ້ງທຳອິດຂອງທ່ານ.",
+    "loginRequired": "ເຂົ້າສູ່ລະບົບເພື່ອເບິ່ງລິ້ງຜູ້ຂາຍຕໍ່ຂອງທ່ານ.",
+    "commission": "ຄ່ານາຍໜ້າ",
+    "payoutWallet": "ກະເປົາເງິນຈ່າຍ",
+    "changeWallet": "ປ່ຽນກະເປົາເງິນ",
+    "useConnected": "ໃຊ້ກະເປົາເງິນທີ່ເຊື່ອມຕໍ່",
+    "saveWallet": "ບັນທຶກ",
+    "cancel": "ຍົກເລີກ",
+    "copyLink": "ຄັດລອກລິ້ງ",
+    "linkCopied": "ຄັດລອກລິ້ງແລ້ວ",
+    "walletUpdated": "ອັບເດດກະເປົາເງິນຈ່າຍແລ້ວ",
+    "resaleDisabled": "ການຂາຍຕໍ່ຖືກປິດ",
+    "resaleDisabledHint": "ຜູ້ສ້າງໄດ້ປິດການຂາຍຕໍ່ສຳລັບເນື້ອຫານີ້. ລິ້ງຍັງເປີດເນື້ອຫາຢູ່ ແຕ່ການຂາຍໃໝ່ຈະບໍ່ໄດ້ຮັບຄ່ານາຍໜ້າ.",
+    "openContent": "ເປີດເນື້ອຫາ",
+    "loadError": "ບໍ່ສາມາດໂຫຼດລິ້ງຜູ້ຂາຍຕໍ່ຂອງທ່ານໄດ້.",
+    "retry": "ລອງໃໝ່"
+  },
   "TenantNotFound": {
     "title": "ບໍ່ມີຜູ້ເຊົ່ານີ້",
     "body": "ໂດເມນຍ່ອຍທີ່ເຈົ້າພະຍາຍາມເຂົ້າຫານັ້ນບໍ່ກົງກັບຕະຫຼາດທີ່ມີການເຄື່ອນໄຫວຢູ່ໃນ EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "ໄປທີ່ earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens ໃຊ້ລະບົບ 3-strike ທີ່ໄດ້ຮັບແຮງບັນດານໃຈຈາກເວທີວິດີໂອທີ່ໃຫຍ່ທີ່ສຸດ. ທຸກໆການລະເມີດຈະຖືກກວດສອບໂດຍຜູ້ຄວບຄຸມຂອງມະນຸດກ່ອນທີ່ການປະທ້ວງຈະຖືກບັນທຶກ.",
@@ -129,6 +222,10 @@
     "includeMulti": "ຮວມເນື້ອຫາທີ່ບໍ່ມີພາສາ",
     "includeMultiHint": "ເນື້ອ​ໃນ​ທີ່​ບໍ່​ມີ​ພາ​ສາ​ທີ່​ເດັ່ນ​: ດົນ​ຕີ​ເຄື່ອງ​ມື​, ຮູບ​ພາບ / ສິນ​ລະ​ປະ​ທີ່​ບໍ່​ມີ​ຕົວ​ຕົນ​, ຫຼື​ເນື້ອ​ໃນ​ທີ່​ປະ​ສົມ​ພາ​ສາ​ຫຼາຍ​ຢ່າງ​ເທົ່າ​ທຽມ​ກັນ​. ແນະນຳ.",
     "warnEmpty": "ໂດຍທີ່ບໍ່ໄດ້ເລືອກພາສາ ແລະເນື້ອຫາທີ່ບໍ່ມີພາສາໄດ້ປິດການໃຊ້ງານຟີດຂອງເຈົ້າຈະຫວ່າງເປົ່າ. ເລືອກຢ່າງໜ້ອຍໜຶ່ງພາສາ ຫຼືເປີດໃຊ້ເນື້ອຫາທີ່ບໍ່ມີພາສາ.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} ພາສາ",
     "gridChipTooltip": "ຕາຂ່າຍນີ້ຖືກກັ່ນຕອງໂດຍພາສາເນື້ອຫາ. ຄລິກເພື່ອປ່ຽນ.",
     "emptyByLanguageTitle": "ບໍ່ມີເນື້ອຫາໃນພາສາຂອງທ່ານ",
@@ -148,6 +245,8 @@
     "themes": "ຫົວຂໍ້",
     "close": "ປິດ",
     "cancel": "ຍົກເລີກ",
+    "copy": "ຄັດລອກ",
+    "copied": "ຄັດລອກແລ້ວ",
     "pleaseWait": "ກະລຸນາລໍຖ້າ",
     "operationFailedPleaseTryAgain": "ການດໍາເນີນງານລົ້ມເຫລວ. ກະລຸນາລອງອີກຄັ້ງ",
     "save": "ບັນທຶກ",
@@ -229,6 +328,8 @@
     "titleAZ": "ຊື່ A-Z",
     "noItemsMatchFilters": "ບໍ່ມີລາຍການທີ່ກົງກັບຕົວກອງຂອງທ່ານ",
     "collectionEmpty": "ຄໍເລັກຊັນນີ້ຫວ່າງເປົ່າ",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "ລຶບລ້າງຕົວກອງ",
     "aboutThisCollection": "ກ່ຽວກັບການເກັບກໍານີ້",
     "total": "ທັງໝົດ",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "ລຶບອອກຈາກລາຍການທີ່ມັກແລ້ວ",
     "linkCopied": "ສຳເນົາລິ້ງໃສ່ຄລິບບອດແລ້ວ",
     "tooManyRequests": "ການຮ້ອງຂໍຫຼາຍເກີນໄປ. ກະລຸນາລໍຖ້າຈັກໜ່ອຍແລ້ວລອງໃໝ່.",
-    "copy": "ຄັດລອກ",
-    "copied": "ຄັດລອກແລ້ວ",
     "installBannerTitle": "ຕິດຕັ້ງ {name}",
     "installBannerSubtitle": "ເຂົ້າໄດ້ດ້ວຍການແຕະຄັ້ງດຽວ",
-    "installBannerCta": "ຕິດຕັ້ງ"
+    "installBannerCta": "ຕິດຕັ້ງ",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "ຕົວເລືອກຫົວຂໍ້",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "ກົດລະບຽບສໍາລັບການເຜີຍແຜ່ເນື້ອຫາໃນຜູ້ເຊົ່າຕົ້ນຕໍແລະຕົວຢ່າງໃນອະນາຄົດ",
     "myFranchise": "Franchise ຂອງຂ້ອຍ",
     "myFranchiseHint": "ເປີດແລະຈັດການຫນ້າຮ້ານຂອງທ່ານເອງພາຍໃຕ້ຕະຫຼາດນີ້",
+    "myResellerLinks": "ຜູ້ຂາຍຕໍ່",
+    "myResellerLinksHint": "ຈັດການເນື້ອຫາທີ່ທ່ານກຳລັງຂາຍຕໍ່ ແລະ ລິ້ງຄ່ານາຍໜ້າຂອງທ່ານ",
     "badgeSection": "ໃບຮັບຮອງສີຟ້າ",
     "badgeActive": "ຂໍ້ມູນປະຈຳຕົວສີຟ້າຂອງທ່ານເປີດໃຊ້ຢູ່",
     "badgeType": "ປະເພດຂໍ້ມູນປະຈໍາຕົວ",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "ບໍ່ມີໝົດອາຍຸ",
     "badgeNone": "ທ່ານຍັງບໍ່ມີຂໍ້ມູນປະຈໍາຕົວສີຟ້າທີ່ໃຊ້ໄດ້ເທື່ອ",
     "badgeNoneHint": "ເປີດໃຊ້ຂໍ້ມູນປະຈຳຕົວສີຟ້າຂອງທ່ານເພື່ອຮ້ອງຂໍການສ້າງຜູ້ເຊົ່າ ແລະເຂົ້າເຖິງເຄື່ອງມືຂັ້ນສູງ.",
-    "badgeGetAccess": "ເປີດໃຊ້ຂໍ້ມູນປະຈຳຕົວສີຟ້າ",
-    "myResellerLinks": "ຜູ້ຂາຍຕໍ່",
-    "myResellerLinksHint": "ຈັດການເນື້ອຫາທີ່ທ່ານກຳລັງຂາຍຕໍ່ ແລະ ລິ້ງຄ່ານາຍໜ້າຂອງທ່ານ"
+    "badgeGetAccess": "ເປີດໃຊ້ຂໍ້ມູນປະຈຳຕົວສີຟ້າ"
   },
   "AppBar": {
     "home": "ບ້ານ",
@@ -604,6 +705,17 @@
       "goToWallet": "ໄປທີ່ Wallet",
       "addAnother": "ເພີ່ມກະເປົາເງິນອື່ນ"
     },
+    "reseller": {
+      "title": "ຜູ້ຂາຍຕໍ່",
+      "hint": "ໃຫ້ຄົນອື່ນແບ່ງປັນເນື້ອຫາຂອງທ່ານ ແລະ ຫາຄ່ານາຍໜ້າໃນທຸກການຂາຍ ເຊິ່ງຫักจากส่วนแบ่งຂອງທ່ານ.",
+      "commissionLabel": "ຄ່ານາຍໜ້າຜູ້ຂາຍຕໍ່",
+      "commissionHint": "ລະຫວ່າງ 5% ຫາ 20% ຂອງລາຄາລວມ. ຄ່າເລີ່ມຕົ້ນ 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "ອັບໂຫຼດ",
       "uploading": "ກຳລັງອັບໂຫລດ...",
@@ -657,12 +769,6 @@
       "title": "ອັບໂຫຼດສຳເລັດ!",
       "draftMessage": "{type} ຂອງທ່ານໄດ້ຖືກບັນທຶກເປັນສະບັບຮ່າງແລ້ວ. ທ່ານສາມາດແກ້ໄຂ ຫຼືສົ່ງມັນໄດ້ທຸກເວລາຈາກ Creator Studio.",
       "reviewMessage": "{type} ຂອງທ່ານໄດ້ຖືກສົ່ງເພື່ອກວດສອບ. ທ່ານຈະໄດ້ຮັບການແຈ້ງເຕືອນເມື່ອມັນໄດ້ຮັບການອະນຸມັດ."
-    },
-    "reseller": {
-      "title": "ຜູ້ຂາຍຕໍ່",
-      "hint": "ໃຫ້ຄົນອື່ນແບ່ງປັນເນື້ອຫາຂອງທ່ານ ແລະ ຫາຄ່ານາຍໜ້າໃນທຸກການຂາຍ ເຊິ່ງຫักจากส่วนแบ่งຂອງທ່ານ.",
-      "commissionLabel": "ຄ່ານາຍໜ້າຜູ້ຂາຍຕໍ່",
-      "commissionHint": "ລະຫວ່າງ 5% ຫາ 20% ຂອງລາຄາລວມ. ຄ່າເລີ່ມຕົ້ນ 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "ລອງອີກຄັ້ງ",
     "walletNotActivated": "ກະເປົ໋າເງິນຂອງທ່ານຍັງບໍ່ທັນມີຢູ່ໃນເຄືອຂ່າຍ Stellar ເທື່ອ. ສົ່ງ XLM ຢ່າງໜ້ອຍ 1 ອັນເພື່ອເປີດໃຊ້ມັນກ່ອນທີ່ຈະຊື້.",
     "contentWalletInactive": "ເນື້ອຫານີ້ບໍ່ສາມາດຊື້ໄດ້ໃນຂະນະນີ້: ໜຶ່ງໃນກະເປົາເງິນຂອງມັນບໍ່ໄດ້ນຳໃຊ້ຢູ່ໃນເຄືອຂ່າຍ Stellar ອີກຕໍ່ໄປ. ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "ໄປທີ່ Wallet",
     "paymentInProgress": "ການຈ່າຍເງິນຜ່ານມາຂອງທ່ານຍັງຖືກຢືນຢັນຢູ່ໃນເຄືອຂ່າຍ Stellar. ກະລຸນາລໍຖ້າສອງສາມນາທີແລ້ວລອງໃໝ່ອີກຄັ້ງ.",
     "walletAccountMismatch": "ກະເປົ໋າເງິນໄດ້ເຊັນດ້ວຍບັນຊີທີ່ແຕກຕ່າງຈາກບັນຊີທີ່ເລືອກ. ສະຫຼັບໄປໃຊ້ບັນຊີທີ່ເລືອກໄວ້ໃນກະເປົາເງິນຂອງເຈົ້າແລ້ວລອງໃໝ່ອີກຄັ້ງ.",
     "walletReconnectRequired": "ເຊດຊັນ wallet ຂອງເຈົ້າໝົດອາຍຸແລ້ວ ຫຼື ບໍ່ສາມາດໃຊ້ໄດ້. ກະລຸນາເຊື່ອມຕໍ່ກະເປົາເງິນຂອງທ່ານຄືນໃໝ່ແລ້ວລອງໃໝ່ອີກຄັ້ງ.",
     "franchiseSelfPurchase": "ເຈົ້າຂອງ Franchise ບໍ່ສາມາດຊື້ຜ່ານ franchise ຂອງຕົນເອງໄດ້. ກະລຸນາຊື້ຈາກຮ້ານຫຼັກແທນ.",
     "confirmingPayment": "ກຳລັງຢືນຢັນການຈ່າຍເງິນຂອງທ່ານໃນເຄືອຂ່າຍ Stellar… ໂດຍປົກກະຕິແລ້ວ ນີ້ຈະໃຊ້ເວລາສອງສາມວິນາທີ.",
-    "paymentConfirmTimeout": "ພວກເຮົາບໍ່ສາມາດຢືນຢັນການຈ່າຍເງິນຂອງທ່ານໄດ້ເທື່ອ. ຖ້າມັນຜ່ານໄປ, ເນື້ອຫາຂອງທ່ານຈະປົດລັອກອັດຕະໂນມັດພາຍໃນສອງສາມນາທີ."
+    "paymentConfirmTimeout": "ພວກເຮົາບໍ່ສາມາດຢືນຢັນການຈ່າຍເງິນຂອງທ່ານໄດ້ເທື່ອ. ຖ້າມັນຜ່ານໄປ, ເນື້ອຫາຂອງທ່ານຈະປົດລັອກອັດຕະໂນມັດພາຍໃນສອງສາມນາທີ.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "ບໍ່ມີລາຍການທີ່ມັກເທື່ອ",
@@ -830,16 +940,20 @@
       "delete": "ລຶບ",
       "restoreDeleted": "ຟື້ນຟູ",
       "submitReview": "ສົ່ງສໍາລັບການທົບທວນຄືນ",
+      "resellerSettings": "ການຕັ້ງຄ່າຜູ້ຂາຍຕໍ່",
       "publish": "ເຜີຍແຜ່",
       "publishSubtitle": "ເຮັດໃຫ້ມັນເຫັນໄດ້ໃນໂປຣໄຟລ໌ຂອງທ່ານ",
       "transcodingDisabled": "ສາມາດໃຊ້ໄດ້ເມື່ອການປ່ຽນລະຫັດສຳເລັດ",
       "transcodingError": "ບໍ່​ສາ​ມາດ​ແກ້​ໄຂ​ຫຼື​ເຜີຍ​ແຜ່​ໃນ​ຂະ​ນະ​ທີ່​ວິ​ດີ​ໂອ​ແມ່ນ​ການ​ປ່ຽນ​ລະ​ຫັດ​. ກະລຸນາລອງໃໝ່ອີກຄັ້ງເມື່ອມັນສຳເລັດ.",
       "viewFeedback": "ເບິ່ງເຫດຜົນການປະຕິເສດ",
       "publishSuccess": "ເຜີຍແຜ່ລາຍການສຳເລັດແລ້ວ",
-      "publishError": "ເຜີຍແຜ່ລາຍການບໍ່ສຳເລັດ. ກະລຸນາລອງອີກຄັ້ງ.",
-      "resellerSettings": "ການຕັ້ງຄ່າຜູ້ຂາຍຕໍ່"
+      "publishError": "ເຜີຍແຜ່ລາຍການບໍ່ສຳເລັດ. ກະລຸນາລອງອີກຄັ້ງ."
     },
     "approvedHint": "ອະນຸມັດແລ້ວ · ພ້ອມທີ່ຈະເຜີຍແຜ່ (ຍັງບໍ່ເຫັນເທື່ອ)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "ແກ້ໄຂລາຍການ",
     "editSuccess": "ອັບເດດລາຍການສຳເລັດແລ້ວ",
     "editError": "ລົ້ມເຫລວໃນການອັບເດດຂໍ້ມູນ. ກະລຸນາລອງອີກຄັ້ງ.",
@@ -1056,6 +1170,64 @@
       "views": "ເບິ່ງຫຼາຍທີ່ສຸດ"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "ສົ່ງຄໍາແນະນໍາ",
     "heading": "ສະຫນັບສະຫນູນຜູ້ສ້າງ",
@@ -1074,57 +1246,15 @@
     "done": "ສຳເລັດແລ້ວ",
     "processing": "ກຳລັງສົ່ງຄຳແນະນຳຂອງທ່ານ..."
   },
-  "Reseller": {
-    "title": "ຫາເງິນ Lumens",
-    "cta": "ຫາເງິນ LUMENS",
-    "intro": "ແບ່ງປັນເນື້ອຫານີ້ກັບຜູ້ຊົມຂອງທ່ານ ແລະ ຫາຄ່ານາຍໜ້າທຸກຄັ້ງທີ່ມີຄົນຊື້ຜ່ານລິ້ງຂອງທ່ານ.",
-    "yourCommission": "ຄ່ານາຍໜ້າຂອງທ່ານ",
-    "commissionOrientative": "ອັດຕານີ້ເປັນພຽງແນວທາງ. ຄ່ານາຍໜ້າຕົວຈິງຂອງທ່ານຖືກຄິດໄລ່ໃນເວລາຂາຍແຕ່ລະຄັ້ງ. ຄ່າປັດຈຸບັນຈະສະແດງຢູ່ໃນ ບັນຊີ → ຜູ້ຂາຍຕໍ່ ສະເໝີ.",
-    "payoutWallet": "ກະເປົາເງິນຈ່າຍ",
-    "walletHint": "ກະເປົາເງິນ Stellar ທີ່ຄ່ານາຍໜ້າຂອງທ່ານຈະຖືກສົ່ງໄປ. ມັນຕ້ອງເປັນບັນຊີທີ່ໃຊ້ງານໄດ້.",
-    "walletLabel": "ກະແຈສາທາລະນະ Stellar",
-    "connectWallet": "ເຊື່ອມຕໍ່ກະເປົາເງິນ",
-    "walletVerified": "ກະເປົາເງິນຢືນຢັນແລ້ວ — ໃຊ້ງານໄດ້ໃນເຄືອຂ່າຍ Stellar.",
-    "walletNotActivated": "ກະເປົາເງິນນີ້ຍັງບໍ່ໄດ້ໃຊ້ງານໃນເຄືອຂ່າຍ Stellar ເທື່ອ. ສົ່ງຢ່າງໜ້ອຍ 1 XLM ໄປທີ່ຢູ່ນີ້ເພື່ອເປີດໃຊ້ງານມັນ, ຈາກນັ້ນລອງໃໝ່.",
-    "generateLink": "ສ້າງລິ້ງ",
-    "linkReady": "ລິ້ງຜູ້ຂາຍຕໍ່ຂອງທ່ານພ້ອມແລ້ວ. ແບ່ງປັນມັນຢູ່ບ່ອນໃດກໍໄດ້.",
-    "manageHint": "ທ່ານສາມາດຊອກຫາ ແລະ ຈັດການລິ້ງຜູ້ຂາຍຕໍ່ທັງໝົດຂອງທ່ານໄດ້ທຸກເວລາທີ່ ບັນຊີ → ຜູ້ຂາຍຕໍ່.",
-    "ownContent": "ທ່ານບໍ່ສາມາດສ້າງລິ້ງຜູ້ຂາຍຕໍ່ສຳລັບເນື້ອຫາຂອງທ່ານເອງໄດ້.",
-    "disabledForContent": "ຜູ້ສ້າງໄດ້ປິດການຂາຍຕໍ່ສຳລັບເນື້ອຫານີ້ ດັ່ງນັ້ນຈຶ່ງບໍ່ສາມາດສ້າງລິ້ງໄດ້ໃນຕອນນີ້.",
-    "errors": {
-      "loadFailed": "ບໍ່ສາມາດໂຫຼດລາຍລະອຽດຜູ້ຂາຍຕໍ່ໄດ້. ກະລຸນາລອງໃໝ່.",
-      "connectFailed": "ບໍ່ສາມາດເຊື່ອມຕໍ່ກະເປົາເງິນຂອງທ່ານໄດ້. ກະລຸນາລອງໃໝ່.",
-      "copyFailed": "ບໍ່ສາມາດຄັດລອກລິ້ງໄດ້. ຄັດລອກມັນດ້ວຍຕົນເອງ.",
-      "generic": "ມີບາງຢ່າງຜິດພາດ. ກະລຸນາລອງໃໝ່.",
-      "verifyFailed": "ບໍ່ສາມາດຢືນຢັນກະເປົາເງິນໃນເຄືອຂ່າຍ Stellar ໄດ້. ກະລຸນາລອງໃໝ່.",
-      "wallet_format": "ໃສ່ກະແຈສາທາລະນະ Stellar ທີ່ຖືກຕ້ອງ (ເລີ່ມຕົ້ນດ້ວຍ G).",
-      "wallet_not_activated": "ກະເປົາເງິນນີ້ຍັງບໍ່ໄດ້ໃຊ້ງານໃນເຄືອຂ່າຍ Stellar ເທື່ອ. ສົ່ງຢ່າງໜ້ອຍ 1 XLM ໄປທີ່ຢູ່ນີ້ເພື່ອເປີດໃຊ້ງານມັນ.",
-      "entry_not_found": "ເນື້ອຫານີ້ບໍ່ມີອີກຕໍ່ໄປ.",
-      "entry_not_resellable": "ເນື້ອຫານີ້ບໍ່ສາມາດຂາຍຕໍ່ໄດ້.",
-      "own_content": "ທ່ານບໍ່ສາມາດສ້າງລິ້ງຜູ້ຂາຍຕໍ່ສຳລັບເນື້ອຫາຂອງທ່ານເອງໄດ້.",
-      "not_found": "ບໍ່ພົບລິ້ງຜູ້ຂາຍຕໍ່.",
-      "forbidden": "ກະລຸນາເຂົ້າສູ່ລະບົບເພື່ອສືບຕໍ່."
-    }
-  },
-  "ResellerLinks": {
-    "title": "ລິ້ງຜູ້ຂາຍຕໍ່ຂອງຂ້ອຍ",
-    "subtitle": "ເນື້ອຫາທີ່ທ່ານກຳລັງຂາຍຕໍ່. ແບ່ງປັນລິ້ງເຫຼົ່ານີ້ເພື່ອຫາຄ່ານາຍໜ້າໃນທຸກການຂາຍ.",
-    "empty": "ທ່ານຍັງບໍ່ມີລິ້ງຜູ້ຂາຍຕໍ່ເທື່ອ.",
-    "emptyHint": "ເປີດເນື້ອຫາທີ່ຈ່າຍເງິນໃດໆ ແລ້ວແຕະ “ຫາເງິນ LUMENS” ເພື່ອສ້າງລິ້ງທຳອິດຂອງທ່ານ.",
-    "loginRequired": "ເຂົ້າສູ່ລະບົບເພື່ອເບິ່ງລິ້ງຜູ້ຂາຍຕໍ່ຂອງທ່ານ.",
-    "commission": "ຄ່ານາຍໜ້າ",
-    "payoutWallet": "ກະເປົາເງິນຈ່າຍ",
-    "changeWallet": "ປ່ຽນກະເປົາເງິນ",
-    "useConnected": "ໃຊ້ກະເປົາເງິນທີ່ເຊື່ອມຕໍ່",
-    "saveWallet": "ບັນທຶກ",
-    "cancel": "ຍົກເລີກ",
-    "copyLink": "ຄັດລອກລິ້ງ",
-    "linkCopied": "ຄັດລອກລິ້ງແລ້ວ",
-    "walletUpdated": "ອັບເດດກະເປົາເງິນຈ່າຍແລ້ວ",
-    "resaleDisabled": "ການຂາຍຕໍ່ຖືກປິດ",
-    "resaleDisabledHint": "ຜູ້ສ້າງໄດ້ປິດການຂາຍຕໍ່ສຳລັບເນື້ອຫານີ້. ລິ້ງຍັງເປີດເນື້ອຫາຢູ່ ແຕ່ການຂາຍໃໝ່ຈະບໍ່ໄດ້ຮັບຄ່ານາຍໜ້າ.",
-    "openContent": "ເປີດເນື້ອຫາ",
-    "loadError": "ບໍ່ສາມາດໂຫຼດລິ້ງຜູ້ຂາຍຕໍ່ຂອງທ່ານໄດ້.",
-    "retry": "ລອງໃໝ່"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

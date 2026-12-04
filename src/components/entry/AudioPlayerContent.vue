@@ -126,9 +126,10 @@
       <!-- Hidden native audio element -->
       <audio
         ref="audioRef"
-        crossorigin="use-credentials"
+        :crossorigin="audioCrossorigin"
         preload="metadata"
         :src="mediaUrl"
+        x-webkit-airplay="allow"
         @ended="onEnded"
         @error="onAudioError"
         @loadedmetadata="onLoadedMetadata"
@@ -186,6 +187,25 @@
         </div>
       </div>
 
+      <!-- AirPlay / Chromecast active indicator -->
+      <div v-if="isCastingThisEntry" class="d-flex justify-center mt-2">
+        <v-chip
+          closable
+          color="primary"
+          prepend-icon="mdi-cast-connected"
+          size="x-small"
+          variant="tonal"
+          @click:close="stopCasting"
+        >
+          {{ $t('Cast.playingOn', { device: castDeviceName || 'Chromecast' }) }}
+        </v-chip>
+      </div>
+      <div v-else-if="isAirPlayActive" class="d-flex justify-center mt-2">
+        <v-chip color="primary" prepend-icon="mdi-broadcast" size="x-small" variant="tonal">
+          {{ $t('Cast.airplayActive') }}
+        </v-chip>
+      </div>
+
       <!-- Progress Slider -->
       <div class="mt-4">
         <v-slider
@@ -228,9 +248,9 @@
 
         <!-- Play/Pause -->
         <v-btn
-          :aria-label="isPlaying ? 'Pause' : 'Play'"
+          :aria-label="effectiveIsPlaying ? 'Pause' : 'Play'"
           color="primary"
-          :icon="isPlaying ? 'mdi-pause' : 'mdi-play'"
+          :icon="effectiveIsPlaying ? 'mdi-pause' : 'mdi-play'"
           size="x-large"
           variant="flat"
           @click="togglePlay"
@@ -301,6 +321,35 @@
           variant="text"
           @click="isSaved = !isSaved"
         />
+
+        <!-- Google Chromecast (shown only on Chromium when Cast devices are available or connected) -->
+        <v-btn
+          v-if="isChromecastCapable && (isCastAvailable || isCasting)"
+          :aria-label="isCastingThisEntry ? $t('Cast.disconnect') : $t('Cast.castToDevice')"
+          :color="isCastingThisEntry ? 'primary' : undefined"
+          :icon="isCastingThisEntry || isCastConnecting ? 'mdi-cast-connected' : 'mdi-cast'"
+          :loading="isCastConnecting"
+          size="small"
+          :title="isCastingThisEntry ? $t('Cast.disconnect') : $t('Cast.castToDevice')"
+          variant="text"
+          @click="onCastAudioClick"
+        />
+
+        <!-- Apple AirPlay (shown only on Apple devices when a receiver is available or active) -->
+        <v-btn
+          v-if="isAirPlayCapable && (isAirPlayAvailable || isAirPlayActive)"
+          :aria-label="$t('Cast.airplay')"
+          :color="isAirPlayActive ? 'primary' : undefined"
+          icon
+          size="small"
+          :title="$t('Cast.airplay')"
+          variant="text"
+          @click="openAirPlayPicker"
+        >
+          <svg aria-hidden="true" fill="currentColor" height="20" viewBox="0 0 24 24" width="20">
+            <path d="M6 22h12l-6-6-6 6zM21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h4v-2H3V5h18v12h-4v2h4c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z" />
+          </svg>
+        </v-btn>
       </div>
     </v-card-text>
   </template>
@@ -311,8 +360,15 @@
 
   import { computed, onBeforeUnmount, ref, watch } from 'vue'
 
+  import { useAirPlayAudio } from '@/composables/useAirPlayAudio'
+  import { useChromecast } from '@/composables/useChromecast'
+  import { useMediaSession } from '@/composables/useMediaSession'
+  import { useRemotePlaybackCapability } from '@/composables/useRemotePlaybackCapability'
+  import { useStreamToken } from '@/composables/useStreamToken'
   import { cdnMediaUrl } from '@/config/env'
   import { getProfileBadgeSrc } from '@/lib/profileBadge'
+  import { showGlobalNotification } from '@/services/globalNotification'
+  import { useTenantStore } from '@/stores/tenant'
 
   interface Props {
     entry: EntryModel | null
@@ -328,7 +384,7 @@
     currentIndex: 0,
   })
 
-  defineEmits<{
+  const emit = defineEmits<{
     'close': []
     'open-details': []
     'navigate-preview': []
@@ -337,29 +393,223 @@
   }>()
 
   // Player state
+  const tenantStore = useTenantStore()
   const audioRef = ref<HTMLAudioElement | null>(null)
+  const { isAirPlayCapable, isChromecastCapable } = useRemotePlaybackCapability()
+  const { resolveStreamUrls } = useStreamToken()
+  const { isAirPlayAvailable, isAirPlayActive, openAirPlayPicker } = useAirPlayAudio(audioRef, {
+    enabled: isAirPlayCapable,
+  })
+  const {
+    isCastAvailable,
+    isCasting,
+    isConnecting: isCastConnecting,
+    deviceName: castDeviceName,
+    castEntryId,
+    remoteIsPaused,
+    remoteCurrentTime,
+    remoteDuration,
+    remoteFinishedSeq,
+    startOrManageCast,
+    togglePlayPause: castTogglePlayPause,
+    seekTo: castSeekTo,
+    stopCasting,
+  } = useChromecast()
+  const airPlayStreamUrl = ref<string | null>(null)
+  const airPlayUrlReady = ref(!isAirPlayCapable.value)
   const isPlaying = ref(false)
+  const isCastingThisEntry = computed(() =>
+    isChromecastCapable.value && isCasting.value && Boolean(props.entry && !props.entry.locked) && castEntryId.value === props.entry?.id,
+  )
+  const effectiveIsPlaying = computed(() =>
+    isCastingThisEntry.value ? !remoteIsPaused.value : isPlaying.value,
+  )
   const currentTime = ref(0)
   const playbackSpeed = ref(1)
   const isSaved = ref(false)
   const isSeeking = ref(false)
   const audioDuration = ref(0)
 
-  // CDN URL for actual media content
-  const mediaUrl = computed(() =>
-    props.entry ? cdnMediaUrl(props.entry.id) : undefined,
+  watch(
+    () => [props.entry?.id, props.entry?.locked] as const,
+    async ([id, locked]) => {
+      airPlayStreamUrl.value = null
+      if (!isAirPlayCapable.value || !id || locked) {
+        airPlayUrlReady.value = true
+        return
+      }
+      airPlayUrlReady.value = false
+      try {
+        const stream = await resolveStreamUrls(id)
+        if (props.entry?.id === id) {
+          airPlayStreamUrl.value = stream.mediaUrl
+        }
+      } catch {
+        // Graceful fallback to local cookie-backed URL
+      } finally {
+        if (props.entry?.id === id) {
+          airPlayUrlReady.value = true
+        }
+      }
+    },
+    { immediate: true },
+  )
+
+  // CDN URL for actual media content (atomic signed URL on AirPlay devices)
+  const mediaUrl = computed(() => {
+    if (!props.entry || props.entry.locked) return undefined
+    if (isAirPlayCapable.value) {
+      if (!airPlayUrlReady.value) return undefined
+      if (airPlayStreamUrl.value) return airPlayStreamUrl.value
+    }
+    return cdnMediaUrl(props.entry.id)
+  })
+
+  const audioCrossorigin = computed<'' | 'anonymous' | 'use-credentials'>(() =>
+    isAirPlayCapable.value && airPlayStreamUrl.value ? 'anonymous' : 'use-credentials',
   )
 
   // Playback speed options
   const playbackSpeeds = [0.5, 0.75, 1, 1.25, 1.5, 2]
 
-  // Duration: prefer audio element's actual duration when available
-  const duration = computed(() => audioDuration.value || props.entry?.durationSec || 0)
+  // Duration: prefer remote Cast duration when casting, else audio element's actual duration
+  const duration = computed(() =>
+    (isCastingThisEntry.value && remoteDuration.value > 0)
+      ? remoteDuration.value
+      : (audioDuration.value || props.entry?.durationSec || 0),
+  )
 
   // Queue state
   const hasQueue = computed(() => props.queueIds.length > 1)
   const canGoPrev = computed(() => props.currentIndex > 0)
   const canGoNext = computed(() => props.currentIndex < props.queueIds.length - 1)
+
+  watch(remoteCurrentTime, newRemoteTime => {
+    if (isCastingThisEntry.value && !isSeeking.value) {
+      currentTime.value = newRemoteTime
+    }
+  })
+
+  // Auto-advance queue when Chromecast finishes playing the current track (IDLE + FINISHED)
+  watch(remoteFinishedSeq, () => {
+    if (isCastingThisEntry.value && hasQueue.value && canGoNext.value) {
+      emit('next')
+    }
+  })
+
+  async function launchSheetAudioCast (startTime: number) {
+    if (!props.entry || props.entry.locked) return
+    const item = props.entry
+    try {
+      audioRef.value?.pause()
+      await startOrManageCast({
+        entryId: item.id,
+        title: item.title,
+        authorName: item.authorName,
+        thumbnailUrl: item.thumbnailUrl,
+        mediaType: 'audio',
+        startTime,
+        onDisconnectResume: lastTime => {
+          if (audioRef.value && lastTime > 0) {
+            audioRef.value.currentTime = lastTime
+            currentTime.value = lastTime
+          }
+        },
+      })
+    } catch (err) {
+      console.error('[AudioPlayerContent] Failed to start Chromecast audio:', err)
+      showGlobalNotification('Cast.errorLoading')
+    }
+  }
+
+  async function onCastAudioClick () {
+    if (!props.entry || props.entry.locked) return
+    if (isCastingThisEntry.value) {
+      stopCasting()
+      return
+    }
+    await launchSheetAudioCast(currentTime.value)
+  }
+
+  // If queue advances to a new unlocked track while casting, hand it off automatically to TV
+  watch(
+    () => [props.entry?.id, props.entry?.locked] as const,
+    ([newId, locked], [oldId]) => {
+      if (
+        isChromecastCapable.value
+        && isCasting.value
+        && newId
+        && newId !== oldId
+        && !locked
+        && castEntryId.value !== newId
+      ) {
+        currentTime.value = 0
+        void launchSheetAudioCast(0)
+      }
+    },
+  )
+
+  useMediaSession({
+    metadata: computed(() => (props.entry && !props.entry.locked)
+      ? {
+        title: props.entry.title,
+        artist: props.entry.authorName,
+        album: tenantStore.displayName,
+        thumbnailUrl: props.entry.thumbnailUrl,
+        thumbnailSrcset: props.entry.thumbnailSrcset,
+      }
+      : null),
+    onPlay: () => {
+      if (isCastingThisEntry.value) {
+        if (remoteIsPaused.value) castTogglePlayPause()
+      } else {
+        void audioRef.value?.play()
+      }
+    },
+    onPause: () => {
+      if (isCastingThisEntry.value) {
+        if (!remoteIsPaused.value) castTogglePlayPause()
+      } else {
+        audioRef.value?.pause()
+      }
+    },
+    onSeekBackward: offset => {
+      if (isCastingThisEntry.value) {
+        castSeekTo(Math.max(0, remoteCurrentTime.value - offset))
+        return
+      }
+      const audio = audioRef.value
+      if (!audio) return
+      audio.currentTime = Math.max(0, audio.currentTime - offset)
+      currentTime.value = audio.currentTime
+    },
+    onSeekForward: offset => {
+      if (isCastingThisEntry.value) {
+        castSeekTo(Math.min(duration.value || Infinity, remoteCurrentTime.value + offset))
+        return
+      }
+      const audio = audioRef.value
+      if (!audio) return
+      audio.currentTime = Math.min(duration.value || Infinity, audio.currentTime + offset)
+      currentTime.value = audio.currentTime
+    },
+    onSeekTo: sec => {
+      if (isCastingThisEntry.value) {
+        castSeekTo(sec)
+        return
+      }
+      const audio = audioRef.value
+      if (!audio) return
+      audio.currentTime = sec
+      currentTime.value = sec
+    },
+    onPreviousTrack: () => {
+      if (hasQueue.value && canGoPrev.value) emit('prev')
+    },
+    onNextTrack: () => {
+      if (hasQueue.value && canGoNext.value) emit('next')
+    },
+  })
 
   // Format time as MM:SS or HH:MM:SS
   function formatTime (seconds: number): string {
@@ -375,6 +625,10 @@
 
   // Controls
   function togglePlay () {
+    if (isCastingThisEntry.value) {
+      castTogglePlayPause()
+      return
+    }
     const audio = audioRef.value
     if (!audio) return
     if (isPlaying.value) {
@@ -385,6 +639,12 @@
   }
 
   function skipBack () {
+    if (isCastingThisEntry.value) {
+      const target = Math.max(0, currentTime.value - 15)
+      currentTime.value = target
+      castSeekTo(target)
+      return
+    }
     const audio = audioRef.value
     if (!audio) return
     audio.currentTime = Math.max(0, audio.currentTime - 15)
@@ -392,6 +652,12 @@
   }
 
   function skipForward () {
+    if (isCastingThisEntry.value) {
+      const target = Math.min(duration.value || Infinity, currentTime.value + 15)
+      currentTime.value = target
+      castSeekTo(target)
+      return
+    }
     const audio = audioRef.value
     if (!audio) return
     audio.currentTime = Math.min(duration.value, audio.currentTime + 15)
@@ -404,6 +670,11 @@
   }
 
   function onSliderEnd () {
+    if (isCastingThisEntry.value) {
+      castSeekTo(currentTime.value)
+      isSeeking.value = false
+      return
+    }
     const audio = audioRef.value
     if (audio) {
       audio.currentTime = currentTime.value

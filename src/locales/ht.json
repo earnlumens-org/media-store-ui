@@ -25,8 +25,13 @@
     "fieldAccent": "Koulè aksan (opsyonèl)",
     "acceptTerms": "Mwen aksepte kondisyon franchiz yo, enkli komisyon ki endike anwo a.",
     "createCta": "Kreye franchiz mwen an",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Franchis ou an ap viv!",
     "savedOk": "Branding mete ajou",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Sove chanjman yo",
     "brandingTitle": "Mark devan magazen",
     "previewTitle": "Aperçu",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Mache sa a pa ofri franchiz.",
       "franchises_paused": "Nouvo enskripsyon franchiz yo kanpe kounye a.",
       "user_banned": "Ou pa ka kreye yon franchiz sou mache sa a.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Chwazi yon adrès devan magazen.",
       "slug_format": "Sèvi ak 3–30 lèt miniskil, chif oswa tire.",
       "slug_taken": "Adrès devan boutik sa deja pran.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Bous sa a poko aktif sou rezo Stellar la. Voye omwen 1 XLM nan adrès sa a pou aktive li."
     }
   },
+  "Reseller": {
+    "title": "Fè Lumens",
+    "cta": "FÈ LUMENS",
+    "intro": "Pataje kontni sa a ak odyans ou epi fè komisyon chak fwa yon moun achte atravè lyen ou an.",
+    "yourCommission": "Komisyon ou",
+    "commissionOrientative": "To sa a se yon gid. Vrè komisyon ou kalkile nan moman chak vant. Valè aktyèl la toujou parèt nan Kont → Revandè yo.",
+    "payoutWallet": "Bous peman",
+    "walletHint": "Bous Stellar kote komisyon ou pral voye. Li dwe yon kont aktif.",
+    "walletLabel": "Kle piblik Stellar",
+    "connectWallet": "Konekte bous",
+    "walletVerified": "Bous verifye — aktif sou rezo Stellar la.",
+    "walletNotActivated": "Bous sa a poko aktif sou rezo Stellar la. Voye omwen 1 XLM nan adrès sa a pou aktive li, epi eseye ankò.",
+    "generateLink": "Jenere lyen",
+    "linkReady": "Lyen revandè ou an pare. Pataje li nenpòt kote.",
+    "manageHint": "Ou ka jwenn epi jere tout lyen revandè ou yo nenpòt lè nan Kont → Revandè yo.",
+    "ownContent": "Ou pa ka kreye yon lyen revandè pou pwòp kontni ou.",
+    "disabledForContent": "Kreyatè a dezaktive revant pou kontni sa a, kidonk yon lyen pa ka jenere kounye a.",
+    "errors": {
+      "loadFailed": "Pa t kapab chaje detay revandè yo. Tanpri eseye ankò.",
+      "connectFailed": "Pa t kapab konekte bous ou. Tanpri eseye ankò.",
+      "copyFailed": "Pa t kapab kopye lyen an. Kopye li manyèlman.",
+      "generic": "Yon bagay pa mache. Tanpri eseye ankò.",
+      "verifyFailed": "Pa t kapab verifye bous la sou rezo Stellar la. Tanpri eseye ankò.",
+      "wallet_format": "Antre yon kle piblik Stellar ki valab (kòmanse ak G).",
+      "wallet_not_activated": "Bous sa a poko aktif sou rezo Stellar la. Voye omwen 1 XLM nan adrès sa a pou aktive li.",
+      "entry_not_found": "Kontni sa a pa egziste ankò.",
+      "entry_not_resellable": "Kontni sa a pa ka revann.",
+      "own_content": "Ou pa ka kreye yon lyen revandè pou pwòp kontni ou.",
+      "not_found": "Lyen revandè pa jwenn.",
+      "forbidden": "Tanpri konekte pou kontinye."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Lyen revandè mwen yo",
+    "subtitle": "Kontni w ap revann. Pataje lyen sa yo pou fè komisyon sou chak vant.",
+    "empty": "Ou poko gen okenn lyen revandè.",
+    "emptyHint": "Ouvri nenpòt kontni peye epi tape “FÈ LUMENS” pou kreye premye lyen ou.",
+    "loginRequired": "Konekte pou wè lyen revandè ou yo.",
+    "commission": "Komisyon",
+    "payoutWallet": "Bous peman",
+    "changeWallet": "Chanje bous",
+    "useConnected": "Sèvi ak bous konekte a",
+    "saveWallet": "Anrejistre",
+    "cancel": "Anile",
+    "copyLink": "Kopye lyen",
+    "linkCopied": "Lyen kopye",
+    "walletUpdated": "Bous peman mete ajou",
+    "resaleDisabled": "Revant dezaktive",
+    "resaleDisabledHint": "Kreyatè a dezaktive revant pou kontni sa a. Lyen an toujou ouvri kontni an, men nouvo vant yo p ap fè komisyon.",
+    "openContent": "Ouvri kontni",
+    "loadError": "Pa t kapab chaje lyen revandè ou yo.",
+    "retry": "Eseye ankò"
+  },
   "TenantNotFound": {
     "title": "Lokatè sa a pa egziste",
     "body": "Soudomèn w ap eseye jwenn pa matche ak okenn mache aktif sou EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Ale sou earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens sèvi ak yon sistèm 3-grèv enspire pa pi gwo platfòm videyo yo. Chak enfraksyon revize pa yon moderatè imen anvan yo anrejistre yon grèv.",
@@ -129,6 +222,10 @@
     "includeMulti": "Mete kontni san lang",
     "includeMultiHint": "Kontni ki pa gen okenn lang dominan: mizik enstrimantal, imaj abstrè/atizay, oswa materyèl ki melanje plizyè lang apeprè menm jan. Rekòmande.",
     "warnEmpty": "Si pa gen okenn lang chwazi epi kontni san lang yo dezaktive, feed ou a ta vid. Chwazi omwen yon lang oswa pèmèt kontni lang gratis.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} lang",
     "gridChipTooltip": "Kadriyaj sa a filtre pa langaj kontni. Klike pou chanje.",
     "emptyByLanguageTitle": "Pa gen kontni nan lang ou yo",
@@ -148,6 +245,8 @@
     "themes": "Tèm",
     "close": "Fèmen",
     "cancel": "Anile",
+    "copy": "Kopye",
+    "copied": "Kopye",
     "pleaseWait": "Tanpri tann",
     "operationFailedPleaseTryAgain": "Operasyon echwe. Tanpri eseye ankò",
     "save": "Sove",
@@ -229,6 +328,8 @@
     "titleAZ": "Tit A-Z",
     "noItemsMatchFilters": "Pa gen okenn atik ki matche ak filtè ou yo",
     "collectionEmpty": "Koleksyon sa a vid",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Klè filtè yo",
     "aboutThisCollection": "Konsènan koleksyon sa a",
     "total": "total",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Retire nan pi renmen yo",
     "linkCopied": "Lyen kopye nan clipboard",
     "tooManyRequests": "Twòp demann. Tanpri tann yon ti moman epi eseye ankò.",
-    "copy": "Kopye",
-    "copied": "Kopye",
     "installBannerTitle": "Enstale {name}",
     "installBannerSubtitle": "Antre ak yon sèl tape",
-    "installBannerCta": "Enstale"
+    "installBannerCta": "Enstale",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Seleksyon tèm",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Règ pou pibliye kontni nan lokatè prensipal la ak pwochen ka yo",
     "myFranchise": "Franchis mwen",
     "myFranchiseHint": "Louvri epi jere pwòp devan ou anba mache sa a",
+    "myResellerLinks": "Revandè yo",
+    "myResellerLinksHint": "Jere kontni w ap revann ak lyen komisyon ou yo",
     "badgeSection": "kalifikasyon ble",
     "badgeActive": "Kalifikasyon ble ou a aktif",
     "badgeType": "Kalite kalifikasyon",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Pa gen ekspirasyon",
     "badgeNone": "Ou poko gen yon kalifikasyon ble aktif",
     "badgeNoneHint": "Aktive kalifikasyon ble ou pou mande kreyasyon lokatè epi jwenn aksè nan zouti avanse.",
-    "badgeGetAccess": "Aktive kalifikasyon ble",
-    "myResellerLinks": "Revandè yo",
-    "myResellerLinksHint": "Jere kontni w ap revann ak lyen komisyon ou yo"
+    "badgeGetAccess": "Aktive kalifikasyon ble"
   },
   "AppBar": {
     "home": "Lakay",
@@ -604,6 +705,17 @@
       "goToWallet": "Ale nan Wallet",
       "addAnother": "Ajoute yon lòt bous"
     },
+    "reseller": {
+      "title": "Revandè yo",
+      "hint": "Kite lòt moun pataje kontni ou epi fè komisyon sou chak vant, ki pran nan pòsyon ou.",
+      "commissionLabel": "Komisyon revandè",
+      "commissionHint": "Ant 5% ak 20% nan pri total la. Default 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Telechaje",
       "uploading": "Téléchargement...",
@@ -657,12 +769,6 @@
       "title": "Telechaje konplè!",
       "draftMessage": "{type} ou a te sove kòm yon bouyon. Ou ka modifye oswa soumèt li nenpòt lè nan Creator Studio.",
       "reviewMessage": "Yo soumèt {type} ou pou revizyon. Ou pral fè w konnen yon fwa li apwouve."
-    },
-    "reseller": {
-      "title": "Revandè yo",
-      "hint": "Kite lòt moun pataje kontni ou epi fè komisyon sou chak vant, ki pran nan pòsyon ou.",
-      "commissionLabel": "Komisyon revandè",
-      "commissionHint": "Ant 5% ak 20% nan pri total la. Default 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Eseye ankò",
     "walletNotActivated": "Bous ou a poko aktif sou rezo Stellar la. Voye omwen 1 XLM pou aktive li anvan ou fè yon acha.",
     "contentWalletInactive": "Kontni sa a pa ka achte kounye a: youn nan bous peman li yo pa aktif ankò sou rezo Stellar la. Tanpri eseye ankò pita.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Ale nan Wallet",
     "paymentInProgress": "Peman anvan ou toujou ap konfime sou rezo Stellar la. Tanpri tann kèk minit epi eseye ankò.",
     "walletAccountMismatch": "Bous la te siyen ak yon kont diferan pase sa ki te chwazi a. Chanje nan kont ou chwazi a nan bous ou a epi eseye ankò.",
     "walletReconnectRequired": "Sesyon bous ou a ekspire oswa li pa disponib. Tanpri rekonekte bous ou a epi eseye ankò.",
     "franchiseSelfPurchase": "Pwopriyetè franchiz pa ka achte atravè franchiz pwòp yo. Tanpri achte nan magazen prensipal la olye.",
     "confirmingPayment": "Konfime peman ou sou rezo Stellar la... Anjeneral, sa pran kèk segonn.",
-    "paymentConfirmTimeout": "Nou pa t 'kapab konfime peman ou ankò. Si li te ale nan, kontni ou a pral déblotché otomatikman nan kèk minit."
+    "paymentConfirmTimeout": "Nou pa t 'kapab konfime peman ou ankò. Si li te ale nan, kontni ou a pral déblotché otomatikman nan kèk minit.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Pa gen pi renmen ankò",
@@ -830,16 +940,20 @@
       "delete": "Efase",
       "restoreDeleted": "Restore",
       "submitReview": "Soumèt pou revizyon",
+      "resellerSettings": "Paramèt revandè",
       "publish": "Pibliye",
       "publishSubtitle": "Fè li vizib sou pwofil ou",
       "transcodingDisabled": "Disponib yon fwa transkodaj fini",
       "transcodingError": "Pa ka edite oswa pibliye pandan videyo a ap transkode. Tanpri eseye ankò lè li fini.",
       "viewFeedback": "Gade rezon rejè",
       "publishSuccess": "Antre pibliye avèk siksè",
-      "publishError": "Echwe pou pibliye antre. Tanpri eseye ankò.",
-      "resellerSettings": "Paramèt revandè"
+      "publishError": "Echwe pou pibliye antre. Tanpri eseye ankò."
     },
     "approvedHint": "Apwouve · pare pou pibliye (poko vizib)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Edite antre",
     "editSuccess": "Antre mete ajou avèk siksè",
     "editError": "Echwe pou mete ajou antre. Tanpri eseye ankò.",
@@ -1056,6 +1170,64 @@
       "views": "Pifò wè"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Voye yon ti konsèy",
     "heading": "Sipòte kreyatè a",
@@ -1074,57 +1246,15 @@
     "done": "Fè",
     "processing": "Voye konsèy ou..."
   },
-  "Reseller": {
-    "title": "Fè Lumens",
-    "cta": "FÈ LUMENS",
-    "intro": "Pataje kontni sa a ak odyans ou epi fè komisyon chak fwa yon moun achte atravè lyen ou an.",
-    "yourCommission": "Komisyon ou",
-    "commissionOrientative": "To sa a se yon gid. Vrè komisyon ou kalkile nan moman chak vant. Valè aktyèl la toujou parèt nan Kont → Revandè yo.",
-    "payoutWallet": "Bous peman",
-    "walletHint": "Bous Stellar kote komisyon ou pral voye. Li dwe yon kont aktif.",
-    "walletLabel": "Kle piblik Stellar",
-    "connectWallet": "Konekte bous",
-    "walletVerified": "Bous verifye — aktif sou rezo Stellar la.",
-    "walletNotActivated": "Bous sa a poko aktif sou rezo Stellar la. Voye omwen 1 XLM nan adrès sa a pou aktive li, epi eseye ankò.",
-    "generateLink": "Jenere lyen",
-    "linkReady": "Lyen revandè ou an pare. Pataje li nenpòt kote.",
-    "manageHint": "Ou ka jwenn epi jere tout lyen revandè ou yo nenpòt lè nan Kont → Revandè yo.",
-    "ownContent": "Ou pa ka kreye yon lyen revandè pou pwòp kontni ou.",
-    "disabledForContent": "Kreyatè a dezaktive revant pou kontni sa a, kidonk yon lyen pa ka jenere kounye a.",
-    "errors": {
-      "loadFailed": "Pa t kapab chaje detay revandè yo. Tanpri eseye ankò.",
-      "connectFailed": "Pa t kapab konekte bous ou. Tanpri eseye ankò.",
-      "copyFailed": "Pa t kapab kopye lyen an. Kopye li manyèlman.",
-      "generic": "Yon bagay pa mache. Tanpri eseye ankò.",
-      "verifyFailed": "Pa t kapab verifye bous la sou rezo Stellar la. Tanpri eseye ankò.",
-      "wallet_format": "Antre yon kle piblik Stellar ki valab (kòmanse ak G).",
-      "wallet_not_activated": "Bous sa a poko aktif sou rezo Stellar la. Voye omwen 1 XLM nan adrès sa a pou aktive li.",
-      "entry_not_found": "Kontni sa a pa egziste ankò.",
-      "entry_not_resellable": "Kontni sa a pa ka revann.",
-      "own_content": "Ou pa ka kreye yon lyen revandè pou pwòp kontni ou.",
-      "not_found": "Lyen revandè pa jwenn.",
-      "forbidden": "Tanpri konekte pou kontinye."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Lyen revandè mwen yo",
-    "subtitle": "Kontni w ap revann. Pataje lyen sa yo pou fè komisyon sou chak vant.",
-    "empty": "Ou poko gen okenn lyen revandè.",
-    "emptyHint": "Ouvri nenpòt kontni peye epi tape “FÈ LUMENS” pou kreye premye lyen ou.",
-    "loginRequired": "Konekte pou wè lyen revandè ou yo.",
-    "commission": "Komisyon",
-    "payoutWallet": "Bous peman",
-    "changeWallet": "Chanje bous",
-    "useConnected": "Sèvi ak bous konekte a",
-    "saveWallet": "Anrejistre",
-    "cancel": "Anile",
-    "copyLink": "Kopye lyen",
-    "linkCopied": "Lyen kopye",
-    "walletUpdated": "Bous peman mete ajou",
-    "resaleDisabled": "Revant dezaktive",
-    "resaleDisabledHint": "Kreyatè a dezaktive revant pou kontni sa a. Lyen an toujou ouvri kontni an, men nouvo vant yo p ap fè komisyon.",
-    "openContent": "Ouvri kontni",
-    "loadError": "Pa t kapab chaje lyen revandè ou yo.",
-    "retry": "Eseye ankò"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

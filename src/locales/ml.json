@@ -25,8 +25,13 @@
     "fieldAccent": "ആക്സന്റ് നിറം (ഓപ്ഷണൽ)",
     "acceptTerms": "മുകളിൽ കാണിച്ച കമ്മീഷൻ ഉൾപ്പെടെ ഫ്രാഞ്ചൈസി നിബന്ധനകൾ ഞാൻ അംഗീകരിക്കുന്നു.",
     "createCta": "എന്റെ ഫ്രാഞ്ചൈസി സൃഷ്ടിക്കുക",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "നിങ്ങളുടെ ഫ്രാഞ്ചൈസി സജീവമായി!",
     "savedOk": "ബ്രാൻഡിംഗ് അപ്ഡേറ്റ് ചെയ്തു",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "മാറ്റങ്ങൾ സംരക്ഷിക്കുക",
     "brandingTitle": "സ്റ്റോർഫ്രണ്ട് ബ്രാൻഡിംഗ്",
     "previewTitle": "പ്രിവ്യൂ",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "ഈ മാർക്കറ്റ്‌പ്ലെയ്‌സ് ഫ്രാഞ്ചൈസികൾ വാഗ്ദാനം ചെയ്യുന്നില്ല.",
       "franchises_paused": "പുതിയ ഫ്രാഞ്ചൈസി സൈൻ-അപ്പുകൾ ഇപ്പോൾ താൽക്കാലികമായി നിർത്തിവച്ചിരിക്കുന്നു.",
       "user_banned": "ഈ മാർക്കറ്റ്‌പ്ലെയ്‌സിൽ നിങ്ങൾക്ക് ഒരു ഫ്രാഞ്ചൈസി സൃഷ്ടിക്കാനാകില്ല.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "ഒരു സ്റ്റോർഫ്രണ്ട് വിലാസം തിരഞ്ഞെടുക്കുക.",
       "slug_format": "3–30 ചെറിയക്ഷര അക്ഷരങ്ങൾ, അക്കങ്ങൾ അല്ലെങ്കിൽ ഹൈഫനുകൾ ഉപയോഗിക്കുക.",
       "slug_taken": "ആ സ്റ്റോർഫ്രണ്ട് വിലാസം ഇതിനകം എടുത്തിട്ടുണ്ട്.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "ഈ വാലറ്റ് ഇതുവരെ Stellar നെറ്റ്‌വർക്കിൽ സജീവമല്ല. ഇത് സജീവമാക്കാൻ ഈ വിലാസത്തിലേക്ക് കുറഞ്ഞത് 1 XLM അയയ്ക്കുക."
     }
   },
+  "Reseller": {
+    "title": "Lumens നേടൂ",
+    "cta": "LUMENS നേടൂ",
+    "intro": "ഈ ഉള്ളടക്കം നിങ്ങളുടെ പ്രേക്ഷകരുമായി പങ്കിടുക, ആരെങ്കിലും നിങ്ങളുടെ ലിങ്ക് വഴി വാങ്ങുമ്പോഴെല്ലാം കമ്മീഷൻ നേടൂ.",
+    "yourCommission": "നിങ്ങളുടെ കമ്മീഷൻ",
+    "commissionOrientative": "ഈ നിരക്ക് സൂചകമാണ്. നിങ്ങളുടെ യഥാർത്ഥ കമ്മീഷൻ ഓരോ വിൽപ്പനയുടെ സമയത്തും കണക്കാക്കുന്നു. നിലവിലെ മൂല്യം എപ്പോഴും അക്കൗണ്ട് → റീസെല്ലർമാർ എന്നതിൽ കാണിക്കുന്നു.",
+    "payoutWallet": "പേയ്‌മെന്റ് വാലറ്റ്",
+    "walletHint": "നിങ്ങളുടെ കമ്മീഷൻ അയയ്ക്കുന്ന Stellar വാലറ്റ്. ഇത് സജീവമായ അക്കൗണ്ട് ആയിരിക്കണം.",
+    "walletLabel": "Stellar പൊതു കീ",
+    "connectWallet": "വാലറ്റ് ബന്ധിപ്പിക്കുക",
+    "walletVerified": "വാലറ്റ് പരിശോധിച്ചു — Stellar നെറ്റ്‌വർക്കിൽ സജീവം.",
+    "walletNotActivated": "ഈ വാലറ്റ് ഇതുവരെ Stellar നെറ്റ്‌വർക്കിൽ സജീവമായിട്ടില്ല. ഇത് സജീവമാക്കാൻ ഈ വിലാസത്തിലേക്ക് കുറഞ്ഞത് 1 XLM അയയ്ക്കുക, തുടർന്ന് വീണ്ടും ശ്രമിക്കുക.",
+    "generateLink": "ലിങ്ക് സൃഷ്ടിക്കുക",
+    "linkReady": "നിങ്ങളുടെ റീസെല്ലർ ലിങ്ക് തയ്യാറാണ്. ഇത് എവിടെയും പങ്കിടുക.",
+    "manageHint": "നിങ്ങളുടെ എല്ലാ റീസെല്ലർ ലിങ്കുകളും എപ്പോൾ വേണമെങ്കിലും അക്കൗണ്ട് → റീസെല്ലർമാർ എന്നതിൽ കണ്ടെത്താനും കൈകാര്യം ചെയ്യാനും കഴിയും.",
+    "ownContent": "നിങ്ങളുടെ സ്വന്തം ഉള്ളടക്കത്തിനായി റീസെല്ലർ ലിങ്ക് സൃഷ്ടിക്കാൻ കഴിയില്ല.",
+    "disabledForContent": "സ്രഷ്ടാവ് ഈ ഉള്ളടക്കത്തിന്റെ പുനർവിൽപ്പന പ്രവർത്തനരഹിതമാക്കിയിരിക്കുന്നു, അതിനാൽ ഇപ്പോൾ ലിങ്ക് സൃഷ്ടിക്കാൻ കഴിയില്ല.",
+    "errors": {
+      "loadFailed": "റീസെല്ലർ വിശദാംശങ്ങൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
+      "connectFailed": "നിങ്ങളുടെ വാലറ്റ് ബന്ധിപ്പിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
+      "copyFailed": "ലിങ്ക് പകർത്താൻ കഴിഞ്ഞില്ല. ഇത് സ്വമേധയാ പകർത്തുക.",
+      "generic": "എന്തോ കുഴപ്പം സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക.",
+      "verifyFailed": "Stellar നെറ്റ്‌വർക്കിൽ വാലറ്റ് പരിശോധിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
+      "wallet_format": "സാധുവായ Stellar പൊതു കീ നൽകുക (G-യിൽ ആരംഭിക്കുന്നു).",
+      "wallet_not_activated": "ഈ വാലറ്റ് ഇതുവരെ Stellar നെറ്റ്‌വർക്കിൽ സജീവമായിട്ടില്ല. ഇത് സജീവമാക്കാൻ ഈ വിലാസത്തിലേക്ക് കുറഞ്ഞത് 1 XLM അയയ്ക്കുക.",
+      "entry_not_found": "ഈ ഉള്ളടക്കം ഇനി നിലവിലില്ല.",
+      "entry_not_resellable": "ഈ ഉള്ളടക്കം പുനർവിൽപ്പന ചെയ്യാൻ കഴിയില്ല.",
+      "own_content": "നിങ്ങളുടെ സ്വന്തം ഉള്ളടക്കത്തിനായി റീസെല്ലർ ലിങ്ക് സൃഷ്ടിക്കാൻ കഴിയില്ല.",
+      "not_found": "റീസെല്ലർ ലിങ്ക് കണ്ടെത്തിയില്ല.",
+      "forbidden": "തുടരാൻ ലോഗിൻ ചെയ്യുക."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "എന്റെ റീസെല്ലർ ലിങ്കുകൾ",
+    "subtitle": "നിങ്ങൾ പുനർവിൽപ്പന ചെയ്യുന്ന ഉള്ളടക്കം. ഓരോ വിൽപ്പനയിലും കമ്മീഷൻ നേടാൻ ഈ ലിങ്കുകൾ പങ്കിടുക.",
+    "empty": "നിങ്ങൾക്ക് ഇതുവരെ റീസെല്ലർ ലിങ്കുകളൊന്നുമില്ല.",
+    "emptyHint": "ഏതെങ്കിലും പണമടച്ച ഉള്ളടക്കം തുറന്ന് നിങ്ങളുടെ ആദ്യ ലിങ്ക് സൃഷ്ടിക്കാൻ “LUMENS നേടൂ” ടാപ്പ് ചെയ്യുക.",
+    "loginRequired": "നിങ്ങളുടെ റീസെല്ലർ ലിങ്കുകൾ കാണാൻ ലോഗിൻ ചെയ്യുക.",
+    "commission": "കമ്മീഷൻ",
+    "payoutWallet": "പേയ്‌മെന്റ് വാലറ്റ്",
+    "changeWallet": "വാലറ്റ് മാറ്റുക",
+    "useConnected": "ബന്ധിപ്പിച്ച വാലറ്റ് ഉപയോഗിക്കുക",
+    "saveWallet": "സംരക്ഷിക്കുക",
+    "cancel": "റദ്ദാക്കുക",
+    "copyLink": "ലിങ്ക് പകർത്തുക",
+    "linkCopied": "ലിങ്ക് പകർത്തി",
+    "walletUpdated": "പേയ്‌മെന്റ് വാലറ്റ് അപ്‌ഡേറ്റ് ചെയ്തു",
+    "resaleDisabled": "പുനർവിൽപ്പന പ്രവർത്തനരഹിതം",
+    "resaleDisabledHint": "സ്രഷ്ടാവ് ഈ ഉള്ളടക്കത്തിന്റെ പുനർവിൽപ്പന പ്രവർത്തനരഹിതമാക്കി. ലിങ്ക് ഇപ്പോഴും ഉള്ളടക്കം തുറക്കുന്നു, പക്ഷേ പുതിയ വിൽപ്പനകൾക്ക് കമ്മീഷൻ ലഭിക്കില്ല.",
+    "openContent": "ഉള്ളടക്കം തുറക്കുക",
+    "loadError": "നിങ്ങളുടെ റീസെല്ലർ ലിങ്കുകൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല.",
+    "retry": "വീണ്ടും ശ്രമിക്കുക"
+  },
   "TenantNotFound": {
     "title": "ഈ ടെനന്റ് നിലവിലില്ല",
     "body": "നിങ്ങൾ എത്താൻ ശ്രമിക്കുന്ന സബ്‌ഡൊമെയ്ൻ EarnLumens-ലെ സജീവമായ ഒരു മാർക്കറ്റ്‌പ്ലെയ്‌സുമായും പൊരുത്തപ്പെടുന്നില്ല.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "earnlumens.org-ലേക്ക് പോകുക"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "ഏറ്റവും വലിയ വീഡിയോ പ്ലാറ്റ്‌ഫോമുകളിൽ നിന്ന് പ്രചോദനം ഉൾക്കൊണ്ട് EarnLumens ഒരു 3-സ്ട്രൈക്ക് സിസ്റ്റം ഉപയോഗിക്കുന്നു. ഒരു സ്ട്രൈക്ക് രേഖപ്പെടുത്തുന്നതിന് മുമ്പ് ഓരോ ലംഘനവും ഒരു മനുഷ്യ മോഡറേറ്റർ പരിശോധിക്കുന്നു.",
@@ -129,6 +222,10 @@
     "includeMulti": "ഭാഷാരഹിത ഉള്ളടക്കം ഉൾപ്പെടുത്തുക",
     "includeMultiHint": "പ്രബല ഭാഷയില്ലാത്ത ഉള്ളടക്കം: ഇൻസ്ട്രുമെന്റൽ സംഗീതം, അമൂർത്ത ചിത്രങ്ങൾ/കല, അല്ലെങ്കിൽ പല ഭാഷകൾ ഏകദേശം തുല്യമായി കലരുന്ന വസ്തുക്കൾ. ശുപാർശ ചെയ്യുന്നു.",
     "warnEmpty": "ഒരു ഭാഷയും തിരഞ്ഞെടുക്കാതെയും ഭാഷാരഹിത ഉള്ളടക്കം പ്രവർത്തനരഹിതമാക്കിയും നിങ്ങളുടെ ഫീഡ് ശൂന്യമായിരിക്കും. കുറഞ്ഞത് ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക അല്ലെങ്കിൽ ഭാഷാരഹിത ഉള്ളടക്കം പ്രവർത്തനക്ഷമമാക്കുക.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} ഭാഷകൾ",
     "gridChipTooltip": "ഈ ഗ്രിഡ് ഉള്ളടക്ക ഭാഷ പ്രകാരം ഫിൽട്ടർ ചെയ്തിരിക്കുന്നു. മാറ്റാൻ ക്ലിക്ക് ചെയ്യുക.",
     "emptyByLanguageTitle": "നിങ്ങളുടെ ഭാഷകളിൽ ഉള്ളടക്കമൊന്നുമില്ല",
@@ -148,6 +245,8 @@
     "themes": "തീമുകൾ",
     "close": "അടയ്ക്കുക",
     "cancel": "റദ്ദാക്കുക",
+    "copy": "പകർത്തുക",
+    "copied": "പകർത്തി",
     "pleaseWait": "ദയവായി കാത്തിരിക്കുക",
     "operationFailedPleaseTryAgain": "പ്രവർത്തനം പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക",
     "save": "സംരക്ഷിക്കുക",
@@ -229,6 +328,8 @@
     "titleAZ": "ശീർഷകം A-Z",
     "noItemsMatchFilters": "നിങ്ങളുടെ ഫിൽട്ടറുകളുമായി ഇനങ്ങളൊന്നും പൊരുത്തപ്പെടുന്നില്ല",
     "collectionEmpty": "ഈ ശേഖരം ശൂന്യമാണ്",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "ഫിൽട്ടറുകൾ മായ്ക്കുക",
     "aboutThisCollection": "ഈ ശേഖരത്തെക്കുറിച്ച്",
     "total": "ആകെ",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കം ചെയ്തു",
     "linkCopied": "ലിങ്ക് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി",
     "tooManyRequests": "വളരെയധികം അഭ്യർത്ഥനകൾ. ദയവായി അൽപ്പം കാത്തിരുന്ന് വീണ്ടും ശ്രമിക്കുക.",
-    "copy": "പകർത്തുക",
-    "copied": "പകർത്തി",
     "installBannerTitle": "{name} ഇൻസ്റ്റാൾ ചെയ്യുക",
     "installBannerSubtitle": "ഒറ്റ ടാപ്പിൽ പ്രവേശിക്കുക",
-    "installBannerCta": "ഇൻസ്റ്റാൾ"
+    "installBannerCta": "ഇൻസ്റ്റാൾ",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "തീം സെലക്ടർ",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "പ്രധാന ടെനന്റിലും ഭാവി ഇൻസ്റ്റൻസുകളിലും ഉള്ളടക്കം പ്രസിദ്ധീകരിക്കുന്നതിനുള്ള നിയമങ്ങൾ",
     "myFranchise": "എന്റെ ഫ്രാഞ്ചൈസി",
     "myFranchiseHint": "ഈ മാർക്കറ്റ്‌പ്ലെയ്‌സിന് കീഴിൽ നിങ്ങളുടെ സ്വന്തം സ്റ്റോർഫ്രണ്ട് തുറന്ന് കൈകാര്യം ചെയ്യുക",
+    "myResellerLinks": "റീസെല്ലർമാർ",
+    "myResellerLinksHint": "നിങ്ങൾ പുനർവിൽപ്പന ചെയ്യുന്ന ഉള്ളടക്കവും നിങ്ങളുടെ കമ്മീഷൻ ലിങ്കുകളും കൈകാര്യം ചെയ്യുക",
     "badgeSection": "ബ്ലൂ ക്രെഡൻഷ്യൽ",
     "badgeActive": "നിങ്ങളുടെ ബ്ലൂ ക്രെഡൻഷ്യൽ സജീവമാണ്",
     "badgeType": "ക്രെഡൻഷ്യൽ തരം",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "കാലഹരണപ്പെടൽ ഇല്ല",
     "badgeNone": "നിങ്ങൾക്ക് ഇതുവരെ സജീവമായ ഒരു ബ്ലൂ ക്രെഡൻഷ്യൽ ഇല്ല",
     "badgeNoneHint": "ടെനന്റ് സൃഷ്ടി അഭ്യർത്ഥിക്കാനും വിപുലമായ ഉപകരണങ്ങൾ ആക്സസ് ചെയ്യാനും നിങ്ങളുടെ ബ്ലൂ ക്രെഡൻഷ്യൽ സജീവമാക്കുക.",
-    "badgeGetAccess": "ബ്ലൂ ക്രെഡൻഷ്യൽ സജീവമാക്കുക",
-    "myResellerLinks": "റീസെല്ലർമാർ",
-    "myResellerLinksHint": "നിങ്ങൾ പുനർവിൽപ്പന ചെയ്യുന്ന ഉള്ളടക്കവും നിങ്ങളുടെ കമ്മീഷൻ ലിങ്കുകളും കൈകാര്യം ചെയ്യുക"
+    "badgeGetAccess": "ബ്ലൂ ക്രെഡൻഷ്യൽ സജീവമാക്കുക"
   },
   "AppBar": {
     "home": "ഹോം",
@@ -604,6 +705,17 @@
       "goToWallet": "വാലറ്റിലേക്ക് പോകുക",
       "addAnother": "മറ്റൊരു വാലറ്റ് ചേർക്കുക"
     },
+    "reseller": {
+      "title": "റീസെല്ലർമാർ",
+      "hint": "മറ്റുള്ളവരെ നിങ്ങളുടെ ഉള്ളടക്കം പങ്കിടാനും ഓരോ വിൽപ്പനയിലും നിങ്ങളുടെ വിഹിതത്തിൽ നിന്ന് എടുക്കുന്ന കമ്മീഷൻ നേടാനും അനുവദിക്കുക.",
+      "commissionLabel": "റീസെല്ലർ കമ്മീഷൻ",
+      "commissionHint": "മൊത്തം വിലയുടെ 5% മുതൽ 20% വരെ. ഡിഫോൾട്ട് 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "അപ്‌ലോഡ്",
       "uploading": "അപ്‌ലോഡ് ചെയ്യുന്നു...",
@@ -657,12 +769,6 @@
       "title": "അപ്‌ലോഡ് പൂർത്തിയായി!",
       "draftMessage": "നിങ്ങളുടെ {type} ഒരു ഡ്രാഫ്റ്റായി സംരക്ഷിച്ചു. Creator Studio-യിൽ നിന്ന് നിങ്ങൾക്ക് ഇത് എപ്പോൾ വേണമെങ്കിലും എഡിറ്റ് ചെയ്യാനോ സമർപ്പിക്കാനോ കഴിയും.",
       "reviewMessage": "നിങ്ങളുടെ {type} അവലോകനത്തിനായി സമർപ്പിച്ചു. ഇത് അംഗീകരിക്കപ്പെട്ടാൽ നിങ്ങളെ അറിയിക്കും."
-    },
-    "reseller": {
-      "title": "റീസെല്ലർമാർ",
-      "hint": "മറ്റുള്ളവരെ നിങ്ങളുടെ ഉള്ളടക്കം പങ്കിടാനും ഓരോ വിൽപ്പനയിലും നിങ്ങളുടെ വിഹിതത്തിൽ നിന്ന് എടുക്കുന്ന കമ്മീഷൻ നേടാനും അനുവദിക്കുക.",
-      "commissionLabel": "റീസെല്ലർ കമ്മീഷൻ",
-      "commissionHint": "മൊത്തം വിലയുടെ 5% മുതൽ 20% വരെ. ഡിഫോൾട്ട് 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "വീണ്ടും ശ്രമിക്കുക",
     "walletNotActivated": "നിങ്ങളുടെ വാലറ്റ് ഇതുവരെ Stellar നെറ്റ്‌വർക്കിൽ സജീവമല്ല. ഒരു വാങ്ങൽ നടത്തുന്നതിന് മുമ്പ് ഇത് സജീവമാക്കാൻ കുറഞ്ഞത് 1 XLM അയയ്ക്കുക.",
     "contentWalletInactive": "ഈ ഉള്ളടക്കം ഇപ്പോൾ വാങ്ങാനാകില്ല: അതിന്റെ പേഔട്ട് വാലറ്റുകളിലൊന്ന് ഇനി Stellar നെറ്റ്‌വർക്കിൽ സജീവമല്ല. ദയവായി പിന്നീട് വീണ്ടും ശ്രമിക്കുക.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "വാലറ്റിലേക്ക് പോകുക",
     "paymentInProgress": "നിങ്ങളുടെ മുൻ പേയ്മെന്റ് ഇപ്പോഴും Stellar നെറ്റ്‌വർക്കിൽ സ്ഥിരീകരിക്കപ്പെടുകയാണ്. ദയവായി കുറച്ച് മിനിറ്റ് കാത്തിരുന്ന് വീണ്ടും ശ്രമിക്കുക.",
     "walletAccountMismatch": "തിരഞ്ഞെടുത്തതിൽ നിന്ന് വ്യത്യസ്തമായ ഒരു അക്കൗണ്ട് ഉപയോഗിച്ച് വാലറ്റ് ഒപ്പിട്ടു. നിങ്ങളുടെ വാലറ്റിൽ തിരഞ്ഞെടുത്ത അക്കൗണ്ടിലേക്ക് മാറി വീണ്ടും ശ്രമിക്കുക.",
     "walletReconnectRequired": "നിങ്ങളുടെ വാലറ്റ് സെഷൻ കാലഹരണപ്പെട്ടു അല്ലെങ്കിൽ ലഭ്യമല്ല. ദയവായി നിങ്ങളുടെ വാലറ്റ് വീണ്ടും കണക്റ്റ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.",
     "franchiseSelfPurchase": "ഫ്രാഞ്ചൈസി ഉടമകൾക്ക് അവരുടെ സ്വന്തം ഫ്രാഞ്ചൈസി വഴി വാങ്ങാനാകില്ല. പകരം ദയവായി പ്രധാന സ്റ്റോറിൽ നിന്ന് വാങ്ങുക.",
     "confirmingPayment": "Stellar നെറ്റ്‌വർക്കിൽ നിങ്ങളുടെ പേയ്മെന്റ് സ്ഥിരീകരിക്കുന്നു… ഇത് സാധാരണയായി കുറച്ച് സെക്കൻഡുകൾ എടുക്കും.",
-    "paymentConfirmTimeout": "നിങ്ങളുടെ പേയ്മെന്റ് ഞങ്ങൾക്ക് ഇതുവരെ സ്ഥിരീകരിക്കാനായില്ല. ഇത് വിജയിച്ചിട്ടുണ്ടെങ്കിൽ, നിങ്ങളുടെ ഉള്ളടക്കം കുറച്ച് മിനിറ്റിനുള്ളിൽ സ്വയമേവ അൺലോക്ക് ആകും."
+    "paymentConfirmTimeout": "നിങ്ങളുടെ പേയ്മെന്റ് ഞങ്ങൾക്ക് ഇതുവരെ സ്ഥിരീകരിക്കാനായില്ല. ഇത് വിജയിച്ചിട്ടുണ്ടെങ്കിൽ, നിങ്ങളുടെ ഉള്ളടക്കം കുറച്ച് മിനിറ്റിനുള്ളിൽ സ്വയമേവ അൺലോക്ക് ആകും.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "ഇതുവരെ പ്രിയപ്പെട്ടവയൊന്നുമില്ല",
@@ -830,16 +940,20 @@
       "delete": "ഇല്ലാതാക്കുക",
       "restoreDeleted": "പുനഃസ്ഥാപിക്കുക",
       "submitReview": "അവലോകനത്തിനായി സമർപ്പിക്കുക",
+      "resellerSettings": "റീസെല്ലർ ക്രമീകരണങ്ങൾ",
       "publish": "പ്രസിദ്ധീകരിക്കുക",
       "publishSubtitle": "നിങ്ങളുടെ പ്രൊഫൈലിൽ ഇത് ദൃശ്യമാക്കുക",
       "transcodingDisabled": "ട്രാൻസ്കോഡിംഗ് പൂർത്തിയായാൽ ലഭ്യമാകും",
       "transcodingError": "വീഡിയോ ട്രാൻസ്കോഡ് ചെയ്യുമ്പോൾ എഡിറ്റ് ചെയ്യാനോ പ്രസിദ്ധീകരിക്കാനോ കഴിയില്ല. അത് പൂർത്തിയാകുമ്പോൾ ദയവായി വീണ്ടും ശ്രമിക്കുക.",
       "viewFeedback": "നിരസിക്കാനുള്ള കാരണം കാണുക",
       "publishSuccess": "എൻട്രി വിജയകരമായി പ്രസിദ്ധീകരിച്ചു",
-      "publishError": "എൻട്രി പ്രസിദ്ധീകരിക്കുന്നതിൽ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
-      "resellerSettings": "റീസെല്ലർ ക്രമീകരണങ്ങൾ"
+      "publishError": "എൻട്രി പ്രസിദ്ധീകരിക്കുന്നതിൽ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക."
     },
     "approvedHint": "അംഗീകരിച്ചു · പ്രസിദ്ധീകരിക്കാൻ തയ്യാർ (ഇതുവരെ ദൃശ്യമല്ല)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "എൻട്രി എഡിറ്റ് ചെയ്യുക",
     "editSuccess": "എൻട്രി വിജയകരമായി അപ്ഡേറ്റ് ചെയ്തു",
     "editError": "എൻട്രി അപ്ഡേറ്റ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
@@ -1056,6 +1170,64 @@
       "views": "ഏറ്റവും കൂടുതൽ കണ്ടത്"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "ഒരു ടിപ്പ് അയയ്ക്കുക",
     "heading": "സ്രഷ്ടാവിനെ പിന്തുണയ്ക്കുക",
@@ -1074,57 +1246,15 @@
     "done": "പൂർത്തിയായി",
     "processing": "നിങ്ങളുടെ ടിപ്പ് അയയ്ക്കുന്നു…"
   },
-  "Reseller": {
-    "title": "Lumens നേടൂ",
-    "cta": "LUMENS നേടൂ",
-    "intro": "ഈ ഉള്ളടക്കം നിങ്ങളുടെ പ്രേക്ഷകരുമായി പങ്കിടുക, ആരെങ്കിലും നിങ്ങളുടെ ലിങ്ക് വഴി വാങ്ങുമ്പോഴെല്ലാം കമ്മീഷൻ നേടൂ.",
-    "yourCommission": "നിങ്ങളുടെ കമ്മീഷൻ",
-    "commissionOrientative": "ഈ നിരക്ക് സൂചകമാണ്. നിങ്ങളുടെ യഥാർത്ഥ കമ്മീഷൻ ഓരോ വിൽപ്പനയുടെ സമയത്തും കണക്കാക്കുന്നു. നിലവിലെ മൂല്യം എപ്പോഴും അക്കൗണ്ട് → റീസെല്ലർമാർ എന്നതിൽ കാണിക്കുന്നു.",
-    "payoutWallet": "പേയ്‌മെന്റ് വാലറ്റ്",
-    "walletHint": "നിങ്ങളുടെ കമ്മീഷൻ അയയ്ക്കുന്ന Stellar വാലറ്റ്. ഇത് സജീവമായ അക്കൗണ്ട് ആയിരിക്കണം.",
-    "walletLabel": "Stellar പൊതു കീ",
-    "connectWallet": "വാലറ്റ് ബന്ധിപ്പിക്കുക",
-    "walletVerified": "വാലറ്റ് പരിശോധിച്ചു — Stellar നെറ്റ്‌വർക്കിൽ സജീവം.",
-    "walletNotActivated": "ഈ വാലറ്റ് ഇതുവരെ Stellar നെറ്റ്‌വർക്കിൽ സജീവമായിട്ടില്ല. ഇത് സജീവമാക്കാൻ ഈ വിലാസത്തിലേക്ക് കുറഞ്ഞത് 1 XLM അയയ്ക്കുക, തുടർന്ന് വീണ്ടും ശ്രമിക്കുക.",
-    "generateLink": "ലിങ്ക് സൃഷ്ടിക്കുക",
-    "linkReady": "നിങ്ങളുടെ റീസെല്ലർ ലിങ്ക് തയ്യാറാണ്. ഇത് എവിടെയും പങ്കിടുക.",
-    "manageHint": "നിങ്ങളുടെ എല്ലാ റീസെല്ലർ ലിങ്കുകളും എപ്പോൾ വേണമെങ്കിലും അക്കൗണ്ട് → റീസെല്ലർമാർ എന്നതിൽ കണ്ടെത്താനും കൈകാര്യം ചെയ്യാനും കഴിയും.",
-    "ownContent": "നിങ്ങളുടെ സ്വന്തം ഉള്ളടക്കത്തിനായി റീസെല്ലർ ലിങ്ക് സൃഷ്ടിക്കാൻ കഴിയില്ല.",
-    "disabledForContent": "സ്രഷ്ടാവ് ഈ ഉള്ളടക്കത്തിന്റെ പുനർവിൽപ്പന പ്രവർത്തനരഹിതമാക്കിയിരിക്കുന്നു, അതിനാൽ ഇപ്പോൾ ലിങ്ക് സൃഷ്ടിക്കാൻ കഴിയില്ല.",
-    "errors": {
-      "loadFailed": "റീസെല്ലർ വിശദാംശങ്ങൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
-      "connectFailed": "നിങ്ങളുടെ വാലറ്റ് ബന്ധിപ്പിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
-      "copyFailed": "ലിങ്ക് പകർത്താൻ കഴിഞ്ഞില്ല. ഇത് സ്വമേധയാ പകർത്തുക.",
-      "generic": "എന്തോ കുഴപ്പം സംഭവിച്ചു. വീണ്ടും ശ്രമിക്കുക.",
-      "verifyFailed": "Stellar നെറ്റ്‌വർക്കിൽ വാലറ്റ് പരിശോധിക്കാൻ കഴിഞ്ഞില്ല. വീണ്ടും ശ്രമിക്കുക.",
-      "wallet_format": "സാധുവായ Stellar പൊതു കീ നൽകുക (G-യിൽ ആരംഭിക്കുന്നു).",
-      "wallet_not_activated": "ഈ വാലറ്റ് ഇതുവരെ Stellar നെറ്റ്‌വർക്കിൽ സജീവമായിട്ടില്ല. ഇത് സജീവമാക്കാൻ ഈ വിലാസത്തിലേക്ക് കുറഞ്ഞത് 1 XLM അയയ്ക്കുക.",
-      "entry_not_found": "ഈ ഉള്ളടക്കം ഇനി നിലവിലില്ല.",
-      "entry_not_resellable": "ഈ ഉള്ളടക്കം പുനർവിൽപ്പന ചെയ്യാൻ കഴിയില്ല.",
-      "own_content": "നിങ്ങളുടെ സ്വന്തം ഉള്ളടക്കത്തിനായി റീസെല്ലർ ലിങ്ക് സൃഷ്ടിക്കാൻ കഴിയില്ല.",
-      "not_found": "റീസെല്ലർ ലിങ്ക് കണ്ടെത്തിയില്ല.",
-      "forbidden": "തുടരാൻ ലോഗിൻ ചെയ്യുക."
-    }
-  },
-  "ResellerLinks": {
-    "title": "എന്റെ റീസെല്ലർ ലിങ്കുകൾ",
-    "subtitle": "നിങ്ങൾ പുനർവിൽപ്പന ചെയ്യുന്ന ഉള്ളടക്കം. ഓരോ വിൽപ്പനയിലും കമ്മീഷൻ നേടാൻ ഈ ലിങ്കുകൾ പങ്കിടുക.",
-    "empty": "നിങ്ങൾക്ക് ഇതുവരെ റീസെല്ലർ ലിങ്കുകളൊന്നുമില്ല.",
-    "emptyHint": "ഏതെങ്കിലും പണമടച്ച ഉള്ളടക്കം തുറന്ന് നിങ്ങളുടെ ആദ്യ ലിങ്ക് സൃഷ്ടിക്കാൻ “LUMENS നേടൂ” ടാപ്പ് ചെയ്യുക.",
-    "loginRequired": "നിങ്ങളുടെ റീസെല്ലർ ലിങ്കുകൾ കാണാൻ ലോഗിൻ ചെയ്യുക.",
-    "commission": "കമ്മീഷൻ",
-    "payoutWallet": "പേയ്‌മെന്റ് വാലറ്റ്",
-    "changeWallet": "വാലറ്റ് മാറ്റുക",
-    "useConnected": "ബന്ധിപ്പിച്ച വാലറ്റ് ഉപയോഗിക്കുക",
-    "saveWallet": "സംരക്ഷിക്കുക",
-    "cancel": "റദ്ദാക്കുക",
-    "copyLink": "ലിങ്ക് പകർത്തുക",
-    "linkCopied": "ലിങ്ക് പകർത്തി",
-    "walletUpdated": "പേയ്‌മെന്റ് വാലറ്റ് അപ്‌ഡേറ്റ് ചെയ്തു",
-    "resaleDisabled": "പുനർവിൽപ്പന പ്രവർത്തനരഹിതം",
-    "resaleDisabledHint": "സ്രഷ്ടാവ് ഈ ഉള്ളടക്കത്തിന്റെ പുനർവിൽപ്പന പ്രവർത്തനരഹിതമാക്കി. ലിങ്ക് ഇപ്പോഴും ഉള്ളടക്കം തുറക്കുന്നു, പക്ഷേ പുതിയ വിൽപ്പനകൾക്ക് കമ്മീഷൻ ലഭിക്കില്ല.",
-    "openContent": "ഉള്ളടക്കം തുറക്കുക",
-    "loadError": "നിങ്ങളുടെ റീസെല്ലർ ലിങ്കുകൾ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല.",
-    "retry": "വീണ്ടും ശ്രമിക്കുക"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

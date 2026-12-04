@@ -25,8 +25,13 @@
     "fieldAccent": "Akcenta krāsa (pēc izvēles)",
     "acceptTerms": "Es piekrītu franšīzes noteikumiem, tostarp iepriekš norādītajām komisijām.",
     "createCta": "Izveidojiet manu franšīzi",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Jūsu franšīze ir tiešraidē!",
     "savedOk": "Zīmols ir atjaunināts",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Saglabāt izmaiņas",
     "brandingTitle": "Veikala zīmols",
     "previewTitle": "Priekšskatījums",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Šis tirgus nepiedāvā franšīzes.",
       "franchises_paused": "Jaunu franšīzes reģistrēšanās šobrīd ir apturēta.",
       "user_banned": "Jūs nevarat izveidot franšīzi šajā tirgū.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Izvēlieties veikala mājaslapas adresi.",
       "slug_format": "Izmantojiet 3–30 mazos burtus, ciparus vai defises.",
       "slug_taken": "Šī veikala adrese jau ir aizņemta.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Šis maks vēl nav aktīvs tīklā Stellar. Nosūtiet uz šo adresi vismaz 1 XLM, lai to aktivizētu."
     }
   },
+  "Reseller": {
+    "title": "Nopelniet Lumens",
+    "cta": "NOPELNIET LUMENS",
+    "intro": "Kopīgojiet šo saturu ar savu auditoriju un nopelniet komisiju katru reizi, kad kāds iegādājas, izmantojot jūsu saiti.",
+    "yourCommission": "Jūsu komisija",
+    "commissionOrientative": "Šī likme ir orientējoša. Jūsu faktiskā komisija tiek aprēķināta katras pārdošanas brīdī. Pašreizējā vērtība vienmēr tiek rādīta sadaļā Konts → Tālākpārdevēji.",
+    "payoutWallet": "Izmaksu maks",
+    "walletHint": "Stellar maks, uz kuru tiks nosūtīta jūsu komisija. Tam jābūt aktīvam kontam.",
+    "walletLabel": "Stellar publiskā atslēga",
+    "connectWallet": "Savienot maku",
+    "walletVerified": "Maks verificēts — aktīvs Stellar tīklā.",
+    "walletNotActivated": "Šis maks vēl nav aktīvs Stellar tīklā. Nosūtiet vismaz 1 XLM uz šo adresi, lai to aktivizētu, un mēģiniet vēlreiz.",
+    "generateLink": "Ģenerēt saiti",
+    "linkReady": "Jūsu tālākpārdevēja saite ir gatava. Kopīgojiet to jebkur.",
+    "manageHint": "Visas savas tālākpārdevēja saites varat atrast un pārvaldīt jebkurā laikā sadaļā Konts → Tālākpārdevēji.",
+    "ownContent": "Savam saturam nevar izveidot tālākpārdevēja saiti.",
+    "disabledForContent": "Autors ir atspējojis šī satura tālākpārdošanu, tāpēc saiti pašlaik nevar ģenerēt.",
+    "errors": {
+      "loadFailed": "Neizdevās ielādēt tālākpārdevēja informāciju. Mēģiniet vēlreiz.",
+      "connectFailed": "Neizdevās savienot jūsu maku. Mēģiniet vēlreiz.",
+      "copyFailed": "Neizdevās nokopēt saiti. Nokopējiet to manuāli.",
+      "generic": "Kaut kas nogāja greizi. Mēģiniet vēlreiz.",
+      "verifyFailed": "Neizdevās verificēt maku Stellar tīklā. Mēģiniet vēlreiz.",
+      "wallet_format": "Ievadiet derīgu Stellar publisko atslēgu (sākas ar G).",
+      "wallet_not_activated": "Šis maks vēl nav aktīvs Stellar tīklā. Nosūtiet vismaz 1 XLM uz šo adresi, lai to aktivizētu.",
+      "entry_not_found": "Šis saturs vairs nepastāv.",
+      "entry_not_resellable": "Šo saturu nevar tālāk pārdot.",
+      "own_content": "Savam saturam nevar izveidot tālākpārdevēja saiti.",
+      "not_found": "Tālākpārdevēja saite nav atrasta.",
+      "forbidden": "Lai turpinātu, piesakieties."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Manas tālākpārdevēja saites",
+    "subtitle": "Saturs, ko jūs tālāk pārdodat. Kopīgojiet šīs saites, lai nopelnītu komisiju par katru pārdošanu.",
+    "empty": "Jums vēl nav nevienas tālākpārdevēja saites.",
+    "emptyHint": "Atveriet jebkuru maksas saturu un pieskarieties „NOPELNIET LUMENS“, lai izveidotu savu pirmo saiti.",
+    "loginRequired": "Piesakieties, lai skatītu savas tālākpārdevēja saites.",
+    "commission": "Komisija",
+    "payoutWallet": "Izmaksu maks",
+    "changeWallet": "Mainīt maku",
+    "useConnected": "Izmantot savienoto maku",
+    "saveWallet": "Saglabāt",
+    "cancel": "Atcelt",
+    "copyLink": "Kopēt saiti",
+    "linkCopied": "Saite nokopēta",
+    "walletUpdated": "Izmaksu maks atjaunināts",
+    "resaleDisabled": "Tālākpārdošana atspējota",
+    "resaleDisabledHint": "Autors atspējoja šī satura tālākpārdošanu. Saite joprojām atver saturu, bet jaunas pārdošanas nenopelnīs komisiju.",
+    "openContent": "Atvērt saturu",
+    "loadError": "Neizdevās ielādēt jūsu tālākpārdevēja saites.",
+    "retry": "Mēģināt vēlreiz"
+  },
   "TenantNotFound": {
     "title": "Šis nomnieks neeksistē",
     "body": "Apakšdomēns, kuru mēģināt sasniegt, neatbilst nevienam aktīvam EarnLumens tirgum.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Dodieties uz earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens izmanto 3 sitienu sistēmu, ko iedvesmojušas lielākās video platformas. Pirms brīdinājuma reģistrēšanas katru pārkāpumu izskata cilvēka moderators.",
@@ -129,6 +222,10 @@
     "includeMulti": "Iekļaujiet saturu bez valodas",
     "includeMultiHint": "Saturs bez dominējošas valodas: instrumentāla mūzika, abstrakti attēli/māksla vai materiāls, kurā vairākas valodas tiek sajauktas aptuveni vienmērīgi. Ieteicams.",
     "warnEmpty": "Ja nebūtu atlasītas valodas un ja tiktu atspējots saturs bez valodām, jūsu plūsma būtu tukša. Izvēlieties vismaz vienu valodu vai iespējojiet saturu bez valodas.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} langs",
     "gridChipTooltip": "Šis režģis tiek filtrēts pēc satura valodas. Noklikšķiniet, lai mainītu.",
     "emptyByLanguageTitle": "Nav satura jūsu valodās",
@@ -148,6 +245,8 @@
     "themes": "Tēmas",
     "close": "Aizvērt",
     "cancel": "Atcelt",
+    "copy": "Kopēt",
+    "copied": "Nokopēts",
     "pleaseWait": "Lūdzu, uzgaidiet",
     "operationFailedPleaseTryAgain": "Darbība neizdevās. Lūdzu, mēģiniet vēlreiz",
     "save": "Saglabāt",
@@ -229,6 +328,8 @@
     "titleAZ": "Nosaukums A-Z",
     "noItemsMatchFilters": "Neviens vienums neatbilst jūsu filtriem",
     "collectionEmpty": "Šī kolekcija ir tukša",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Notīrīt filtrus",
     "aboutThisCollection": "Par šo kolekciju",
     "total": "kopā",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Noņemts no izlases",
     "linkCopied": "Saite ir kopēta starpliktuvē",
     "tooManyRequests": "Pārāk daudz pieprasījumu. Lūdzu, uzgaidiet brīdi un mēģiniet vēlreiz.",
-    "copy": "Kopēt",
-    "copied": "Nokopēts",
     "installBannerTitle": "Instalējiet {name}",
     "installBannerSubtitle": "Ienāciet ar vienu pieskārienu",
-    "installBannerCta": "Instalēt"
+    "installBannerCta": "Instalēt",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Tēmas atlasītājs",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Noteikumi satura publicēšanai galvenajā nomniekā un turpmākajos gadījumos",
     "myFranchise": "Mana franšīze",
     "myFranchiseHint": "Atveriet un pārvaldiet savu veikalu šajā tirgū",
+    "myResellerLinks": "Tālākpārdevēji",
+    "myResellerLinksHint": "Pārvaldiet saturu, ko tālāk pārdodat, un savas komisijas saites",
     "badgeSection": "Zils akreditācijas dokuments",
     "badgeActive": "Jūsu zilie akreditācijas dati ir aktīvi",
     "badgeType": "Akreditācijas datu veids",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Nav derīguma termiņa",
     "badgeNone": "Jums vēl nav aktīva zilā akreditācijas datu",
     "badgeNoneHint": "Aktivizējiet savus zilos akreditācijas datus, lai pieprasītu nomnieka izveidi un piekļūtu papildu rīkiem.",
-    "badgeGetAccess": "Aktivizējiet zilo akreditācijas datus",
-    "myResellerLinks": "Tālākpārdevēji",
-    "myResellerLinksHint": "Pārvaldiet saturu, ko tālāk pārdodat, un savas komisijas saites"
+    "badgeGetAccess": "Aktivizējiet zilo akreditācijas datus"
   },
   "AppBar": {
     "home": "Sākums",
@@ -604,6 +705,17 @@
       "goToWallet": "Dodieties uz lietotni Maks",
       "addAnother": "Pievienojiet vēl vienu maku"
     },
+    "reseller": {
+      "title": "Tālākpārdevēji",
+      "hint": "Ļaujiet citiem kopīgot jūsu saturu un nopelnīt komisiju par katru pārdošanu, kas tiek ņemta no jūsu daļas.",
+      "commissionLabel": "Tālākpārdevēja komisija",
+      "commissionHint": "No 5% līdz 20% no kopējās cenas. Noklusējums 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Augšupielādēt",
       "uploading": "Notiek augšupielāde...",
@@ -657,12 +769,6 @@
       "title": "Augšupielāde pabeigta!",
       "draftMessage": "Jūsu {type} ir saglabāts kā melnraksts. Varat to rediģēt vai iesniegt jebkurā laikā no Creator Studio.",
       "reviewMessage": "Jūsu {type} ir iesniegts pārskatīšanai. Tiklīdz tas būs apstiprināts, jūs saņemsit paziņojumu."
-    },
-    "reseller": {
-      "title": "Tālākpārdevēji",
-      "hint": "Ļaujiet citiem kopīgot jūsu saturu un nopelnīt komisiju par katru pārdošanu, kas tiek ņemta no jūsu daļas.",
-      "commissionLabel": "Tālākpārdevēja komisija",
-      "commissionHint": "No 5% līdz 20% no kopējās cenas. Noklusējums 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Mēģiniet vēlreiz",
     "walletNotActivated": "Jūsu maks vēl nav aktīvs tīklā Stellar. Nosūtiet vismaz 1 XLM, lai to aktivizētu pirms pirkuma veikšanas.",
     "contentWalletInactive": "Šo saturu pašlaik nevar iegādāties: viens no tā izmaksu makiem Stellar tīklā vairs nav aktīvs. Lūdzu, vēlāk mēģiniet vēlreiz.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Dodieties uz lietotni Maks",
     "paymentInProgress": "Jūsu iepriekšējais maksājums joprojām tiek apstiprināts Stellar tīklā. Lūdzu, uzgaidiet dažas minūtes un mēģiniet vēlreiz.",
     "walletAccountMismatch": "Maks ir parakstīts ar citu kontu, nevis atlasīto. Pārslēdzieties uz atlasīto kontu savā makā un mēģiniet vēlreiz.",
     "walletReconnectRequired": "Jūsu maka sesija ir beidzies vai nav pieejama. Lūdzu, atkārtoti pievienojiet maku un mēģiniet vēlreiz.",
     "franchiseSelfPurchase": "Franšīzes īpašnieki nevar iegādāties, izmantojot savu franšīzi. Tā vietā, lūdzu, iegādājieties to galvenajā veikalā.",
     "confirmingPayment": "Notiek maksājuma apstiprināšana Stellar tīklā... Tas parasti aizņem dažas sekundes.",
-    "paymentConfirmTimeout": "Mēs vēl nevarējām apstiprināt jūsu maksājumu. Ja tas ir izdevies, jūsu saturs tiks automātiski atbloķēts dažu minūšu laikā."
+    "paymentConfirmTimeout": "Mēs vēl nevarējām apstiprināt jūsu maksājumu. Ja tas ir izdevies, jūsu saturs tiks automātiski atbloķēts dažu minūšu laikā.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Izlases vēl nav",
@@ -830,16 +940,20 @@
       "delete": "Dzēst",
       "restoreDeleted": "Atjaunot",
       "submitReview": "Iesniegt pārskatīšanai",
+      "resellerSettings": "Tālākpārdevēju iestatījumi",
       "publish": "Publicēt",
       "publishSubtitle": "Padariet to redzamu savā profilā",
       "transcodingDisabled": "Pieejams pēc pārkodēšanas pabeigšanas",
       "transcodingError": "Videoklipa pārkodēšanas laikā nevar rediģēt vai publicēt. Lūdzu, mēģiniet vēlreiz, kad tas būs pabeigts.",
       "viewFeedback": "Skatīt noraidīšanas iemeslu",
       "publishSuccess": "Ieraksts veiksmīgi publicēts",
-      "publishError": "Neizdevās publicēt ierakstu. Lūdzu, mēģiniet vēlreiz.",
-      "resellerSettings": "Tālākpārdevēju iestatījumi"
+      "publishError": "Neizdevās publicēt ierakstu. Lūdzu, mēģiniet vēlreiz."
     },
     "approvedHint": "Apstiprināts · gatavs publicēšanai (vēl nav redzams)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Rediģēt ierakstu",
     "editSuccess": "Ieraksts ir veiksmīgi atjaunināts",
     "editError": "Neizdevās atjaunināt ierakstu. Lūdzu, mēģiniet vēlreiz.",
@@ -1056,6 +1170,64 @@
       "views": "Visvairāk skatītais"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Nosūtiet padomu",
     "heading": "Atbalstiet veidotāju",
@@ -1074,57 +1246,15 @@
     "done": "Gatavs",
     "processing": "Sūta jūsu padomu…"
   },
-  "Reseller": {
-    "title": "Nopelniet Lumens",
-    "cta": "NOPELNIET LUMENS",
-    "intro": "Kopīgojiet šo saturu ar savu auditoriju un nopelniet komisiju katru reizi, kad kāds iegādājas, izmantojot jūsu saiti.",
-    "yourCommission": "Jūsu komisija",
-    "commissionOrientative": "Šī likme ir orientējoša. Jūsu faktiskā komisija tiek aprēķināta katras pārdošanas brīdī. Pašreizējā vērtība vienmēr tiek rādīta sadaļā Konts → Tālākpārdevēji.",
-    "payoutWallet": "Izmaksu maks",
-    "walletHint": "Stellar maks, uz kuru tiks nosūtīta jūsu komisija. Tam jābūt aktīvam kontam.",
-    "walletLabel": "Stellar publiskā atslēga",
-    "connectWallet": "Savienot maku",
-    "walletVerified": "Maks verificēts — aktīvs Stellar tīklā.",
-    "walletNotActivated": "Šis maks vēl nav aktīvs Stellar tīklā. Nosūtiet vismaz 1 XLM uz šo adresi, lai to aktivizētu, un mēģiniet vēlreiz.",
-    "generateLink": "Ģenerēt saiti",
-    "linkReady": "Jūsu tālākpārdevēja saite ir gatava. Kopīgojiet to jebkur.",
-    "manageHint": "Visas savas tālākpārdevēja saites varat atrast un pārvaldīt jebkurā laikā sadaļā Konts → Tālākpārdevēji.",
-    "ownContent": "Savam saturam nevar izveidot tālākpārdevēja saiti.",
-    "disabledForContent": "Autors ir atspējojis šī satura tālākpārdošanu, tāpēc saiti pašlaik nevar ģenerēt.",
-    "errors": {
-      "loadFailed": "Neizdevās ielādēt tālākpārdevēja informāciju. Mēģiniet vēlreiz.",
-      "connectFailed": "Neizdevās savienot jūsu maku. Mēģiniet vēlreiz.",
-      "copyFailed": "Neizdevās nokopēt saiti. Nokopējiet to manuāli.",
-      "generic": "Kaut kas nogāja greizi. Mēģiniet vēlreiz.",
-      "verifyFailed": "Neizdevās verificēt maku Stellar tīklā. Mēģiniet vēlreiz.",
-      "wallet_format": "Ievadiet derīgu Stellar publisko atslēgu (sākas ar G).",
-      "wallet_not_activated": "Šis maks vēl nav aktīvs Stellar tīklā. Nosūtiet vismaz 1 XLM uz šo adresi, lai to aktivizētu.",
-      "entry_not_found": "Šis saturs vairs nepastāv.",
-      "entry_not_resellable": "Šo saturu nevar tālāk pārdot.",
-      "own_content": "Savam saturam nevar izveidot tālākpārdevēja saiti.",
-      "not_found": "Tālākpārdevēja saite nav atrasta.",
-      "forbidden": "Lai turpinātu, piesakieties."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Manas tālākpārdevēja saites",
-    "subtitle": "Saturs, ko jūs tālāk pārdodat. Kopīgojiet šīs saites, lai nopelnītu komisiju par katru pārdošanu.",
-    "empty": "Jums vēl nav nevienas tālākpārdevēja saites.",
-    "emptyHint": "Atveriet jebkuru maksas saturu un pieskarieties „NOPELNIET LUMENS“, lai izveidotu savu pirmo saiti.",
-    "loginRequired": "Piesakieties, lai skatītu savas tālākpārdevēja saites.",
-    "commission": "Komisija",
-    "payoutWallet": "Izmaksu maks",
-    "changeWallet": "Mainīt maku",
-    "useConnected": "Izmantot savienoto maku",
-    "saveWallet": "Saglabāt",
-    "cancel": "Atcelt",
-    "copyLink": "Kopēt saiti",
-    "linkCopied": "Saite nokopēta",
-    "walletUpdated": "Izmaksu maks atjaunināts",
-    "resaleDisabled": "Tālākpārdošana atspējota",
-    "resaleDisabledHint": "Autors atspējoja šī satura tālākpārdošanu. Saite joprojām atver saturu, bet jaunas pārdošanas nenopelnīs komisiju.",
-    "openContent": "Atvērt saturu",
-    "loadError": "Neizdevās ielādēt jūsu tālākpārdevēja saites.",
-    "retry": "Mēģināt vēlreiz"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

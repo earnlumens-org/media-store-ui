@@ -25,8 +25,13 @@
     "fieldAccent": "Culoare de accent (opțional)",
     "acceptTerms": "Accept termenii francizei, inclusiv comisionul afișat mai sus.",
     "createCta": "Creează franciza mea",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Franciza ta este activă!",
     "savedOk": "Branding actualizat",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Salvează modificările",
     "brandingTitle": "Branding-ul magazinului",
     "previewTitle": "Previzualizare",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Acest marketplace nu oferă francize.",
       "franchises_paused": "Înscrierile pentru noi francize sunt suspendate momentan.",
       "user_banned": "Nu poți crea o franciză pe acest marketplace.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Alege o adresă pentru magazin.",
       "slug_format": "Folosește 3–30 de litere mici, cifre sau cratime.",
       "slug_taken": "Această adresă de magazin este deja ocupată.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Acest portofel nu este încă activ pe rețeaua Stellar. Trimite cel puțin 1 XLM la această adresă pentru a-l activa."
     }
   },
+  "Reseller": {
+    "title": "Câștigă Lumens",
+    "cta": "CÂȘTIGĂ LUMENS",
+    "intro": "Distribuie acest conținut publicului tău și câștigă un comision de fiecare dată când cineva cumpără prin linkul tău.",
+    "yourCommission": "Comisionul tău",
+    "commissionOrientative": "Această rată este orientativă. Comisionul tău real este calculat în momentul fiecărei vânzări. Valoarea curentă este afișată mereu în Cont → Revânzători.",
+    "payoutWallet": "Portofel de plată",
+    "walletHint": "Portofelul Stellar către care va fi trimis comisionul tău. Trebuie să fie un cont activ.",
+    "walletLabel": "Cheie publică Stellar",
+    "connectWallet": "Conectează portofelul",
+    "walletVerified": "Portofel verificat — activ în rețeaua Stellar.",
+    "walletNotActivated": "Acest portofel nu este încă activ în rețeaua Stellar. Trimite cel puțin 1 XLM la această adresă pentru a-l activa, apoi încearcă din nou.",
+    "generateLink": "Generează link",
+    "linkReady": "Linkul tău de revânzător este gata. Distribuie-l oriunde.",
+    "manageHint": "Poți găsi și gestiona toate linkurile tale de revânzător oricând în Cont → Revânzători.",
+    "ownContent": "Nu poți crea un link de revânzător pentru propriul conținut.",
+    "disabledForContent": "Creatorul a dezactivat revânzarea pentru acest conținut, deci nu se poate genera un link acum.",
+    "errors": {
+      "loadFailed": "Nu s-au putut încărca detaliile revânzătorului. Încearcă din nou.",
+      "connectFailed": "Nu s-a putut conecta portofelul tău. Încearcă din nou.",
+      "copyFailed": "Nu s-a putut copia linkul. Copiază-l manual.",
+      "generic": "Ceva nu a mers bine. Încearcă din nou.",
+      "verifyFailed": "Nu s-a putut verifica portofelul în rețeaua Stellar. Încearcă din nou.",
+      "wallet_format": "Introdu o cheie publică Stellar validă (începe cu G).",
+      "wallet_not_activated": "Acest portofel nu este încă activ în rețeaua Stellar. Trimite cel puțin 1 XLM la această adresă pentru a-l activa.",
+      "entry_not_found": "Acest conținut nu mai există.",
+      "entry_not_resellable": "Acest conținut nu poate fi revândut.",
+      "own_content": "Nu poți crea un link de revânzător pentru propriul conținut.",
+      "not_found": "Linkul de revânzător nu a fost găsit.",
+      "forbidden": "Autentifică-te pentru a continua."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Linkurile mele de revânzător",
+    "subtitle": "Conținut pe care îl revinzi. Distribuie aceste linkuri pentru a câștiga un comision la fiecare vânzare.",
+    "empty": "Nu ai încă niciun link de revânzător.",
+    "emptyHint": "Deschide orice conținut plătit și apasă „CÂȘTIGĂ LUMENS” pentru a crea primul tău link.",
+    "loginRequired": "Autentifică-te pentru a vedea linkurile tale de revânzător.",
+    "commission": "Comision",
+    "payoutWallet": "Portofel de plată",
+    "changeWallet": "Schimbă portofelul",
+    "useConnected": "Folosește portofelul conectat",
+    "saveWallet": "Salvează",
+    "cancel": "Anulează",
+    "copyLink": "Copiază linkul",
+    "linkCopied": "Link copiat",
+    "walletUpdated": "Portofel de plată actualizat",
+    "resaleDisabled": "Revânzare dezactivată",
+    "resaleDisabledHint": "Creatorul a dezactivat revânzarea pentru acest conținut. Linkul deschide în continuare conținutul, dar vânzările noi nu vor genera comision.",
+    "openContent": "Deschide conținutul",
+    "loadError": "Nu s-au putut încărca linkurile tale de revânzător.",
+    "retry": "Reîncearcă"
+  },
   "TenantNotFound": {
     "title": "Acest tenant nu există",
     "body": "Subdomeniul pe care încerci să-l accesezi nu corespunde niciunui marketplace activ pe EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Mergi la earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens folosește un sistem de 3 avertismente inspirat de cele mai mari platforme video. Fiecare încălcare este analizată de un moderator uman înainte de a fi înregistrat un avertisment.",
@@ -129,6 +222,10 @@
     "includeMulti": "Include conținut fără limbă",
     "includeMultiHint": "Conținut fără o limbă dominantă: muzică instrumentală, imagini/artă abstractă sau material care amestecă mai multe limbi aproximativ egal. Recomandat.",
     "warnEmpty": "Fără nicio limbă selectată și cu conținutul fără limbă dezactivat, feed-ul tău ar fi gol. Alege cel puțin o limbă sau activează conținutul fără limbă.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} limbi",
     "gridChipTooltip": "Această grilă este filtrată după limba conținutului. Apasă pentru a schimba.",
     "emptyByLanguageTitle": "Niciun conținut în limbile tale",
@@ -148,6 +245,8 @@
     "themes": "Teme",
     "close": "Închide",
     "cancel": "Anulează",
+    "copy": "Copiază",
+    "copied": "Copiat",
     "pleaseWait": "Te rugăm să aștepți",
     "operationFailedPleaseTryAgain": "Operațiunea a eșuat. Te rugăm să încerci din nou",
     "save": "Salvează",
@@ -229,6 +328,8 @@
     "titleAZ": "Titlu A-Z",
     "noItemsMatchFilters": "Niciun element nu corespunde filtrelor tale",
     "collectionEmpty": "Această colecție este goală",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Șterge filtrele",
     "aboutThisCollection": "Despre această colecție",
     "total": "total",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Eliminat din favorite",
     "linkCopied": "Link copiat în clipboard",
     "tooManyRequests": "Prea multe cereri. Te rugăm să aștepți un moment și să încerci din nou.",
-    "copy": "Copiază",
-    "copied": "Copiat",
     "installBannerTitle": "Instalați {name}",
     "installBannerSubtitle": "Intrați cu o singură atingere",
-    "installBannerCta": "Instalare"
+    "installBannerCta": "Instalare",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Selector de teme",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Reguli pentru publicarea de conținut în tenantul principal și în viitoarele instanțe",
     "myFranchise": "Franciza mea",
     "myFranchiseHint": "Deschide și gestionează-ți propriul magazin sub acest marketplace",
+    "myResellerLinks": "Revânzători",
+    "myResellerLinksHint": "Gestionează conținutul pe care îl revinzi și linkurile tale de comision",
     "badgeSection": "Acreditare albastră",
     "badgeActive": "Acreditarea ta albastră este activă",
     "badgeType": "Tip de acreditare",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Fără expirare",
     "badgeNone": "Încă nu ai o acreditare albastră activă",
     "badgeNoneHint": "Activează-ți acreditarea albastră pentru a solicita crearea unui tenant și a accesa instrumente avansate.",
-    "badgeGetAccess": "Activează acreditarea albastră",
-    "myResellerLinks": "Revânzători",
-    "myResellerLinksHint": "Gestionează conținutul pe care îl revinzi și linkurile tale de comision"
+    "badgeGetAccess": "Activează acreditarea albastră"
   },
   "AppBar": {
     "home": "Acasă",
@@ -604,6 +705,17 @@
       "goToWallet": "Mergi la portofel",
       "addAnother": "Adaugă alt portofel"
     },
+    "reseller": {
+      "title": "Revânzători",
+      "hint": "Permite altora să distribuie conținutul tău și să câștige un comision la fiecare vânzare, luat din partea ta.",
+      "commissionLabel": "Comision revânzător",
+      "commissionHint": "Între 5% și 20% din prețul total. Implicit 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Încarcă",
       "uploading": "Se încarcă...",
@@ -657,12 +769,6 @@
       "title": "Încărcare completă!",
       "draftMessage": "{type} a fost salvat ca schiță. Îl poți edita sau trimite oricând din Creator Studio.",
       "reviewMessage": "{type} a fost trimis spre revizuire. Vei fi notificat odată ce este aprobat."
-    },
-    "reseller": {
-      "title": "Revânzători",
-      "hint": "Permite altora să distribuie conținutul tău și să câștige un comision la fiecare vânzare, luat din partea ta.",
-      "commissionLabel": "Comision revânzător",
-      "commissionHint": "Între 5% și 20% din prețul total. Implicit 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Încearcă din nou",
     "walletNotActivated": "Portofelul tău nu este încă activ pe rețeaua Stellar. Trimite cel puțin 1 XLM pentru a-l activa înainte de a face o achiziție.",
     "contentWalletInactive": "Acest conținut nu poate fi cumpărat momentan: unul dintre portofelele sale de plată nu mai este activ pe rețeaua Stellar. Te rugăm să încerci din nou mai târziu.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Mergi la portofel",
     "paymentInProgress": "Plata ta anterioară este încă în curs de confirmare pe rețeaua Stellar. Te rugăm să aștepți câteva minute și să încerci din nou.",
     "walletAccountMismatch": "Portofelul a semnat cu un cont diferit de cel selectat. Comută la contul selectat în portofelul tău și încearcă din nou.",
     "walletReconnectRequired": "Sesiunea portofelului tău a expirat sau este indisponibilă. Te rugăm să-ți reconectezi portofelul și să încerci din nou.",
     "franchiseSelfPurchase": "Proprietarii de francize nu pot cumpăra prin propria franciză. Te rugăm să cumperi din magazinul principal.",
     "confirmingPayment": "Se confirmă plata ta pe rețeaua Stellar… De obicei durează câteva secunde.",
-    "paymentConfirmTimeout": "Nu am putut confirma încă plata ta. Dacă a fost procesată, conținutul tău se va debloca automat în câteva minute."
+    "paymentConfirmTimeout": "Nu am putut confirma încă plata ta. Dacă a fost procesată, conținutul tău se va debloca automat în câteva minute.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Încă niciun favorit",
@@ -830,16 +940,20 @@
       "delete": "Șterge",
       "restoreDeleted": "Restaurează",
       "submitReview": "Trimite spre revizuire",
+      "resellerSettings": "Setări revânzători",
       "publish": "Publică",
       "publishSubtitle": "Fă-l vizibil pe profilul tău",
       "transcodingDisabled": "Disponibil odată ce se termină transcodarea",
       "transcodingError": "Nu se poate edita sau publica în timp ce videoclipul se transcodează. Te rugăm să încerci din nou când se termină.",
       "viewFeedback": "Vezi motivul respingerii",
       "publishSuccess": "Intrare publicată cu succes",
-      "publishError": "Publicarea intrării a eșuat. Te rugăm să încerci din nou.",
-      "resellerSettings": "Setări revânzători"
+      "publishError": "Publicarea intrării a eșuat. Te rugăm să încerci din nou."
     },
     "approvedHint": "Aprobat · gata de publicare (încă nevizibil)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Editează intrarea",
     "editSuccess": "Intrare actualizată cu succes",
     "editError": "Actualizarea intrării a eșuat. Te rugăm să încerci din nou.",
@@ -1056,6 +1170,64 @@
       "views": "Cele mai vizionate"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Trimite un bacșiș",
     "heading": "Susține creatorul",
@@ -1074,57 +1246,15 @@
     "done": "Gata",
     "processing": "Se trimite bacșișul tău…"
   },
-  "Reseller": {
-    "title": "Câștigă Lumens",
-    "cta": "CÂȘTIGĂ LUMENS",
-    "intro": "Distribuie acest conținut publicului tău și câștigă un comision de fiecare dată când cineva cumpără prin linkul tău.",
-    "yourCommission": "Comisionul tău",
-    "commissionOrientative": "Această rată este orientativă. Comisionul tău real este calculat în momentul fiecărei vânzări. Valoarea curentă este afișată mereu în Cont → Revânzători.",
-    "payoutWallet": "Portofel de plată",
-    "walletHint": "Portofelul Stellar către care va fi trimis comisionul tău. Trebuie să fie un cont activ.",
-    "walletLabel": "Cheie publică Stellar",
-    "connectWallet": "Conectează portofelul",
-    "walletVerified": "Portofel verificat — activ în rețeaua Stellar.",
-    "walletNotActivated": "Acest portofel nu este încă activ în rețeaua Stellar. Trimite cel puțin 1 XLM la această adresă pentru a-l activa, apoi încearcă din nou.",
-    "generateLink": "Generează link",
-    "linkReady": "Linkul tău de revânzător este gata. Distribuie-l oriunde.",
-    "manageHint": "Poți găsi și gestiona toate linkurile tale de revânzător oricând în Cont → Revânzători.",
-    "ownContent": "Nu poți crea un link de revânzător pentru propriul conținut.",
-    "disabledForContent": "Creatorul a dezactivat revânzarea pentru acest conținut, deci nu se poate genera un link acum.",
-    "errors": {
-      "loadFailed": "Nu s-au putut încărca detaliile revânzătorului. Încearcă din nou.",
-      "connectFailed": "Nu s-a putut conecta portofelul tău. Încearcă din nou.",
-      "copyFailed": "Nu s-a putut copia linkul. Copiază-l manual.",
-      "generic": "Ceva nu a mers bine. Încearcă din nou.",
-      "verifyFailed": "Nu s-a putut verifica portofelul în rețeaua Stellar. Încearcă din nou.",
-      "wallet_format": "Introdu o cheie publică Stellar validă (începe cu G).",
-      "wallet_not_activated": "Acest portofel nu este încă activ în rețeaua Stellar. Trimite cel puțin 1 XLM la această adresă pentru a-l activa.",
-      "entry_not_found": "Acest conținut nu mai există.",
-      "entry_not_resellable": "Acest conținut nu poate fi revândut.",
-      "own_content": "Nu poți crea un link de revânzător pentru propriul conținut.",
-      "not_found": "Linkul de revânzător nu a fost găsit.",
-      "forbidden": "Autentifică-te pentru a continua."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Linkurile mele de revânzător",
-    "subtitle": "Conținut pe care îl revinzi. Distribuie aceste linkuri pentru a câștiga un comision la fiecare vânzare.",
-    "empty": "Nu ai încă niciun link de revânzător.",
-    "emptyHint": "Deschide orice conținut plătit și apasă „CÂȘTIGĂ LUMENS” pentru a crea primul tău link.",
-    "loginRequired": "Autentifică-te pentru a vedea linkurile tale de revânzător.",
-    "commission": "Comision",
-    "payoutWallet": "Portofel de plată",
-    "changeWallet": "Schimbă portofelul",
-    "useConnected": "Folosește portofelul conectat",
-    "saveWallet": "Salvează",
-    "cancel": "Anulează",
-    "copyLink": "Copiază linkul",
-    "linkCopied": "Link copiat",
-    "walletUpdated": "Portofel de plată actualizat",
-    "resaleDisabled": "Revânzare dezactivată",
-    "resaleDisabledHint": "Creatorul a dezactivat revânzarea pentru acest conținut. Linkul deschide în continuare conținutul, dar vânzările noi nu vor genera comision.",
-    "openContent": "Deschide conținutul",
-    "loadError": "Nu s-au putut încărca linkurile tale de revânzător.",
-    "retry": "Reîncearcă"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

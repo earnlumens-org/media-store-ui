@@ -25,8 +25,13 @@
     "fieldAccent": "აქცენტის ფერი (სურვილისამებრ)",
     "acceptTerms": "მე ვეთანხმები ფრენჩაიზის პირობებს, მათ შორის ზემოთ ნაჩვენები საკომისიოს.",
     "createCta": "შექმენით ჩემი ფრენჩაიზია",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "თქვენი ფრენჩაიზია ცოცხალია!",
     "savedOk": "ბრენდინგი განახლებულია",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "ცვლილებების შენახვა",
     "brandingTitle": "ვიტრინის ბრენდინგი",
     "previewTitle": "გადახედვა",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "ეს ბაზარი არ გთავაზობთ ფრენჩაიზებს.",
       "franchises_paused": "ახალი ფრენჩაიზის რეგისტრაცია შეჩერებულია ახლავე.",
       "user_banned": "თქვენ არ შეგიძლიათ შექმნათ ფრენჩაიზია ამ ბაზარზე.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "აირჩიეთ ვიტრინის მისამართი.",
       "slug_format": "გამოიყენეთ 3-30 პატარა ასო, რიცხვი ან დეფისი.",
       "slug_taken": "ეს ვიტრინის მისამართი უკვე აღებულია.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "ეს საფულე ჯერ არ არის აქტიური Stellar ქსელში. გააგზავნეთ მინიმუმ 1 XLM ამ მისამართზე მის გასააქტიურებლად."
     }
   },
+  "Reseller": {
+    "title": "გამოიმუშავეთ Lumens",
+    "cta": "გამოიმუშავეთ LUMENS",
+    "intro": "გააზიარეთ ეს კონტენტი თქვენს აუდიტორიასთან და გამოიმუშავეთ საკომისიო ყოველ ჯერზე, როცა ვინმე ყიდულობს თქვენი ბმულით.",
+    "yourCommission": "თქვენი საკომისიო",
+    "commissionOrientative": "ეს განაკვეთი საორიენტაციოა. თქვენი რეალური საკომისიო გამოითვლება ყოველი გაყიდვის მომენტში. მიმდინარე მნიშვნელობა ყოველთვის ნაჩვენებია გვერდზე ანგარიში → გადამყიდველები.",
+    "payoutWallet": "გადახდის საფულე",
+    "walletHint": "Stellar-ის საფულე, სადაც გაიგზავნება თქვენი საკომისიო. ეს უნდა იყოს აქტიური ანგარიში.",
+    "walletLabel": "Stellar-ის საჯარო გასაღები",
+    "connectWallet": "საფულის დაკავშირება",
+    "walletVerified": "საფულე დადასტურებულია — აქტიურია Stellar-ის ქსელში.",
+    "walletNotActivated": "ეს საფულე ჯერ არ არის აქტიური Stellar-ის ქსელში. გააგზავნეთ მინიმუმ 1 XLM ამ მისამართზე მის გასააქტიურებლად, შემდეგ სცადეთ თავიდან.",
+    "generateLink": "ბმულის შექმნა",
+    "linkReady": "თქვენი გადამყიდველის ბმული მზადაა. გააზიარეთ ის ნებისმიერ ადგილას.",
+    "manageHint": "ყველა თქვენი გადამყიდველის ბმულის ნახვა და მართვა ნებისმიერ დროს შეგიძლიათ გვერდზე ანგარიში → გადამყიდველები.",
+    "ownContent": "თქვენ ვერ შექმნით გადამყიდველის ბმულს საკუთარი კონტენტისთვის.",
+    "disabledForContent": "შემქმნელმა გამორთო ამ კონტენტის გადაყიდვა, ამიტომ ბმულის შექმნა ამჟამად შეუძლებელია.",
+    "errors": {
+      "loadFailed": "გადამყიდველის დეტალების ჩატვირთვა ვერ მოხერხდა. სცადეთ თავიდან.",
+      "connectFailed": "თქვენი საფულის დაკავშირება ვერ მოხერხდა. სცადეთ თავიდან.",
+      "copyFailed": "ბმულის კოპირება ვერ მოხერხდა. დააკოპირეთ ხელით.",
+      "generic": "რაღაც შეცდომა მოხდა. სცადეთ თავიდან.",
+      "verifyFailed": "საფულის დადასტურება Stellar-ის ქსელში ვერ მოხერხდა. სცადეთ თავიდან.",
+      "wallet_format": "შეიყვანეთ Stellar-ის სწორი საჯარო გასაღები (იწყება G-ით).",
+      "wallet_not_activated": "ეს საფულე ჯერ არ არის აქტიური Stellar-ის ქსელში. გააგზავნეთ მინიმუმ 1 XLM ამ მისამართზე მის გასააქტიურებლად.",
+      "entry_not_found": "ეს კონტენტი აღარ არსებობს.",
+      "entry_not_resellable": "ამ კონტენტის გადაყიდვა შეუძლებელია.",
+      "own_content": "თქვენ ვერ შექმნით გადამყიდველის ბმულს საკუთარი კონტენტისთვის.",
+      "not_found": "გადამყიდველის ბმული ვერ მოიძებნა.",
+      "forbidden": "გასაგრძელებლად შედით სისტემაში."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "ჩემი გადამყიდველის ბმულები",
+    "subtitle": "კონტენტი, რომელსაც გადაყიდით. გააზიარეთ ეს ბმულები, რომ ყოველ გაყიდვაზე საკომისიო გამოიმუშაოთ.",
+    "empty": "ჯერ არ გაქვთ გადამყიდველის ბმულები.",
+    "emptyHint": "გახსენით ნებისმიერი ფასიანი კონტენტი და შეეხეთ „გამოიმუშავეთ LUMENS“-ს პირველი ბმულის შესაქმნელად.",
+    "loginRequired": "შედით სისტემაში თქვენი გადამყიდველის ბმულების სანახავად.",
+    "commission": "საკომისიო",
+    "payoutWallet": "გადახდის საფულე",
+    "changeWallet": "საფულის შეცვლა",
+    "useConnected": "დაკავშირებული საფულის გამოყენება",
+    "saveWallet": "შენახვა",
+    "cancel": "გაუქმება",
+    "copyLink": "ბმულის კოპირება",
+    "linkCopied": "ბმული დაკოპირდა",
+    "walletUpdated": "გადახდის საფულე განახლდა",
+    "resaleDisabled": "გადაყიდვა გამორთულია",
+    "resaleDisabledHint": "შემქმნელმა გამორთო ამ კონტენტის გადაყიდვა. ბმული კვლავ ხსნის კონტენტს, მაგრამ ახალი გაყიდვები საკომისიოს ვერ მოიტანს.",
+    "openContent": "კონტენტის გახსნა",
+    "loadError": "თქვენი გადამყიდველის ბმულების ჩატვირთვა ვერ მოხერხდა.",
+    "retry": "თავიდან ცდა"
+  },
   "TenantNotFound": {
     "title": "ეს დამქირავებელი არ არსებობს",
     "body": "ქვედომენი, რომლის მიღწევასაც ცდილობთ, არ ემთხვევა არცერთ აქტიურ ბაზარს EarnLumens-ზე.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "გადადით gainlumens.org-ზე"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens იყენებს 3 დარტყმის სისტემას, რომელიც შთაგონებულია უდიდესი ვიდეო პლატფორმებით. ყოველი დარღვევა განიხილება მოდერატორის მიერ გაფიცვის დაფიქსირებამდე.",
@@ -129,6 +222,10 @@
     "includeMulti": "ჩართეთ ენობრივი შინაარსი",
     "includeMultiHint": "კონტენტი დომინანტური ენის გარეშე: ინსტრუმენტული მუსიკა, აბსტრაქტული სურათები/ხელოვნება ან მასალა, რომელიც უხეშად აერთიანებს რამდენიმე ენას. რეკომენდირებულია.",
     "warnEmpty": "არჩეული ენების არარსებობის შემთხვევაში და გამორთული კონტენტის გარეშე, თქვენი არხი ცარიელი იქნება. აირჩიეთ მინიმუმ ერთი ენა ან ჩართეთ უენო კონტენტი.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} ენა",
     "gridChipTooltip": "ეს ბადე იფილტრება შინაარსის ენის მიხედვით. დააწკაპუნეთ შესაცვლელად.",
     "emptyByLanguageTitle": "თქვენს ენებზე კონტენტი არ არის",
@@ -148,6 +245,8 @@
     "themes": "თემები",
     "close": "დახურვა",
     "cancel": "გაუქმება",
+    "copy": "კოპირება",
+    "copied": "დაკოპირდა",
     "pleaseWait": "გთხოვთ დაელოდოთ",
     "operationFailedPleaseTryAgain": "ოპერაცია ჩაიშალა. გთხოვთ, სცადოთ ხელახლა",
     "save": "შენახვა",
@@ -229,6 +328,8 @@
     "titleAZ": "სათაური A-Z",
     "noItemsMatchFilters": "არცერთი ელემენტი არ შეესაბამება თქვენს ფილტრებს",
     "collectionEmpty": "ეს კოლექცია ცარიელია",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "ფილტრების გასუფთავება",
     "aboutThisCollection": "ამ კოლექციის შესახებ",
     "total": "სულ",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "ამოღებულია რჩეულებიდან",
     "linkCopied": "ბმული კოპირებულია ბუფერში",
     "tooManyRequests": "ძალიან ბევრი მოთხოვნა. გთხოვთ, დაელოდოთ ცოტა ხანს და სცადოთ ხელახლა.",
-    "copy": "კოპირება",
-    "copied": "დაკოპირდა",
     "installBannerTitle": "დააინსტალირეთ {name}",
     "installBannerSubtitle": "შედით ერთი შეხებით",
-    "installBannerCta": "ინსტალაცია"
+    "installBannerCta": "ინსტალაცია",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "თემის ამომრჩევი",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "ძირითადი მოიჯარე და სამომავლო ინსტანციებში შინაარსის გამოქვეყნების წესები",
     "myFranchise": "ჩემი ფრანშიზა",
     "myFranchiseHint": "გახსენით და მართეთ თქვენი საკუთარი ვიტრინა ამ ბაზრის ქვეშ",
+    "myResellerLinks": "გადამყიდველები",
+    "myResellerLinksHint": "მართეთ კონტენტი, რომელსაც გადაყიდით, და თქვენი საკომისიო ბმულები",
     "badgeSection": "ლურჯი რწმუნებათა სიგელები",
     "badgeActive": "თქვენი ლურჯი რწმუნებათა სიგელები აქტიურია",
     "badgeType": "რწმუნებათა სიგელის ტიპი",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "ვადის გასვლის გარეშე",
     "badgeNone": "თქვენ ჯერ არ გაქვთ აქტიური ლურჯი რწმუნებათა სიგელები",
     "badgeNoneHint": "გაააქტიურეთ თქვენი ლურჯი რწმუნებათა სიგელები მოითხოვეთ მოიჯარეების შექმნა და წვდომა გაფართოებულ ინსტრუმენტებზე.",
-    "badgeGetAccess": "გააქტიურეთ ლურჯი სერთიფიკატი",
-    "myResellerLinks": "გადამყიდველები",
-    "myResellerLinksHint": "მართეთ კონტენტი, რომელსაც გადაყიდით, და თქვენი საკომისიო ბმულები"
+    "badgeGetAccess": "გააქტიურეთ ლურჯი სერთიფიკატი"
   },
   "AppBar": {
     "home": "მთავარი",
@@ -604,6 +705,17 @@
       "goToWallet": "გადადით Wallet-ზე",
       "addAnother": "დაამატეთ კიდევ ერთი საფულე"
     },
+    "reseller": {
+      "title": "გადამყიდველები",
+      "hint": "მიეცით სხვებს საშუალება, გააზიარონ თქვენი კონტენტი და ყოველ გაყიდვაზე მიიღონ საკომისიო, რომელიც თქვენი წილიდან იქვითება.",
+      "commissionLabel": "გადამყიდველის საკომისიო",
+      "commissionHint": "მთლიანი ფასის 5%-დან 20%-მდე. ნაგულისხმევი 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "ატვირთვა",
       "uploading": "მიმდინარეობს ატვირთვა...",
@@ -657,12 +769,6 @@
       "title": "ატვირთვა დასრულდა!",
       "draftMessage": "თქვენი {type} შენახულია მონახაზად. შეგიძლიათ დაარედაქტიროთ ან გაგზავნოთ ნებისმიერ დროს Creator Studio-დან.",
       "reviewMessage": "თქვენი {type} გაგზავნილია განსახილველად. თქვენ მიიღებთ შეტყობინებას მისი დამტკიცების შემდეგ."
-    },
-    "reseller": {
-      "title": "გადამყიდველები",
-      "hint": "მიეცით სხვებს საშუალება, გააზიარონ თქვენი კონტენტი და ყოველ გაყიდვაზე მიიღონ საკომისიო, რომელიც თქვენი წილიდან იქვითება.",
-      "commissionLabel": "გადამყიდველის საკომისიო",
-      "commissionHint": "მთლიანი ფასის 5%-დან 20%-მდე. ნაგულისხმევი 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "სცადეთ ხელახლა",
     "walletNotActivated": "თქვენი საფულე ჯერ არ არის აქტიური Stellar ქსელში. გააგზავნეთ მინიმუმ 1 XLM გასააქტიურებლად შესყიდვის დაწყებამდე.",
     "contentWalletInactive": "ამ კონტენტის შეძენა ამჟამად შეუძლებელია: მისი ერთ-ერთი გადახდის საფულე აღარ არის აქტიური Stellar ქსელში. გთხოვთ, სცადოთ მოგვიანებით.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "გადადით Wallet-ზე",
     "paymentInProgress": "თქვენი წინა გადახდა კვლავ დადასტურებულია Stellar ქსელში. გთხოვთ, დაელოდოთ რამდენიმე წუთს და სცადოთ ხელახლა.",
     "walletAccountMismatch": "საფულე ხელმოწერილია სხვა ანგარიშით, ვიდრე არჩეული. გადაერთეთ არჩეულ ანგარიშზე თქვენს საფულეში და სცადეთ ხელახლა.",
     "walletReconnectRequired": "თქვენი საფულის სესიას ვადა გაუვიდა ან მიუწვდომელია. გთხოვთ, ხელახლა შეაერთოთ თქვენი საფულე და სცადოთ ხელახლა.",
     "franchiseSelfPurchase": "ფრენჩაიზის მფლობელებს არ შეუძლიათ ყიდვა საკუთარი ფრენჩაიზის საშუალებით. ამის ნაცვლად, გთხოვთ, შეიძინოთ მთავარი მაღაზიიდან.",
     "confirmingPayment": "მიმდინარეობს თქვენი გადახდის დადასტურება Stellar ქსელში... ამას ჩვეულებრივ რამდენიმე წამი სჭირდება.",
-    "paymentConfirmTimeout": "ჩვენ ჯერ ვერ დავადასტურეთ თქვენი გადახდა. თუ ეს მოხდა, თქვენი კონტენტი ავტომატურად განიბლოკება რამდენიმე წუთში."
+    "paymentConfirmTimeout": "ჩვენ ჯერ ვერ დავადასტურეთ თქვენი გადახდა. თუ ეს მოხდა, თქვენი კონტენტი ავტომატურად განიბლოკება რამდენიმე წუთში.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "ჯერ არ არის რჩეული",
@@ -830,16 +940,20 @@
       "delete": "წაშლა",
       "restoreDeleted": "აღდგენა",
       "submitReview": "გაგზავნეთ განსახილველად",
+      "resellerSettings": "გადამყიდველის პარამეტრები",
       "publish": "გამოაქვეყნეთ",
       "publishSubtitle": "გახადეთ ის ხილული თქვენს პროფილზე",
       "transcodingDisabled": "ხელმისაწვდომია ტრანსკოდირების დასრულების შემდეგ",
       "transcodingError": "ვიდეოს ტრანსკოდირებისას შეუძლებელია რედაქტირება ან გამოქვეყნება. გთხოვთ, სცადოთ ხელახლა, როდესაც ის დასრულდება.",
       "viewFeedback": "იხილეთ უარის მიზეზი",
       "publishSuccess": "ჩანაწერი წარმატებით გამოქვეყნდა",
-      "publishError": "ჩანაწერის გამოქვეყნება ვერ მოხერხდა. გთხოვთ, სცადოთ ხელახლა.",
-      "resellerSettings": "გადამყიდველის პარამეტრები"
+      "publishError": "ჩანაწერის გამოქვეყნება ვერ მოხერხდა. გთხოვთ, სცადოთ ხელახლა."
     },
     "approvedHint": "დამტკიცებულია · მზად არის გამოსაქვეყნებლად (ჯერ არ ჩანს)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "ჩანაწერის რედაქტირება",
     "editSuccess": "ჩანაწერი წარმატებით განახლდა",
     "editError": "ჩანაწერის განახლება ვერ მოხერხდა. გთხოვთ, სცადოთ ხელახლა.",
@@ -1056,6 +1170,64 @@
       "views": "ყველაზე ნახული"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "გაგზავნეთ წვერი",
     "heading": "მხარი დაუჭირეთ შემოქმედს",
@@ -1074,57 +1246,15 @@
     "done": "შესრულებულია",
     "processing": "იგზავნება თქვენი რჩევა…"
   },
-  "Reseller": {
-    "title": "გამოიმუშავეთ Lumens",
-    "cta": "გამოიმუშავეთ LUMENS",
-    "intro": "გააზიარეთ ეს კონტენტი თქვენს აუდიტორიასთან და გამოიმუშავეთ საკომისიო ყოველ ჯერზე, როცა ვინმე ყიდულობს თქვენი ბმულით.",
-    "yourCommission": "თქვენი საკომისიო",
-    "commissionOrientative": "ეს განაკვეთი საორიენტაციოა. თქვენი რეალური საკომისიო გამოითვლება ყოველი გაყიდვის მომენტში. მიმდინარე მნიშვნელობა ყოველთვის ნაჩვენებია გვერდზე ანგარიში → გადამყიდველები.",
-    "payoutWallet": "გადახდის საფულე",
-    "walletHint": "Stellar-ის საფულე, სადაც გაიგზავნება თქვენი საკომისიო. ეს უნდა იყოს აქტიური ანგარიში.",
-    "walletLabel": "Stellar-ის საჯარო გასაღები",
-    "connectWallet": "საფულის დაკავშირება",
-    "walletVerified": "საფულე დადასტურებულია — აქტიურია Stellar-ის ქსელში.",
-    "walletNotActivated": "ეს საფულე ჯერ არ არის აქტიური Stellar-ის ქსელში. გააგზავნეთ მინიმუმ 1 XLM ამ მისამართზე მის გასააქტიურებლად, შემდეგ სცადეთ თავიდან.",
-    "generateLink": "ბმულის შექმნა",
-    "linkReady": "თქვენი გადამყიდველის ბმული მზადაა. გააზიარეთ ის ნებისმიერ ადგილას.",
-    "manageHint": "ყველა თქვენი გადამყიდველის ბმულის ნახვა და მართვა ნებისმიერ დროს შეგიძლიათ გვერდზე ანგარიში → გადამყიდველები.",
-    "ownContent": "თქვენ ვერ შექმნით გადამყიდველის ბმულს საკუთარი კონტენტისთვის.",
-    "disabledForContent": "შემქმნელმა გამორთო ამ კონტენტის გადაყიდვა, ამიტომ ბმულის შექმნა ამჟამად შეუძლებელია.",
-    "errors": {
-      "loadFailed": "გადამყიდველის დეტალების ჩატვირთვა ვერ მოხერხდა. სცადეთ თავიდან.",
-      "connectFailed": "თქვენი საფულის დაკავშირება ვერ მოხერხდა. სცადეთ თავიდან.",
-      "copyFailed": "ბმულის კოპირება ვერ მოხერხდა. დააკოპირეთ ხელით.",
-      "generic": "რაღაც შეცდომა მოხდა. სცადეთ თავიდან.",
-      "verifyFailed": "საფულის დადასტურება Stellar-ის ქსელში ვერ მოხერხდა. სცადეთ თავიდან.",
-      "wallet_format": "შეიყვანეთ Stellar-ის სწორი საჯარო გასაღები (იწყება G-ით).",
-      "wallet_not_activated": "ეს საფულე ჯერ არ არის აქტიური Stellar-ის ქსელში. გააგზავნეთ მინიმუმ 1 XLM ამ მისამართზე მის გასააქტიურებლად.",
-      "entry_not_found": "ეს კონტენტი აღარ არსებობს.",
-      "entry_not_resellable": "ამ კონტენტის გადაყიდვა შეუძლებელია.",
-      "own_content": "თქვენ ვერ შექმნით გადამყიდველის ბმულს საკუთარი კონტენტისთვის.",
-      "not_found": "გადამყიდველის ბმული ვერ მოიძებნა.",
-      "forbidden": "გასაგრძელებლად შედით სისტემაში."
-    }
-  },
-  "ResellerLinks": {
-    "title": "ჩემი გადამყიდველის ბმულები",
-    "subtitle": "კონტენტი, რომელსაც გადაყიდით. გააზიარეთ ეს ბმულები, რომ ყოველ გაყიდვაზე საკომისიო გამოიმუშაოთ.",
-    "empty": "ჯერ არ გაქვთ გადამყიდველის ბმულები.",
-    "emptyHint": "გახსენით ნებისმიერი ფასიანი კონტენტი და შეეხეთ „გამოიმუშავეთ LUMENS“-ს პირველი ბმულის შესაქმნელად.",
-    "loginRequired": "შედით სისტემაში თქვენი გადამყიდველის ბმულების სანახავად.",
-    "commission": "საკომისიო",
-    "payoutWallet": "გადახდის საფულე",
-    "changeWallet": "საფულის შეცვლა",
-    "useConnected": "დაკავშირებული საფულის გამოყენება",
-    "saveWallet": "შენახვა",
-    "cancel": "გაუქმება",
-    "copyLink": "ბმულის კოპირება",
-    "linkCopied": "ბმული დაკოპირდა",
-    "walletUpdated": "გადახდის საფულე განახლდა",
-    "resaleDisabled": "გადაყიდვა გამორთულია",
-    "resaleDisabledHint": "შემქმნელმა გამორთო ამ კონტენტის გადაყიდვა. ბმული კვლავ ხსნის კონტენტს, მაგრამ ახალი გაყიდვები საკომისიოს ვერ მოიტანს.",
-    "openContent": "კონტენტის გახსნა",
-    "loadError": "თქვენი გადამყიდველის ბმულების ჩატვირთვა ვერ მოხერხდა.",
-    "retry": "თავიდან ცდა"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

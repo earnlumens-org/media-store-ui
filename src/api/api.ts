@@ -19,7 +19,7 @@ import {
   updateCollection,
 } from './modules/collection.api'
 import { archiveEntry, deleteEntry, getCreatorDashboardStats, getCreatorEntries, getStudioItems, restoreDeletedEntry, unarchiveEntry, updateEntryMetadata } from './modules/creator.api'
-import { getExploreFeed, getProfileFeed, getPublishedEntries, getPublishedEntriesByUser, getPublishedEntryById } from './modules/entry.api'
+import { createStreamToken, getExploreFeed, getProfileFeed, getPublishedEntries, getPublishedEntriesByUser, getPublishedEntryById } from './modules/entry.api'
 import { checkFavorite, getFavorites, removeFavorite, toggleFavorite } from './modules/favorite.api'
 import { createFranchise, getFranchiseConfig,
   getPublicFranchise,
@@ -66,6 +66,7 @@ export const api = {
     getByUser: getPublishedEntriesByUser,
     getProfileFeed,
     getExploreFeed,
+    createStreamToken,
   },
   creator: {
     getEntries: getCreatorEntries,
@@ -203,7 +204,8 @@ export {
   updateCollection,
 } from './modules/collection.api'
 export { archiveEntry, deleteEntry, getCreatorDashboardStats, getCreatorEntries, getStudioItems, restoreDeletedEntry, unarchiveEntry, updateEntryMetadata } from './modules/creator.api'
-export { getPublishedEntries, getPublishedEntriesByUser, getPublishedEntryById } from './modules/entry.api'
+export { createStreamToken, getPublishedEntries, getPublishedEntriesByUser, getPublishedEntryById } from './modules/entry.api'
+export type { StreamTokenResponseDto } from './modules/entry.api'
 export { checkFavorite, getFavorites, removeFavorite, toggleFavorite } from './modules/favorite.api'
 export { createFranchise, getFranchiseConfig, getPublicFranchise, listMyFranchises, listPublicFranchises, presignFranchiseImage, updateMyFranchise, uploadFranchiseImage } from './modules/franchise.api'
 export type { CreateFranchisePayload, FranchiseConfigDto, FranchiseImageSlot, FranchiseImageUploadInit, ManagedFranchiseDto, PublicFranchiseDto, UpdateFranchisePayload } from './modules/franchise.api'

@@ -25,8 +25,13 @@
     "fieldAccent": "Accentfarve (valgfrit)",
     "acceptTerms": "Jeg accepterer franchisevilkårene, inklusive provisionen vist ovenfor.",
     "createCta": "Opret min franchise",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Din franchise er live!",
     "savedOk": "Branding opdateret",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Gem ændringer",
     "brandingTitle": "Butiksbranding",
     "previewTitle": "Forhåndsvisning",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Denne markedsplads tilbyder ikke franchises.",
       "franchises_paused": "Nye franchise-tilmeldinger er sat på pause lige nu.",
       "user_banned": "Du kan ikke oprette en franchise på denne markedsplads.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Vælg en butiksadresse.",
       "slug_format": "Brug 3–30 små bogstaver, tal eller bindestreger.",
       "slug_taken": "Den butiksadresse er allerede taget.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Denne wallet er endnu ikke aktiv på Stellar-netværket. Send mindst 1 XLM til denne adresse for at aktivere den."
     }
   },
+  "Reseller": {
+    "title": "Tjen Lumens",
+    "cta": "TJEN LUMENS",
+    "intro": "Del dette indhold med dit publikum, og tjen provision, hver gang nogen køber via dit link.",
+    "yourCommission": "Din provision",
+    "commissionOrientative": "Denne sats er vejledende. Din faktiske provision beregnes på tidspunktet for hvert salg. Den aktuelle værdi vises altid under Konto → Forhandlere.",
+    "payoutWallet": "Udbetalingswallet",
+    "walletHint": "Den Stellar-wallet, hvortil din provision sendes. Det skal være en aktiv konto.",
+    "walletLabel": "Stellar offentlig nøgle",
+    "connectWallet": "Forbind wallet",
+    "walletVerified": "Wallet verificeret — aktiv på Stellar-netværket.",
+    "walletNotActivated": "Denne wallet er endnu ikke aktiv på Stellar-netværket. Send mindst 1 XLM til denne adresse for at aktivere den, og prøv derefter igen.",
+    "generateLink": "Generér link",
+    "linkReady": "Dit forhandlerlink er klar. Del det hvor som helst.",
+    "manageHint": "Du kan finde og administrere alle dine forhandlerlinks når som helst under Konto → Forhandlere.",
+    "ownContent": "Du kan ikke oprette et forhandlerlink til dit eget indhold.",
+    "disabledForContent": "Skaberen har deaktiveret videresalg for dette indhold, så et link kan ikke genereres lige nu.",
+    "errors": {
+      "loadFailed": "Kunne ikke indlæse forhandleroplysninger. Prøv igen.",
+      "connectFailed": "Kunne ikke forbinde din wallet. Prøv igen.",
+      "copyFailed": "Kunne ikke kopiere linket. Kopiér det manuelt.",
+      "generic": "Noget gik galt. Prøv igen.",
+      "verifyFailed": "Kunne ikke verificere wallet på Stellar-netværket. Prøv igen.",
+      "wallet_format": "Indtast en gyldig offentlig Stellar-nøgle (begynder med G).",
+      "wallet_not_activated": "Denne wallet er endnu ikke aktiv på Stellar-netværket. Send mindst 1 XLM til denne adresse for at aktivere den.",
+      "entry_not_found": "Dette indhold findes ikke længere.",
+      "entry_not_resellable": "Dette indhold kan ikke videresælges.",
+      "own_content": "Du kan ikke oprette et forhandlerlink til dit eget indhold.",
+      "not_found": "Forhandlerlink ikke fundet.",
+      "forbidden": "Log ind for at fortsætte."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Mine forhandlerlinks",
+    "subtitle": "Indhold, du videresælger. Del disse links for at tjene provision på hvert salg.",
+    "empty": "Du har endnu ingen forhandlerlinks.",
+    "emptyHint": "Åbn et hvilket som helst betalt indhold, og tryk på “TJEN LUMENS” for at oprette dit første link.",
+    "loginRequired": "Log ind for at se dine forhandlerlinks.",
+    "commission": "Provision",
+    "payoutWallet": "Udbetalingswallet",
+    "changeWallet": "Skift wallet",
+    "useConnected": "Brug forbundet wallet",
+    "saveWallet": "Gem",
+    "cancel": "Annuller",
+    "copyLink": "Kopiér link",
+    "linkCopied": "Link kopieret",
+    "walletUpdated": "Udbetalingswallet opdateret",
+    "resaleDisabled": "Videresalg deaktiveret",
+    "resaleDisabledHint": "Skaberen har deaktiveret videresalg for dette indhold. Linket åbner stadig indholdet, men nye salg giver ingen provision.",
+    "openContent": "Åbn indhold",
+    "loadError": "Kunne ikke indlæse dine forhandlerlinks.",
+    "retry": "Prøv igen"
+  },
   "TenantNotFound": {
     "title": "Denne tenant findes ikke",
     "body": "Det subdomæne, du forsøger at åbne, matcher ingen aktiv markedsplads på EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Gå til earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens bruger et 3-strike-system inspireret af de største videoplatforme. Hver overtrædelse gennemgås af en menneskelig moderator, før et strike registreres.",
@@ -129,6 +222,10 @@
     "includeMulti": "Medtag indhold uden sprog",
     "includeMultiHint": "Indhold uden dominerende sprog: instrumental musik, abstrakte billeder/kunst eller materiale, der blander flere sprog nogenlunde ligeligt. Anbefales.",
     "warnEmpty": "Hvis ingen sprog er valgt, og indhold uden sprog er deaktiveret, ville dit feed være tomt. Vælg mindst ét sprog eller aktiver indhold uden sprog.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} sprog",
     "gridChipTooltip": "Dette gitter er filtreret efter indholdssprog. Klik for at ændre.",
     "emptyByLanguageTitle": "Intet indhold på dine sprog",
@@ -148,6 +245,8 @@
     "themes": "Temaer",
     "close": "Luk",
     "cancel": "Annuller",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
     "pleaseWait": "Vent venligst",
     "operationFailedPleaseTryAgain": "Handlingen mislykkedes. Prøv igen",
     "save": "Gem",
@@ -229,6 +328,8 @@
     "titleAZ": "Titel A-Z",
     "noItemsMatchFilters": "Ingen elementer matcher dine filtre",
     "collectionEmpty": "Denne samling er tom",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Ryd filtre",
     "aboutThisCollection": "Om denne samling",
     "total": "i alt",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Fjernet fra favoritter",
     "linkCopied": "Link kopieret til udklipsholderen",
     "tooManyRequests": "For mange anmodninger. Vent et øjeblik, og prøv igen.",
-    "copy": "Kopiér",
-    "copied": "Kopieret",
     "installBannerTitle": "Installer {name}",
     "installBannerSubtitle": "Kom ind med ét tryk",
-    "installBannerCta": "Installer"
+    "installBannerCta": "Installer",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Temavælger",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Regler for udgivelse af indhold i hovedtenant og fremtidige instanser",
     "myFranchise": "Min franchise",
     "myFranchiseHint": "Åbn og administrer din egen butik under denne markedsplads",
+    "myResellerLinks": "Forhandlere",
+    "myResellerLinksHint": "Administrer det indhold, du videresælger, og dine provisionslinks",
     "badgeSection": "Blå legitimation",
     "badgeActive": "Din blå legitimation er aktiv",
     "badgeType": "Legitimationstype",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Ingen udløbsdato",
     "badgeNone": "Du har endnu ikke en aktiv blå legitimation",
     "badgeNoneHint": "Aktivér din blå legitimation for at anmode om tenant-oprettelse og få adgang til avancerede værktøjer.",
-    "badgeGetAccess": "Aktivér blå legitimation",
-    "myResellerLinks": "Forhandlere",
-    "myResellerLinksHint": "Administrer det indhold, du videresælger, og dine provisionslinks"
+    "badgeGetAccess": "Aktivér blå legitimation"
   },
   "AppBar": {
     "home": "Hjem",
@@ -604,6 +705,17 @@
       "goToWallet": "Gå til Wallet",
       "addAnother": "Tilføj en anden wallet"
     },
+    "reseller": {
+      "title": "Forhandlere",
+      "hint": "Lad andre dele dit indhold og tjene provision på hvert salg, som tages fra din andel.",
+      "commissionLabel": "Forhandlerprovision",
+      "commissionHint": "Mellem 5 % og 20 % af den samlede pris. Standard 10 %."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Upload",
       "uploading": "Uploader...",
@@ -657,12 +769,6 @@
       "title": "Upload fuldført!",
       "draftMessage": "Din {type} er gemt som kladde. Du kan redigere eller sende den ind når som helst fra Creator Studio.",
       "reviewMessage": "Din {type} er sendt til gennemgang. Du får besked, når den er godkendt."
-    },
-    "reseller": {
-      "title": "Forhandlere",
-      "hint": "Lad andre dele dit indhold og tjene provision på hvert salg, som tages fra din andel.",
-      "commissionLabel": "Forhandlerprovision",
-      "commissionHint": "Mellem 5 % og 20 % af den samlede pris. Standard 10 %."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Prøv igen",
     "walletNotActivated": "Din wallet er endnu ikke aktiv på Stellar-netværket. Send mindst 1 XLM for at aktivere den, før du foretager et køb.",
     "contentWalletInactive": "Dette indhold kan ikke købes lige nu: en af dets udbetalingswallets er ikke længere aktiv på Stellar-netværket. Prøv igen senere.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Gå til Wallet",
     "paymentInProgress": "Din tidligere betaling bekræftes stadig på Stellar-netværket. Vent et par minutter, og prøv igen.",
     "walletAccountMismatch": "Walleten underskrev med en anden konto end den valgte. Skift til den valgte konto i din wallet, og prøv igen.",
     "walletReconnectRequired": "Din wallet-session er udløbet eller utilgængelig. Forbind din wallet igen, og prøv igen.",
     "franchiseSelfPurchase": "Franchiseejere kan ikke købe gennem deres egen franchise. Køb i hovedbutikken i stedet.",
     "confirmingPayment": "Bekræfter din betaling på Stellar-netværket… Det tager normalt et par sekunder.",
-    "paymentConfirmTimeout": "Vi kunne ikke bekræfte din betaling endnu. Hvis den gik igennem, låses dit indhold automatisk op inden for få minutter."
+    "paymentConfirmTimeout": "Vi kunne ikke bekræfte din betaling endnu. Hvis den gik igennem, låses dit indhold automatisk op inden for få minutter.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Ingen favoritter endnu",
@@ -830,16 +940,20 @@
       "delete": "Slet",
       "restoreDeleted": "Gendan",
       "submitReview": "Send til gennemgang",
+      "resellerSettings": "Forhandlerindstillinger",
       "publish": "Udgiv",
       "publishSubtitle": "Gør den synlig på din profil",
       "transcodingDisabled": "Tilgængelig, når transcoding er færdig",
       "transcodingError": "Kan ikke redigere eller udgive, mens videoen transcoder. Prøv igen, når den er færdig.",
       "viewFeedback": "Se afvisningsårsag",
       "publishSuccess": "Entry udgivet",
-      "publishError": "Kunne ikke udgive entry. Prøv igen.",
-      "resellerSettings": "Forhandlerindstillinger"
+      "publishError": "Kunne ikke udgive entry. Prøv igen."
     },
     "approvedHint": "Godkendt · klar til udgivelse (endnu ikke synlig)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Rediger entry",
     "editSuccess": "Entry opdateret",
     "editError": "Kunne ikke opdatere entry. Prøv igen.",
@@ -1056,6 +1170,64 @@
       "views": "Mest sete"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Send drikkepenge",
     "heading": "Støt skaberen",
@@ -1074,57 +1246,15 @@
     "done": "Færdig",
     "processing": "Sender dine drikkepenge…"
   },
-  "Reseller": {
-    "title": "Tjen Lumens",
-    "cta": "TJEN LUMENS",
-    "intro": "Del dette indhold med dit publikum, og tjen provision, hver gang nogen køber via dit link.",
-    "yourCommission": "Din provision",
-    "commissionOrientative": "Denne sats er vejledende. Din faktiske provision beregnes på tidspunktet for hvert salg. Den aktuelle værdi vises altid under Konto → Forhandlere.",
-    "payoutWallet": "Udbetalingswallet",
-    "walletHint": "Den Stellar-wallet, hvortil din provision sendes. Det skal være en aktiv konto.",
-    "walletLabel": "Stellar offentlig nøgle",
-    "connectWallet": "Forbind wallet",
-    "walletVerified": "Wallet verificeret — aktiv på Stellar-netværket.",
-    "walletNotActivated": "Denne wallet er endnu ikke aktiv på Stellar-netværket. Send mindst 1 XLM til denne adresse for at aktivere den, og prøv derefter igen.",
-    "generateLink": "Generér link",
-    "linkReady": "Dit forhandlerlink er klar. Del det hvor som helst.",
-    "manageHint": "Du kan finde og administrere alle dine forhandlerlinks når som helst under Konto → Forhandlere.",
-    "ownContent": "Du kan ikke oprette et forhandlerlink til dit eget indhold.",
-    "disabledForContent": "Skaberen har deaktiveret videresalg for dette indhold, så et link kan ikke genereres lige nu.",
-    "errors": {
-      "loadFailed": "Kunne ikke indlæse forhandleroplysninger. Prøv igen.",
-      "connectFailed": "Kunne ikke forbinde din wallet. Prøv igen.",
-      "copyFailed": "Kunne ikke kopiere linket. Kopiér det manuelt.",
-      "generic": "Noget gik galt. Prøv igen.",
-      "verifyFailed": "Kunne ikke verificere wallet på Stellar-netværket. Prøv igen.",
-      "wallet_format": "Indtast en gyldig offentlig Stellar-nøgle (begynder med G).",
-      "wallet_not_activated": "Denne wallet er endnu ikke aktiv på Stellar-netværket. Send mindst 1 XLM til denne adresse for at aktivere den.",
-      "entry_not_found": "Dette indhold findes ikke længere.",
-      "entry_not_resellable": "Dette indhold kan ikke videresælges.",
-      "own_content": "Du kan ikke oprette et forhandlerlink til dit eget indhold.",
-      "not_found": "Forhandlerlink ikke fundet.",
-      "forbidden": "Log ind for at fortsætte."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Mine forhandlerlinks",
-    "subtitle": "Indhold, du videresælger. Del disse links for at tjene provision på hvert salg.",
-    "empty": "Du har endnu ingen forhandlerlinks.",
-    "emptyHint": "Åbn et hvilket som helst betalt indhold, og tryk på “TJEN LUMENS” for at oprette dit første link.",
-    "loginRequired": "Log ind for at se dine forhandlerlinks.",
-    "commission": "Provision",
-    "payoutWallet": "Udbetalingswallet",
-    "changeWallet": "Skift wallet",
-    "useConnected": "Brug forbundet wallet",
-    "saveWallet": "Gem",
-    "cancel": "Annuller",
-    "copyLink": "Kopiér link",
-    "linkCopied": "Link kopieret",
-    "walletUpdated": "Udbetalingswallet opdateret",
-    "resaleDisabled": "Videresalg deaktiveret",
-    "resaleDisabledHint": "Skaberen har deaktiveret videresalg for dette indhold. Linket åbner stadig indholdet, men nye salg giver ingen provision.",
-    "openContent": "Åbn indhold",
-    "loadError": "Kunne ikke indlæse dine forhandlerlinks.",
-    "retry": "Prøv igen"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

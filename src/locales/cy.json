@@ -25,8 +25,13 @@
     "fieldAccent": "Lliw acen (dewisol)",
     "acceptTerms": "Rwy’n derbyn telerau’r fasnachfraint, gan gynnwys y comisiwn a ddangosir uchod.",
     "createCta": "Creu fy masnachfraint",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Mae eich masnachfraint yn fyw!",
     "savedOk": "Brandio wedi'i ddiweddaru",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Cadw newidiadau",
     "brandingTitle": "Brandio blaen siop",
     "previewTitle": "Rhagolwg",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Nid yw'r farchnad hon yn cynnig masnachfreintiau.",
       "franchises_paused": "Mae cofrestriadau masnachfraint newydd wedi'u gohirio ar hyn o bryd.",
       "user_banned": "Ni allwch greu masnachfraint ar y farchnad hon.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Dewiswch gyfeiriad blaen siop.",
       "slug_format": "Defnyddiwch 3-30 o lythrennau bach, rhifau neu gysylltiadau.",
       "slug_taken": "Mae'r cyfeiriad blaen siop hwnnw eisoes wedi'i gymryd.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Nid yw'r waled hon yn weithredol eto ar rwydwaith Stellar. Anfonwch o leiaf 1 XLM i'r cyfeiriad hwn i'w actifadu."
     }
   },
+  "Reseller": {
+    "title": "Ennill Lumens",
+    "cta": "ENNILL LUMENS",
+    "intro": "Rhannwch y cynnwys hwn gyda'ch cynulleidfa ac ennill comisiwn bob tro y bydd rhywun yn prynu trwy'ch dolen.",
+    "yourCommission": "Eich comisiwn",
+    "commissionOrientative": "Mae'r gyfradd hon yn ganllaw. Cyfrifir eich comisiwn gwirioneddol ar adeg pob gwerthiant. Dangosir y gwerth cyfredol bob amser yn Cyfrif → Ailwerthwyr.",
+    "payoutWallet": "Waled taliad",
+    "walletHint": "Y waled Stellar lle anfonir eich comisiwn. Rhaid iddo fod yn gyfrif gweithredol.",
+    "walletLabel": "Allwedd gyhoeddus Stellar",
+    "connectWallet": "Cysylltu waled",
+    "walletVerified": "Waled wedi'i dilysu — yn weithredol ar rwydwaith Stellar.",
+    "walletNotActivated": "Nid yw'r waled hon yn weithredol eto ar rwydwaith Stellar. Anfonwch o leiaf 1 XLM i'r cyfeiriad hwn i'w actifadu, yna ceisiwch eto.",
+    "generateLink": "Cynhyrchu dolen",
+    "linkReady": "Mae eich dolen ailwerthwr yn barod. Rhannwch hi unrhyw le.",
+    "manageHint": "Gallwch ddod o hyd i'ch holl ddolenni ailwerthwr a'u rheoli unrhyw bryd yn Cyfrif → Ailwerthwyr.",
+    "ownContent": "Ni allwch greu dolen ailwerthwr ar gyfer eich cynnwys eich hun.",
+    "disabledForContent": "Mae'r crëwr wedi analluogi ailwerthu ar gyfer y cynnwys hwn, felly ni ellir cynhyrchu dolen ar hyn o bryd.",
+    "errors": {
+      "loadFailed": "Methwyd â llwytho manylion yr ailwerthwr. Ceisiwch eto.",
+      "connectFailed": "Methwyd â chysylltu eich waled. Ceisiwch eto.",
+      "copyFailed": "Methwyd â chopïo'r ddolen. Copïwch hi â llaw.",
+      "generic": "Aeth rhywbeth o'i le. Ceisiwch eto.",
+      "verifyFailed": "Methwyd â dilysu'r waled ar rwydwaith Stellar. Ceisiwch eto.",
+      "wallet_format": "Rhowch allwedd gyhoeddus Stellar ddilys (yn dechrau gyda G).",
+      "wallet_not_activated": "Nid yw'r waled hon yn weithredol eto ar rwydwaith Stellar. Anfonwch o leiaf 1 XLM i'r cyfeiriad hwn i'w actifadu.",
+      "entry_not_found": "Nid yw'r cynnwys hwn yn bodoli mwyach.",
+      "entry_not_resellable": "Ni ellir ailwerthu'r cynnwys hwn.",
+      "own_content": "Ni allwch greu dolen ailwerthwr ar gyfer eich cynnwys eich hun.",
+      "not_found": "Ni chanfuwyd y ddolen ailwerthwr.",
+      "forbidden": "Mewngofnodwch i barhau."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Fy nolenni ailwerthwr",
+    "subtitle": "Cynnwys rydych chi'n ei ailwerthu. Rhannwch y dolenni hyn i ennill comisiwn ar bob gwerthiant.",
+    "empty": "Nid oes gennych unrhyw ddolenni ailwerthwr eto.",
+    "emptyHint": "Agorwch unrhyw gynnwys taledig a thapio “ENNILL LUMENS” i greu eich dolen gyntaf.",
+    "loginRequired": "Mewngofnodwch i weld eich dolenni ailwerthwr.",
+    "commission": "Comisiwn",
+    "payoutWallet": "Waled taliad",
+    "changeWallet": "Newid waled",
+    "useConnected": "Defnyddio waled gysylltiedig",
+    "saveWallet": "Cadw",
+    "cancel": "Canslo",
+    "copyLink": "Copïo dolen",
+    "linkCopied": "Dolen wedi'i chopïo",
+    "walletUpdated": "Waled taliad wedi'i diweddaru",
+    "resaleDisabled": "Ailwerthu wedi'i analluogi",
+    "resaleDisabledHint": "Analluogodd y crëwr ailwerthu ar gyfer y cynnwys hwn. Mae'r ddolen yn dal i agor y cynnwys, ond ni fydd gwerthiannau newydd yn ennill comisiwn.",
+    "openContent": "Agor cynnwys",
+    "loadError": "Methwyd â llwytho eich dolenni ailwerthwr.",
+    "retry": "Ceisio eto"
+  },
   "TenantNotFound": {
     "title": "Nid yw'r tenant hwn yn bodoli",
     "body": "Nid yw'r is-barth yr ydych yn ceisio ei gyrraedd yn cyfateb i unrhyw farchnad weithredol ar EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Ewch i earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "Mae EarnLumens yn defnyddio system 3-streic a ysbrydolwyd gan y llwyfannau fideo mwyaf. Mae pob achos o drosedd yn cael ei adolygu gan gymedrolwr dynol cyn i streic gael ei gofnodi.",
@@ -129,6 +222,10 @@
     "includeMulti": "Cynnwys cynnwys di-iaith",
     "includeMultiHint": "Cynnwys heb unrhyw iaith drechaf: cerddoriaeth offerynnol, delweddau/celf haniaethol, neu ddeunydd sy'n cymysgu sawl iaith yn weddol gyfartal. Argymhellir.",
     "warnEmpty": "Heb unrhyw ieithoedd wedi'u dewis a chynnwys di-iaith wedi'i analluogi, byddai'ch porthiant yn wag. Dewiswch o leiaf un iaith neu galluogwch gynnwys di-iaith.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} iaith",
     "gridChipTooltip": "Mae'r grid hwn yn cael ei hidlo yn ôl iaith cynnwys. Cliciwch i newid.",
     "emptyByLanguageTitle": "Dim cynnwys yn eich ieithoedd",
@@ -148,6 +245,8 @@
     "themes": "Themâu",
     "close": "Cau",
     "cancel": "Canslo",
+    "copy": "Copïo",
+    "copied": "Wedi'i chopïo",
     "pleaseWait": "Arhoswch os gwelwch yn dda",
     "operationFailedPleaseTryAgain": "Methodd y gweithrediad. Ceisiwch eto",
     "save": "Cadw",
@@ -229,6 +328,8 @@
     "titleAZ": "Teitl A-Z",
     "noItemsMatchFilters": "Nid oes unrhyw eitemau yn cyfateb i'ch hidlwyr",
     "collectionEmpty": "Mae'r casgliad hwn yn wag",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Clirio hidlwyr",
     "aboutThisCollection": "Am y casgliad hwn",
     "total": "cyfanswm",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Wedi'i dynnu o'r ffefrynnau",
     "linkCopied": "Dolen wedi'i chopïo i'r clipfwrdd",
     "tooManyRequests": "Gormod o geisiadau. Arhoswch funud a rhowch gynnig arall arni.",
-    "copy": "Copïo",
-    "copied": "Wedi'i chopïo",
     "installBannerTitle": "Gosodwch {name}",
     "installBannerSubtitle": "Mewnwch gydag un tap",
-    "installBannerCta": "Gosod"
+    "installBannerCta": "Gosod",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Dewisydd thema",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Rheolau ar gyfer cyhoeddi cynnwys yn y prif denant ac achosion yn y dyfodol",
     "myFranchise": "Fy Masnachfraint",
     "myFranchiseHint": "Agorwch a rheolwch eich blaen siop eich hun o dan y farchnad hon",
+    "myResellerLinks": "Ailwerthwyr",
+    "myResellerLinksHint": "Rheoli'r cynnwys rydych chi'n ei ailwerthu a'ch dolenni comisiwn",
     "badgeSection": "Cymhwyster glas",
     "badgeActive": "Mae eich manylion adnabod glas yn weithredol",
     "badgeType": "Math credadwy",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Dim dod i ben",
     "badgeNone": "Nid oes gennych chi arwyddlythyr glas gweithredol eto",
     "badgeNoneHint": "Ysgogi eich manylion adnabod glas i ofyn am greu tenantiaid a chael mynediad at offer uwch.",
-    "badgeGetAccess": "Ysgogi credential glas",
-    "myResellerLinks": "Ailwerthwyr",
-    "myResellerLinksHint": "Rheoli'r cynnwys rydych chi'n ei ailwerthu a'ch dolenni comisiwn"
+    "badgeGetAccess": "Ysgogi credential glas"
   },
   "AppBar": {
     "home": "Hafan",
@@ -604,6 +705,17 @@
       "goToWallet": "Ewch i Waled",
       "addAnother": "Ychwanegu waled arall"
     },
+    "reseller": {
+      "title": "Ailwerthwyr",
+      "hint": "Gadewch i eraill rannu'ch cynnwys ac ennill comisiwn ar bob gwerthiant, a gymerir o'ch cyfran.",
+      "commissionLabel": "Comisiwn ailwerthwr",
+      "commissionHint": "Rhwng 5% a 20% o'r cyfanswm. Diofyn 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Uwchlwytho",
       "uploading": "Wrthi'n uwchlwytho...",
@@ -657,12 +769,6 @@
       "title": "Uwchlwytho wedi'i gwblhau!",
       "draftMessage": "Mae eich {type} wedi'i gadw fel drafft. Gallwch ei olygu neu ei gyflwyno unrhyw bryd o Creator Studio.",
       "reviewMessage": "Mae eich {type} wedi'i gyflwyno i'w adolygu. Byddwch yn cael eich hysbysu unwaith y bydd wedi'i gymeradwyo."
-    },
-    "reseller": {
-      "title": "Ailwerthwyr",
-      "hint": "Gadewch i eraill rannu'ch cynnwys ac ennill comisiwn ar bob gwerthiant, a gymerir o'ch cyfran.",
-      "commissionLabel": "Comisiwn ailwerthwr",
-      "commissionHint": "Rhwng 5% a 20% o'r cyfanswm. Diofyn 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Ceisiwch eto",
     "walletNotActivated": "Nid yw eich waled yn weithredol eto ar rwydwaith Stellar. Anfonwch o leiaf 1 XLM i'w actifadu cyn prynu.",
     "contentWalletInactive": "Ni ellir prynu'r cynnwys hwn ar hyn o bryd: nid yw un o'i waledi talu allan bellach yn weithredol ar y rhwydwaith Stellar. Ceisiwch eto yn nes ymlaen.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Ewch i Waled",
     "paymentInProgress": "Mae eich taliad blaenorol yn dal i gael ei gadarnhau ar rwydwaith Stellar. Arhoswch ychydig funudau a rhowch gynnig arall arni.",
     "walletAccountMismatch": "Y waled wedi'i llofnodi â chyfrif gwahanol i'r un a ddewiswyd. Newidiwch i'r cyfrif a ddewiswyd yn eich waled a rhowch gynnig arall arni.",
     "walletReconnectRequired": "Mae eich sesiwn waled wedi dod i ben neu nid yw ar gael. Ailgysylltwch eich waled a rhowch gynnig arall arni. Ni all perchnogion masnachfraint",
     "franchiseSelfPurchase": "brynu trwy eu masnachfraint eu hunain. Prynwch o'r brif siop yn lle.",
     "confirmingPayment": "Cadarnhau eich taliad ar y rhwydwaith Stellar… Mae hyn fel arfer yn cymryd ychydig eiliadau.",
-    "paymentConfirmTimeout": "Ni allem gadarnhau eich taliad eto. Os aeth drwodd, bydd eich cynnwys yn datgloi yn awtomatig o fewn ychydig funudau."
+    "paymentConfirmTimeout": "Ni allem gadarnhau eich taliad eto. Os aeth drwodd, bydd eich cynnwys yn datgloi yn awtomatig o fewn ychydig funudau.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Dim ffefrynnau eto",
@@ -830,16 +940,20 @@
       "delete": "Dileu",
       "restoreDeleted": "Adfer",
       "submitReview": "Cyflwyno i'w adolygu",
+      "resellerSettings": "Gosodiadau ailwerthwyr",
       "publish": "Cyhoeddi",
       "publishSubtitle": "Ei wneud yn weladwy ar eich proffil",
       "transcodingDisabled": "",
       "transcodingError": "es0 Ar gael00000 Ar gael0000 Ar gael000 mae'r fideo yn trawsgodio. Ceisiwch eto pan fydd yn gorffen.",
       "viewFeedback": "Gweld y rheswm dros wrthod",
       "publishSuccess": "Cofnod wedi'i gyhoeddi'n llwyddiannus",
-      "publishError": "Wedi methu cyhoeddi cofnod. Ceisiwch eto.",
-      "resellerSettings": "Gosodiadau ailwerthwyr"
+      "publishError": "Wedi methu cyhoeddi cofnod. Ceisiwch eto."
     },
     "approvedHint": "Wedi'i gymeradwyo · yn barod i'w gyhoeddi (ddim yn weladwy eto)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Golygu cofnod",
     "editSuccess": "Diweddarwyd y cofnod yn llwyddiannus",
     "editError": "Wedi methu diweddaru'r cofnod. Ceisiwch eto.",
@@ -1056,6 +1170,64 @@
       "views": "Edrychwyd arno fwyaf"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Anfon tip",
     "heading": "Cefnogwch y crëwr",
@@ -1074,57 +1246,15 @@
     "done": "Wedi gorffen",
     "processing": "Anfon eich tip… Telerau ac Amodau"
   },
-  "Reseller": {
-    "title": "Ennill Lumens",
-    "cta": "ENNILL LUMENS",
-    "intro": "Rhannwch y cynnwys hwn gyda'ch cynulleidfa ac ennill comisiwn bob tro y bydd rhywun yn prynu trwy'ch dolen.",
-    "yourCommission": "Eich comisiwn",
-    "commissionOrientative": "Mae'r gyfradd hon yn ganllaw. Cyfrifir eich comisiwn gwirioneddol ar adeg pob gwerthiant. Dangosir y gwerth cyfredol bob amser yn Cyfrif → Ailwerthwyr.",
-    "payoutWallet": "Waled taliad",
-    "walletHint": "Y waled Stellar lle anfonir eich comisiwn. Rhaid iddo fod yn gyfrif gweithredol.",
-    "walletLabel": "Allwedd gyhoeddus Stellar",
-    "connectWallet": "Cysylltu waled",
-    "walletVerified": "Waled wedi'i dilysu — yn weithredol ar rwydwaith Stellar.",
-    "walletNotActivated": "Nid yw'r waled hon yn weithredol eto ar rwydwaith Stellar. Anfonwch o leiaf 1 XLM i'r cyfeiriad hwn i'w actifadu, yna ceisiwch eto.",
-    "generateLink": "Cynhyrchu dolen",
-    "linkReady": "Mae eich dolen ailwerthwr yn barod. Rhannwch hi unrhyw le.",
-    "manageHint": "Gallwch ddod o hyd i'ch holl ddolenni ailwerthwr a'u rheoli unrhyw bryd yn Cyfrif → Ailwerthwyr.",
-    "ownContent": "Ni allwch greu dolen ailwerthwr ar gyfer eich cynnwys eich hun.",
-    "disabledForContent": "Mae'r crëwr wedi analluogi ailwerthu ar gyfer y cynnwys hwn, felly ni ellir cynhyrchu dolen ar hyn o bryd.",
-    "errors": {
-      "loadFailed": "Methwyd â llwytho manylion yr ailwerthwr. Ceisiwch eto.",
-      "connectFailed": "Methwyd â chysylltu eich waled. Ceisiwch eto.",
-      "copyFailed": "Methwyd â chopïo'r ddolen. Copïwch hi â llaw.",
-      "generic": "Aeth rhywbeth o'i le. Ceisiwch eto.",
-      "verifyFailed": "Methwyd â dilysu'r waled ar rwydwaith Stellar. Ceisiwch eto.",
-      "wallet_format": "Rhowch allwedd gyhoeddus Stellar ddilys (yn dechrau gyda G).",
-      "wallet_not_activated": "Nid yw'r waled hon yn weithredol eto ar rwydwaith Stellar. Anfonwch o leiaf 1 XLM i'r cyfeiriad hwn i'w actifadu.",
-      "entry_not_found": "Nid yw'r cynnwys hwn yn bodoli mwyach.",
-      "entry_not_resellable": "Ni ellir ailwerthu'r cynnwys hwn.",
-      "own_content": "Ni allwch greu dolen ailwerthwr ar gyfer eich cynnwys eich hun.",
-      "not_found": "Ni chanfuwyd y ddolen ailwerthwr.",
-      "forbidden": "Mewngofnodwch i barhau."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Fy nolenni ailwerthwr",
-    "subtitle": "Cynnwys rydych chi'n ei ailwerthu. Rhannwch y dolenni hyn i ennill comisiwn ar bob gwerthiant.",
-    "empty": "Nid oes gennych unrhyw ddolenni ailwerthwr eto.",
-    "emptyHint": "Agorwch unrhyw gynnwys taledig a thapio “ENNILL LUMENS” i greu eich dolen gyntaf.",
-    "loginRequired": "Mewngofnodwch i weld eich dolenni ailwerthwr.",
-    "commission": "Comisiwn",
-    "payoutWallet": "Waled taliad",
-    "changeWallet": "Newid waled",
-    "useConnected": "Defnyddio waled gysylltiedig",
-    "saveWallet": "Cadw",
-    "cancel": "Canslo",
-    "copyLink": "Copïo dolen",
-    "linkCopied": "Dolen wedi'i chopïo",
-    "walletUpdated": "Waled taliad wedi'i diweddaru",
-    "resaleDisabled": "Ailwerthu wedi'i analluogi",
-    "resaleDisabledHint": "Analluogodd y crëwr ailwerthu ar gyfer y cynnwys hwn. Mae'r ddolen yn dal i agor y cynnwys, ond ni fydd gwerthiannau newydd yn ennill comisiwn.",
-    "openContent": "Agor cynnwys",
-    "loadError": "Methwyd â llwytho eich dolenni ailwerthwr.",
-    "retry": "Ceisio eto"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

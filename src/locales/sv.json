@@ -25,8 +25,13 @@
     "fieldAccent": "Accentfärg (valfritt)",
     "acceptTerms": "Jag accepterar franchisevillkoren, inklusive provisionen som visas ovan.",
     "createCta": "Skapa min franchise",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Din franchise är live!",
     "savedOk": "Varumärket uppdaterat",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Spara ändringar",
     "brandingTitle": "Butiksfront varumärke",
     "previewTitle": "Förhandsvisning",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Den här marknadsplatsen erbjuder inte franchiseavtal.",
       "franchises_paused": "Nya franchiseregistreringar är pausade just nu.",
       "user_banned": "Du kan inte skapa en franchise på den här marknadsplatsen.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Välj en butiksfrontadress.",
       "slug_format": "Använd 3–30 gemener, siffror eller bindestreck.",
       "slug_taken": "Den butiksfrontadressen är redan upptagen.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Denna plånbok är ännu inte aktiv på Stellar-nätverket. Skicka minst 1 XLM till denna adress för att aktivera den."
     }
   },
+  "Reseller": {
+    "title": "Tjäna Lumens",
+    "cta": "TJÄNA LUMENS",
+    "intro": "Dela detta innehåll med din publik och tjäna provision varje gång någon köper via din länk.",
+    "yourCommission": "Din provision",
+    "commissionOrientative": "Denna sats är vägledande. Din faktiska provision beräknas vid varje försäljning. Det aktuella värdet visas alltid under Konto → Återförsäljare.",
+    "payoutWallet": "Utbetalningsplånbok",
+    "walletHint": "Stellar-plånboken dit din provision skickas. Det måste vara ett aktivt konto.",
+    "walletLabel": "Stellar publik nyckel",
+    "connectWallet": "Anslut plånbok",
+    "walletVerified": "Plånbok verifierad — aktiv i Stellar-nätverket.",
+    "walletNotActivated": "Denna plånbok är ännu inte aktiv i Stellar-nätverket. Skicka minst 1 XLM till denna adress för att aktivera den och försök sedan igen.",
+    "generateLink": "Skapa länk",
+    "linkReady": "Din återförsäljarlänk är klar. Dela den var som helst.",
+    "manageHint": "Du hittar och hanterar alla dina återförsäljarlänkar när som helst under Konto → Återförsäljare.",
+    "ownContent": "Du kan inte skapa en återförsäljarlänk för ditt eget innehåll.",
+    "disabledForContent": "Skaparen har inaktiverat återförsäljning för detta innehåll, så en länk kan inte skapas just nu.",
+    "errors": {
+      "loadFailed": "Det gick inte att läsa in återförsäljaruppgifterna. Försök igen.",
+      "connectFailed": "Det gick inte att ansluta din plånbok. Försök igen.",
+      "copyFailed": "Det gick inte att kopiera länken. Kopiera den manuellt.",
+      "generic": "Något gick fel. Försök igen.",
+      "verifyFailed": "Det gick inte att verifiera plånboken i Stellar-nätverket. Försök igen.",
+      "wallet_format": "Ange en giltig publik Stellar-nyckel (börjar med G).",
+      "wallet_not_activated": "Denna plånbok är ännu inte aktiv i Stellar-nätverket. Skicka minst 1 XLM till denna adress för att aktivera den.",
+      "entry_not_found": "Detta innehåll finns inte längre.",
+      "entry_not_resellable": "Detta innehåll kan inte säljas vidare.",
+      "own_content": "Du kan inte skapa en återförsäljarlänk för ditt eget innehåll.",
+      "not_found": "Återförsäljarlänken hittades inte.",
+      "forbidden": "Logga in för att fortsätta."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Mina återförsäljarlänkar",
+    "subtitle": "Innehåll du säljer vidare. Dela dessa länkar för att tjäna provision på varje försäljning.",
+    "empty": "Du har inga återförsäljarlänkar ännu.",
+    "emptyHint": "Öppna valfritt betalinnehåll och tryck på ”TJÄNA LUMENS” för att skapa din första länk.",
+    "loginRequired": "Logga in för att se dina återförsäljarlänkar.",
+    "commission": "Provision",
+    "payoutWallet": "Utbetalningsplånbok",
+    "changeWallet": "Byt plånbok",
+    "useConnected": "Använd ansluten plånbok",
+    "saveWallet": "Spara",
+    "cancel": "Avbryt",
+    "copyLink": "Kopiera länk",
+    "linkCopied": "Länk kopierad",
+    "walletUpdated": "Utbetalningsplånbok uppdaterad",
+    "resaleDisabled": "Återförsäljning inaktiverad",
+    "resaleDisabledHint": "Skaparen har inaktiverat återförsäljning för detta innehåll. Länken öppnar fortfarande innehållet, men nya försäljningar ger ingen provision.",
+    "openContent": "Öppna innehåll",
+    "loadError": "Det gick inte att läsa in dina återförsäljarlänkar.",
+    "retry": "Försök igen"
+  },
   "TenantNotFound": {
     "title": "Den här tenanten finns inte",
     "body": "Underdomänen du försöker nå matchar inte någon aktiv marknadsplats på EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Gå till earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens använder ett 3-strike-system inspirerat av de största videoplattformarna. Varje överträdelse granskas av en mänsklig moderator innan en varning registreras.",
@@ -129,6 +222,10 @@
     "includeMulti": "Inkludera språkfritt innehåll",
     "includeMultiHint": "Innehåll utan dominerande språk: instrumental musik, abstrakta bilder/konst eller material som blandar flera språk ungefär jämnt. Rekommenderad.",
     "warnEmpty": "Utan några språk valda och språkfritt innehåll inaktiverat skulle ditt flöde vara tomt. Välj minst ett språk eller aktivera språkfritt innehåll.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} längs",
     "gridChipTooltip": "Detta rutnät filtreras efter innehållsspråk. Klicka för att ändra.",
     "emptyByLanguageTitle": "Inget innehåll på dina språk",
@@ -148,6 +245,8 @@
     "themes": "teman",
     "close": "Nära",
     "cancel": "Avboka",
+    "copy": "Kopiera",
+    "copied": "Kopierad",
     "pleaseWait": "Vänta",
     "operationFailedPleaseTryAgain": "Åtgärden misslyckades. Försök igen",
     "save": "Spara",
@@ -229,6 +328,8 @@
     "titleAZ": "Titel A-Ö",
     "noItemsMatchFilters": "Inga objekt matchar dina filter",
     "collectionEmpty": "Den här samlingen är tom",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Rensa filter",
     "aboutThisCollection": "Om denna samling",
     "total": "total",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Borttagen från favoriter",
     "linkCopied": "Länken har kopierats till urklipp",
     "tooManyRequests": "För många förfrågningar. Vänta ett ögonblick och försök igen.",
-    "copy": "Kopiera",
-    "copied": "Kopierad",
     "installBannerTitle": "Installera {name}",
     "installBannerSubtitle": "Kom in med ett tryck",
-    "installBannerCta": "Installera"
+    "installBannerCta": "Installera",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Temaväljare",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Regler för publicering av innehåll i huvudtenanten och framtida instanser",
     "myFranchise": "Min franchise",
     "myFranchiseHint": "Öppna och hantera ditt eget butiksfront under denna marknadsplats",
+    "myResellerLinks": "Återförsäljare",
+    "myResellerLinksHint": "Hantera innehållet du säljer vidare och dina provisionslänkar",
     "badgeSection": "Blå legitimation",
     "badgeActive": "Din blå autentiseringsinformation är aktiv",
     "badgeType": "Behörighetstyp",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Inget utgångsdatum",
     "badgeNone": "Du har inte en aktiv blå referens ännu",
     "badgeNoneHint": "Aktivera din blå referens för att begära att skapa en tenant och få tillgång till avancerade verktyg.",
-    "badgeGetAccess": "Aktivera blå referens",
-    "myResellerLinks": "Återförsäljare",
-    "myResellerLinksHint": "Hantera innehållet du säljer vidare och dina provisionslänkar"
+    "badgeGetAccess": "Aktivera blå referens"
   },
   "AppBar": {
     "home": "Hem",
@@ -604,6 +705,17 @@
       "goToWallet": "Gå till Wallet",
       "addAnother": "Lägg till ytterligare en plånbok"
     },
+    "reseller": {
+      "title": "Återförsäljare",
+      "hint": "Låt andra dela ditt innehåll och tjäna provision på varje försäljning, som tas från din andel.",
+      "commissionLabel": "Återförsäljarprovision",
+      "commissionHint": "Mellan 5 % och 20 % av totalpriset. Standard 10 %."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Ladda upp",
       "uploading": "Laddar upp...",
@@ -657,12 +769,6 @@
       "title": "Uppladdningen är klar!",
       "draftMessage": "Din {type} har sparats som ett utkast. Du kan redigera eller skicka in den när som helst från Creator Studio.",
       "reviewMessage": "Din {type} har skickats in för granskning. Du kommer att meddelas när det har godkänts."
-    },
-    "reseller": {
-      "title": "Återförsäljare",
-      "hint": "Låt andra dela ditt innehåll och tjäna provision på varje försäljning, som tas från din andel.",
-      "commissionLabel": "Återförsäljarprovision",
-      "commissionHint": "Mellan 5 % och 20 % av totalpriset. Standard 10 %."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Försök igen",
     "walletNotActivated": "Din plånbok är ännu inte aktiv på Stellar-nätverket. Skicka minst 1 XLM för att aktivera den innan du gör ett köp.",
     "contentWalletInactive": "Det här innehållet kan inte köpas just nu: en av dess utbetalningsplånböcker är inte längre aktiv på Stellar-nätverket. Försök igen senare.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Gå till Wallet",
     "paymentInProgress": "Din tidigare betalning bekräftas fortfarande på Stellar-nätverket. Vänta några minuter och försök igen.",
     "walletAccountMismatch": "Plånboken signerad med ett annat konto än det valda. Byt till det valda kontot i din plånbok och försök igen.",
     "walletReconnectRequired": "Din plånboksession har löpt ut eller är inte tillgänglig. Anslut din plånbok igen och försök igen.",
     "franchiseSelfPurchase": "Franchiseägare kan inte köpa genom sin egen franchise. Vänligen köp från huvudbutiken istället.",
     "confirmingPayment": "Bekräfta din betalning på Stellar-nätverket... Detta tar vanligtvis några sekunder.",
-    "paymentConfirmTimeout": "Vi kunde inte bekräfta din betalning ännu. Om det gick igenom kommer ditt innehåll att låsas upp automatiskt inom några minuter."
+    "paymentConfirmTimeout": "Vi kunde inte bekräfta din betalning ännu. Om det gick igenom kommer ditt innehåll att låsas upp automatiskt inom några minuter.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Inga favoriter än",
@@ -830,16 +940,20 @@
       "delete": "Ta bort",
       "restoreDeleted": "Återställ",
       "submitReview": "Skicka in för granskning",
+      "resellerSettings": "Inställningar för återförsäljare",
       "publish": "Publicera",
       "publishSubtitle": "Gör det synligt på din profil",
       "transcodingDisabled": "Tillgänglig när omkodningen är klar",
       "transcodingError": "Det går inte att redigera eller publicera medan videon omkodas. Försök igen när det är klart.",
       "viewFeedback": "Se orsaken till avslaget",
       "publishSuccess": "Inlägg publicerat framgångsrikt",
-      "publishError": "Det gick inte att publicera posten. Försök igen.",
-      "resellerSettings": "Inställningar för återförsäljare"
+      "publishError": "Det gick inte att publicera posten. Försök igen."
     },
     "approvedHint": "Godkänd · redo att publiceras (inte synligt ännu)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Redigera post",
     "editSuccess": "Posten har uppdaterats",
     "editError": "Det gick inte att uppdatera posten. Försök igen.",
@@ -1056,6 +1170,64 @@
       "views": "Mest visade"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Skicka ett tips",
     "heading": "Stöd skaparen",
@@ -1074,57 +1246,15 @@
     "done": "Klar",
     "processing": "Skickar ditt tips..."
   },
-  "Reseller": {
-    "title": "Tjäna Lumens",
-    "cta": "TJÄNA LUMENS",
-    "intro": "Dela detta innehåll med din publik och tjäna provision varje gång någon köper via din länk.",
-    "yourCommission": "Din provision",
-    "commissionOrientative": "Denna sats är vägledande. Din faktiska provision beräknas vid varje försäljning. Det aktuella värdet visas alltid under Konto → Återförsäljare.",
-    "payoutWallet": "Utbetalningsplånbok",
-    "walletHint": "Stellar-plånboken dit din provision skickas. Det måste vara ett aktivt konto.",
-    "walletLabel": "Stellar publik nyckel",
-    "connectWallet": "Anslut plånbok",
-    "walletVerified": "Plånbok verifierad — aktiv i Stellar-nätverket.",
-    "walletNotActivated": "Denna plånbok är ännu inte aktiv i Stellar-nätverket. Skicka minst 1 XLM till denna adress för att aktivera den och försök sedan igen.",
-    "generateLink": "Skapa länk",
-    "linkReady": "Din återförsäljarlänk är klar. Dela den var som helst.",
-    "manageHint": "Du hittar och hanterar alla dina återförsäljarlänkar när som helst under Konto → Återförsäljare.",
-    "ownContent": "Du kan inte skapa en återförsäljarlänk för ditt eget innehåll.",
-    "disabledForContent": "Skaparen har inaktiverat återförsäljning för detta innehåll, så en länk kan inte skapas just nu.",
-    "errors": {
-      "loadFailed": "Det gick inte att läsa in återförsäljaruppgifterna. Försök igen.",
-      "connectFailed": "Det gick inte att ansluta din plånbok. Försök igen.",
-      "copyFailed": "Det gick inte att kopiera länken. Kopiera den manuellt.",
-      "generic": "Något gick fel. Försök igen.",
-      "verifyFailed": "Det gick inte att verifiera plånboken i Stellar-nätverket. Försök igen.",
-      "wallet_format": "Ange en giltig publik Stellar-nyckel (börjar med G).",
-      "wallet_not_activated": "Denna plånbok är ännu inte aktiv i Stellar-nätverket. Skicka minst 1 XLM till denna adress för att aktivera den.",
-      "entry_not_found": "Detta innehåll finns inte längre.",
-      "entry_not_resellable": "Detta innehåll kan inte säljas vidare.",
-      "own_content": "Du kan inte skapa en återförsäljarlänk för ditt eget innehåll.",
-      "not_found": "Återförsäljarlänken hittades inte.",
-      "forbidden": "Logga in för att fortsätta."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Mina återförsäljarlänkar",
-    "subtitle": "Innehåll du säljer vidare. Dela dessa länkar för att tjäna provision på varje försäljning.",
-    "empty": "Du har inga återförsäljarlänkar ännu.",
-    "emptyHint": "Öppna valfritt betalinnehåll och tryck på ”TJÄNA LUMENS” för att skapa din första länk.",
-    "loginRequired": "Logga in för att se dina återförsäljarlänkar.",
-    "commission": "Provision",
-    "payoutWallet": "Utbetalningsplånbok",
-    "changeWallet": "Byt plånbok",
-    "useConnected": "Använd ansluten plånbok",
-    "saveWallet": "Spara",
-    "cancel": "Avbryt",
-    "copyLink": "Kopiera länk",
-    "linkCopied": "Länk kopierad",
-    "walletUpdated": "Utbetalningsplånbok uppdaterad",
-    "resaleDisabled": "Återförsäljning inaktiverad",
-    "resaleDisabledHint": "Skaparen har inaktiverat återförsäljning för detta innehåll. Länken öppnar fortfarande innehållet, men nya försäljningar ger ingen provision.",
-    "openContent": "Öppna innehåll",
-    "loadError": "Det gick inte att läsa in dina återförsäljarlänkar.",
-    "retry": "Försök igen"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }

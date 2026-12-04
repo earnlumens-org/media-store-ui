@@ -25,8 +25,13 @@
     "fieldAccent": "Боја акцента (опционо)",
     "acceptTerms": "Прихватам услове франшизе, укључујући горе приказану провизију.",
     "createCta": "Креирај моју франшизу",
+    "createAnother": "New franchise",
+    "limitReached": "You've reached the limit of {max} franchises.",
+    "cancel": "Cancel",
     "createdOk": "Ваша франшиза је уживо!",
     "savedOk": "Брендирање је ажурирано",
+    "walletUpdated": "Payout wallet updated",
+    "walletChangeHint": "The new wallet applies to future sales only and must be an active Stellar account.",
     "save": "Сачувај промене",
     "brandingTitle": "Брендирање излога",
     "previewTitle": "Преглед",
@@ -51,6 +56,8 @@
       "franchises_not_enabled": "Ово тржиште не нуди франшизе.",
       "franchises_paused": "Пријаве за нове франшизе су тренутно паузиране.",
       "user_banned": "Не можете креирати франшизу на овом тржишту.",
+      "terms_not_accepted": "You must accept the franchise terms to continue.",
+      "franchise_limit": "You've reached the maximum number of franchises on this marketplace.",
       "slug_required": "Изаберите адресу продавнице.",
       "slug_format": "Користите 3–30 малих слова, бројева или цртица.",
       "slug_taken": "Та адреса излога је већ заузета.",
@@ -66,10 +73,96 @@
       "wallet_not_activated": "Овај новчаник још увек није активан на мрежи Stellar. Пошаљите најмање 1 XLM на ову адресу да бисте је активирали."
     }
   },
+  "Reseller": {
+    "title": "Зарадите Lumens",
+    "cta": "ЗАРАДИТЕ LUMENS",
+    "intro": "Поделите овај садржај са својом публиком и зарадите провизију сваки пут када неко купи преко ваше везе.",
+    "yourCommission": "Ваша провизија",
+    "commissionOrientative": "Ова стопа је оквирна. Ваша стварна провизија се израчунава у тренутку сваке продаје. Тренутна вредност се увек приказује у Налог → Препродавци.",
+    "payoutWallet": "Новчаник за исплату",
+    "walletHint": "Stellar новчаник на који ће бити послата ваша провизија. Мора бити активан налог.",
+    "walletLabel": "Stellar јавни кључ",
+    "connectWallet": "Повежи новчаник",
+    "walletVerified": "Новчаник верификован — активан на Stellar мрежи.",
+    "walletNotActivated": "Овај новчаник још није активан на Stellar мрежи. Пошаљите најмање 1 XLM на ову адресу да бисте га активирали, па покушајте поново.",
+    "generateLink": "Генериши везу",
+    "linkReady": "Ваша препродајна веза је спремна. Поделите је било где.",
+    "manageHint": "Све своје препродајне везе можете пронаћи и управљати њима у било ком тренутку у Налог → Препродавци.",
+    "ownContent": "Не можете направити препродајну везу за сопствени садржај.",
+    "disabledForContent": "Аутор је онемогућио препродају овог садржаја, па се веза тренутно не може генерисати.",
+    "errors": {
+      "loadFailed": "Детаљи препродавца нису могли да се учитају. Покушајте поново.",
+      "connectFailed": "Ваш новчаник није могао да се повеже. Покушајте поново.",
+      "copyFailed": "Веза није могла да се копира. Копирајте је ручно.",
+      "generic": "Нешто је пошло наопако. Покушајте поново.",
+      "verifyFailed": "Новчаник није могао да се верификује на Stellar мрежи. Покушајте поново.",
+      "wallet_format": "Унесите важећи Stellar јавни кључ (почиње словом G).",
+      "wallet_not_activated": "Овај новчаник још није активан на Stellar мрежи. Пошаљите најмање 1 XLM на ову адресу да бисте га активирали.",
+      "entry_not_found": "Овај садржај више не постоји.",
+      "entry_not_resellable": "Овај садржај не може да се препрода.",
+      "own_content": "Не можете направити препродајну везу за сопствени садржај.",
+      "not_found": "Препродајна веза није пронађена.",
+      "forbidden": "Пријавите се да бисте наставили."
+    }
+  },
+  "OriginalFirst": {
+    "remixBadge": "Remix",
+    "originalBy": "Original by",
+    "viewOriginal": "View original",
+    "claimMenu": "Claim as Original",
+    "claimTitle": "Claim as Original",
+    "claimIntro": "If this content was created by you, you can claim it as the original. The system automatically compares evidence (upload date, sales history, account seniority) and reassigns credit and revenue if your claim wins.",
+    "claimHint": "The review is instant and fully automatic — no tickets, no waiting. You need a published entry with the same content to claim. One claim per content, up to 5 claims per day.",
+    "claimSubmit": "Submit claim",
+    "claimGrantedTitle": "Claim granted",
+    "claimGrantedMessage": "You are now credited as the original creator. Attribution and revenue royalties have been reassigned automatically.",
+    "claimRejectedTitle": "Claim not granted",
+    "claimRejectedMessage": "The current holder's evidence outweighs yours. The attribution remains unchanged.",
+    "claimErrorTitle": "Claim not possible",
+    "scoreTitle": "Evidence review",
+    "yourScore": "Your score",
+    "holderScore": "Holder score",
+    "errors": {
+      "ENTRY_NOT_FOUND": "This content no longer exists.",
+      "NO_FINGERPRINT": "This content has no fingerprint yet, so it can't be claimed.",
+      "NO_MATCHING_ENTRY": "You need a published entry with this exact content to claim it as yours.",
+      "ALREADY_ORIGINAL": "You are already credited as the original creator of this content.",
+      "ALREADY_CLAIMED": "You already filed a claim for this content. Each claim is reviewed only once.",
+      "DAILY_CLAIM_LIMIT_REACHED": "You've reached the daily claim limit. Try again tomorrow.",
+      "GENERIC": "Something went wrong. Please try again."
+    }
+  },
+  "ResellerLinks": {
+    "title": "Моје препродајне везе",
+    "subtitle": "Садржај који препродајете. Поделите ове везе да бисте зарадили провизију на свакој продаји.",
+    "empty": "Још немате ниједну препродајну везу.",
+    "emptyHint": "Отворите било који плаћени садржај и додирните „ЗАРАДИТЕ LUMENS“ да бисте направили прву везу.",
+    "loginRequired": "Пријавите се да бисте видели своје препродајне везе.",
+    "commission": "Провизија",
+    "payoutWallet": "Новчаник за исплату",
+    "changeWallet": "Промени новчаник",
+    "useConnected": "Користи повезани новчаник",
+    "saveWallet": "Сачувај",
+    "cancel": "Откажи",
+    "copyLink": "Копирај везу",
+    "linkCopied": "Веза копирана",
+    "walletUpdated": "Новчаник за исплату ажуриран",
+    "resaleDisabled": "Препродаја онемогућена",
+    "resaleDisabledHint": "Аутор је онемогућио препродају овог садржаја. Веза и даље отвара садржај, али нове продаје неће доносити провизију.",
+    "openContent": "Отвори садржај",
+    "loadError": "Ваше препродајне везе нису могле да се учитају.",
+    "retry": "Покушај поново"
+  },
   "TenantNotFound": {
     "title": "Овај закупац не постоји",
     "body": "Поддомен који покушавате да досегнете не одговара ниједном активном тржишту на EarnLumens.",
+    "bodyDomain": "This domain is not connected to any active marketplace on EarnLumens.",
     "cta": "Идите на earnlumens.org"
+  },
+  "StoreSuspended": {
+    "title": "This store is suspended",
+    "body": "Purchases, tips and uploads are paused. Everything you already bought remains available in your library.",
+    "cta": "My library"
   },
   "Sanctions": {
     "intro": "EarnLumens користи систем са 3 ударца инспирисан највећим видео платформама. Сваки прекршај прегледа људски модератор пре него што се сними опомена.",
@@ -129,6 +222,10 @@
     "includeMulti": "Укључите садржај без језика",
     "includeMultiHint": "Садржај без доминантног језика: инструментална музика, апстрактне слике/уметност или материјал који меша неколико језика отприлике равномерно. Препоручено.",
     "warnEmpty": "Без изабраних језика и онемогућеног садржаја без језика, ваш фид би био празан. Изаберите најмање један језик или омогућите садржај без језика.",
+    "warnNoLanguages": "Pick at least one language, or turn on “Show all languages”.",
+    "fallbackTitle": "No content in your languages yet",
+    "fallbackText": "We're showing content in all languages instead. Adjust your language preferences anytime.",
+    "guestPersistence": "Saved on this device. Sign in to keep your preferences with your account.",
     "gridChipMany": "{n} лангс",
     "gridChipTooltip": "Ова мрежа је филтрирана према језику садржаја. Кликните да бисте променили.",
     "emptyByLanguageTitle": "Нема садржаја на вашим језицима",
@@ -148,6 +245,8 @@
     "themes": "Теме",
     "close": "Затвори",
     "cancel": "Откажи",
+    "copy": "Копирај",
+    "copied": "Копирано",
     "pleaseWait": "Молимо сачекајте",
     "operationFailedPleaseTryAgain": "Операција није успела. Покушајте поново",
     "save": "Сачувај",
@@ -229,6 +328,8 @@
     "titleAZ": "Наслов А-З",
     "noItemsMatchFilters": "Ниједна ставка не одговара вашим филтерима",
     "collectionEmpty": "Ова колекција је празна",
+    "retainedItemsTitle": "Items you keep access to",
+    "retainedItemsHint": "The creator removed these from the collection after your purchase. You keep access to them.",
     "clearFilters": "Обриши филтере",
     "aboutThisCollection": "О овој колекцији",
     "total": "укупно",
@@ -242,11 +343,11 @@
     "removedFromFavorites": "Уклоњено из омиљених",
     "linkCopied": "Линк је копиран у међуспремник",
     "tooManyRequests": "Превише захтева. Сачекајте тренутак и покушајте поново.",
-    "copy": "Копирај",
-    "copied": "Копирано",
     "installBannerTitle": "Инсталирајте {name}",
     "installBannerSubtitle": "Уђите једним додиром",
-    "installBannerCta": "Инсталирај"
+    "installBannerCta": "Инсталирај",
+    "purchaseTerms": "Purchase terms",
+    "guidelines": "Content Guidelines"
   },
   "Themes": {
     "title": "Бирач тема",
@@ -360,6 +461,8 @@
     "contentGuidelinesHint": "Правила за објављивање садржаја у главном закупцу и будућим инстанцама",
     "myFranchise": "Моја франшиза",
     "myFranchiseHint": "Отворите и управљајте сопственим излогом на овом тржишту",
+    "myResellerLinks": "Препродавци",
+    "myResellerLinksHint": "Управљајте садржајем који препродајете и својим везама за провизију",
     "badgeSection": "Плави акредитив",
     "badgeActive": "Ваш плави акредитив је активан",
     "badgeType": "Тип акредитива",
@@ -370,9 +473,7 @@
     "badgeNoExpiration": "Без истека",
     "badgeNone": "Још увек немате активан плави акредитив",
     "badgeNoneHint": "Активирајте свој плави акредитив да бисте затражили креирање станара и приступили напредним алатима.",
-    "badgeGetAccess": "Активирајте плави акредитив",
-    "myResellerLinks": "Препродавци",
-    "myResellerLinksHint": "Управљајте садржајем који препродајете и својим везама за провизију"
+    "badgeGetAccess": "Активирајте плави акредитив"
   },
   "AppBar": {
     "home": "Хоме",
@@ -604,6 +705,17 @@
       "goToWallet": "Идите на Новчаник",
       "addAnother": "Додајте још један новчаник"
     },
+    "reseller": {
+      "title": "Препродавци",
+      "hint": "Дозволите другима да деле ваш садржај и зараде провизију на свакој продаји, која се узима из вашег дела.",
+      "commissionLabel": "Провизија препродавца",
+      "commissionHint": "Између 5% и 20% укупне цене. Подразумевано 10%."
+    },
+    "originalFirst": {
+      "title": "Original First royalty",
+      "hint": "If someone re-uploads this content, they can publish it as a Remix — but this share of every sale goes to you automatically.",
+      "royaltyHint": "Between 5% and 50% of the total price. Defaults to 20%. It can never be zero — the original creator always earns."
+    },
     "actions": {
       "upload": "Уплоад",
       "uploading": "Отпремање...",
@@ -657,12 +769,6 @@
       "title": "Отпремање је завршено!",
       "draftMessage": "Ваш {type} је сачуван као нацрт. Можете га уредити или послати у било које време на Creator Studio.",
       "reviewMessage": "Ваш {type} је послат на преглед. Бићете обавештени када буде одобрено."
-    },
-    "reseller": {
-      "title": "Препродавци",
-      "hint": "Дозволите другима да деле ваш садржај и зараде провизију на свакој продаји, која се узима из вашег дела.",
-      "commissionLabel": "Провизија препродавца",
-      "commissionHint": "Између 5% и 20% укупне цене. Подразумевано 10%."
     }
   },
   "Preview": {
@@ -722,13 +828,17 @@
     "tryAgain": "Покушајте поново",
     "walletNotActivated": "Ваш новчаник још није активан на мрежи Stellar. Пошаљите најмање 1 XLM да га активирате пре куповине.",
     "contentWalletInactive": "Овај садржај се тренутно не може купити: један од његових новчаника за исплату више није активан на мрежи Stellar. Покушајте поново касније.",
+    "storePayoutUnconfigured": "This store can't accept payments right now: its payout wallet is not configured. Nothing was charged. Please try again once the store owner fixes it.",
+    "storeSuspended": "This store is suspended and can't accept payments. Nothing was charged. Content you already bought remains available in your library.",
     "goToWallet": "Идите на Новчаник",
     "paymentInProgress": "Ваша претходна уплата се још увек потврђује на мрежи Stellar. Сачекајте неколико минута и покушајте поново.",
     "walletAccountMismatch": "Новчаник је потписан другим налогом од изабраног. Пређите на изабрани налог у новчанику и покушајте поново.",
     "walletReconnectRequired": "Ваша сесија новчаника је истекла или је недоступна. Поново повежите новчаник и покушајте поново.",
     "franchiseSelfPurchase": "Власници франшизе не могу да купују преко сопствене франшизе. Уместо тога, купите у главној продавници.",
     "confirmingPayment": "Потврђивање уплате на мрежи Stellar… Ово обично траје неколико секунди.",
-    "paymentConfirmTimeout": "Још увек нисмо могли да потврдимо вашу уплату. Ако је прошао, ваш садржај ће се аутоматски откључати у року од неколико минута."
+    "paymentConfirmTimeout": "Још увек нисмо могли да потврдимо вашу уплату. Ако је прошао, ваш садржај ће се аутоматски откључати у року од неколико минута.",
+    "payAcceptTerms": "By paying you accept the {terms}: you keep what you buy, and only a platform removal — with an automatic dispute — can block it.",
+    "purchaseTermsLink": "purchase terms"
   },
   "Favorites": {
     "empty": "Још нема фаворита",
@@ -830,16 +940,20 @@
       "delete": "Избриши",
       "restoreDeleted": "Ресторе",
       "submitReview": "Пошаљите на преглед",
+      "resellerSettings": "Подешавања препродаваца",
       "publish": "Објавите",
       "publishSubtitle": "Нека буде видљиво на свом профилу",
       "transcodingDisabled": "Доступно када се транскодирање заврши",
       "transcodingError": "Није могуће уређивати или објављивати док се видео транскодира. Покушајте поново када се заврши.",
       "viewFeedback": "Погледајте разлог одбијања",
       "publishSuccess": "Унос је успешно објављен",
-      "publishError": "Објављивање уноса није успело. Покушајте поново.",
-      "resellerSettings": "Подешавања препродаваца"
+      "publishError": "Објављивање уноса није успело. Покушајте поново."
     },
     "approvedHint": "Одобрено · спремно за објављивање (још није видљиво)",
+    "pendingEdit": "Changes pending review",
+    "pendingEditHint": "Your edit is being reviewed. The published version stays visible until it is approved.",
+    "blocked": "Removed by moderation",
+    "blockedHint": "This content was taken down for policy reasons and is unavailable to everyone, including you, until a moderator reinstates it.",
     "editEntry": "Уреди унос",
     "editSuccess": "Унос је успешно ажуриран",
     "editError": "Ажурирање уноса није успело. Покушајте поново.",
@@ -1056,6 +1170,64 @@
       "views": "Најгледаније"
     }
   },
+  "Publishing": {
+    "title": "Publish to spaces",
+    "action": "Publish to spaces",
+    "actionSubtitle": "Queue this content into space publishing blocks",
+    "selectHint": "Your content is already live on your profile. Pick the spaces where it should also appear — each space releases content in blocks, so you can see exactly when yours goes live.",
+    "statusHint": "Your content is queued. It will appear in each space when its block publishes. You can boost your position with a priority fee until 1 minute before publication.",
+    "noSpaces": "No spaces are available for publishing right now.",
+    "blockInfo": "Block #{seq} · publishes at {time} · {used}/{capacity} slots",
+    "itemBlock": "Block #{seq} · publishes at {time}",
+    "itemPosition": "Position {position} of {total}",
+    "itemFee": "Priority fee paid: {amount} XLM",
+    "waitingAhead": "{count} ahead",
+    "publishesIn": "Publishes in {countdown}",
+    "locksIn": "locks in {countdown}",
+    "enqueueButton": "Join queue ({count})",
+    "cancelButton": "Leave queue",
+    "close": "Close",
+    "tabs": {
+      "myQueue": "My queue ({count})",
+      "addSpaces": "Add spaces"
+    },
+    "chips": {
+      "published": "Published",
+      "queued": "Queued",
+      "locked": "Locked",
+      "full": "Full",
+      "fastPass": "FastPass"
+    },
+    "boost": {
+      "button": "Boost position",
+      "title": "Priority fee",
+      "hint": "Pay a priority fee in XLM to move up inside your block. Fees are cumulative and non-refundable. The highest total fee publishes first; ties go to whoever reached that amount first.",
+      "amountLabel": "Amount to add",
+      "current": "Already paid: {amount} XLM",
+      "pay": "Pay fee"
+    },
+    "fastPass": {
+      "button": "FastPass ${price}",
+      "title": "FastPass",
+      "hint": "The next block of {space} is full. FastPass adds an extra slot to the next block and guarantees your content is included — position inside the block is not guaranteed.",
+      "price": "Price: ${price} (paid in XLM)",
+      "pay": "Buy FastPass"
+    },
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "noSpacesSelected": "Select at least one space.",
+      "systemSpaceNotAllowed": "This space does not accept direct publications.",
+      "alreadyPublished": "This content is already published in one of the selected spaces.",
+      "alreadyQueued": "This content is already queued in one of the selected spaces.",
+      "queueContention": "The queue is very busy right now. Please try again.",
+      "itemNotFound": "This queue entry no longer exists.",
+      "notOwner": "You can only manage your own queue entries.",
+      "blockLocked": "This block is locked — the order can no longer change.",
+      "fastPassNotAvailable": "FastPass is only available when the block is full.",
+      "feeAmountInvalid": "Enter a valid fee amount greater than 0.",
+      "entityNotPublished": "Publish the content first, then add it to spaces."
+    }
+  },
   "Tip": {
     "title": "Пошаљите савет",
     "heading": "Подржите креатора",
@@ -1074,57 +1246,15 @@
     "done": "Готово",
     "processing": "Шаљемо савет…"
   },
-  "Reseller": {
-    "title": "Зарадите Lumens",
-    "cta": "ЗАРАДИТЕ LUMENS",
-    "intro": "Поделите овај садржај са својом публиком и зарадите провизију сваки пут када неко купи преко ваше везе.",
-    "yourCommission": "Ваша провизија",
-    "commissionOrientative": "Ова стопа је оквирна. Ваша стварна провизија се израчунава у тренутку сваке продаје. Тренутна вредност се увек приказује у Налог → Препродавци.",
-    "payoutWallet": "Новчаник за исплату",
-    "walletHint": "Stellar новчаник на који ће бити послата ваша провизија. Мора бити активан налог.",
-    "walletLabel": "Stellar јавни кључ",
-    "connectWallet": "Повежи новчаник",
-    "walletVerified": "Новчаник верификован — активан на Stellar мрежи.",
-    "walletNotActivated": "Овај новчаник још није активан на Stellar мрежи. Пошаљите најмање 1 XLM на ову адресу да бисте га активирали, па покушајте поново.",
-    "generateLink": "Генериши везу",
-    "linkReady": "Ваша препродајна веза је спремна. Поделите је било где.",
-    "manageHint": "Све своје препродајне везе можете пронаћи и управљати њима у било ком тренутку у Налог → Препродавци.",
-    "ownContent": "Не можете направити препродајну везу за сопствени садржај.",
-    "disabledForContent": "Аутор је онемогућио препродају овог садржаја, па се веза тренутно не може генерисати.",
-    "errors": {
-      "loadFailed": "Детаљи препродавца нису могли да се учитају. Покушајте поново.",
-      "connectFailed": "Ваш новчаник није могао да се повеже. Покушајте поново.",
-      "copyFailed": "Веза није могла да се копира. Копирајте је ручно.",
-      "generic": "Нешто је пошло наопако. Покушајте поново.",
-      "verifyFailed": "Новчаник није могао да се верификује на Stellar мрежи. Покушајте поново.",
-      "wallet_format": "Унесите важећи Stellar јавни кључ (почиње словом G).",
-      "wallet_not_activated": "Овај новчаник још није активан на Stellar мрежи. Пошаљите најмање 1 XLM на ову адресу да бисте га активирали.",
-      "entry_not_found": "Овај садржај више не постоји.",
-      "entry_not_resellable": "Овај садржај не може да се препрода.",
-      "own_content": "Не можете направити препродајну везу за сопствени садржај.",
-      "not_found": "Препродајна веза није пронађена.",
-      "forbidden": "Пријавите се да бисте наставили."
-    }
-  },
-  "ResellerLinks": {
-    "title": "Моје препродајне везе",
-    "subtitle": "Садржај који препродајете. Поделите ове везе да бисте зарадили провизију на свакој продаји.",
-    "empty": "Још немате ниједну препродајну везу.",
-    "emptyHint": "Отворите било који плаћени садржај и додирните „ЗАРАДИТЕ LUMENS“ да бисте направили прву везу.",
-    "loginRequired": "Пријавите се да бисте видели своје препродајне везе.",
-    "commission": "Провизија",
-    "payoutWallet": "Новчаник за исплату",
-    "changeWallet": "Промени новчаник",
-    "useConnected": "Користи повезани новчаник",
-    "saveWallet": "Сачувај",
-    "cancel": "Откажи",
-    "copyLink": "Копирај везу",
-    "linkCopied": "Веза копирана",
-    "walletUpdated": "Новчаник за исплату ажуриран",
-    "resaleDisabled": "Препродаја онемогућена",
-    "resaleDisabledHint": "Аутор је онемогућио препродају овог садржаја. Веза и даље отвара садржај, али нове продаје неће доносити провизију.",
-    "openContent": "Отвори садржај",
-    "loadError": "Ваше препродајне везе нису могле да се учитају.",
-    "retry": "Покушај поново"
+  "Cast": {
+    "castToDevice": "Cast to TV",
+    "playingOn": "Playing on {device}",
+    "connectingTo": "Connecting to Cast device…",
+    "disconnect": "Stop casting",
+    "airplay": "AirPlay",
+    "airplayActive": "Playing via AirPlay",
+    "errorLoading": "Unable to start remote playback. Please try again.",
+    "mute": "Mute TV",
+    "unmute": "Unmute TV"
   }
 }
