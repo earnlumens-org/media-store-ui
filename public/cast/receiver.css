@@ -1,7 +1,7 @@
 /**
  * EarnLumens — Google Cast Styled Media Receiver Skin (App ID: 8526E540)
  * Served from https://earnlumens.org/cast/receiver.css with
- * Cross-Origin-Resource-Policy: cross-origin and Access-Control-Allow-Origin: *
+ * Access-Control-Allow-Origin: * and no Cross-Origin-Resource-Policy header
  * so the Cast receiver hosted on https://www.gstatic.com can load both this
  * stylesheet and ./logo.svg.
  */

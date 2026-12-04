@@ -614,7 +614,8 @@
       lines.push(`Error: ${String(error)}`)
     }
 
-    return lines.join('\n')
+    // Stream tokens are bearer credentials; never expose them in copyable text
+    return lines.join('\n').replace(/\/stream\/[^/\s"]+\//g, '/stream/<redacted>/')
   }
 
   /** Copy error detail to clipboard */

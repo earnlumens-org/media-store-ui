@@ -65,10 +65,11 @@
   Cache-Control: no-cache
 
 # Google Cast Styled Media Receiver skin & vector logo (App ID 8526E540):
-# loaded cross-origin from https://www.gstatic.com, so override global same-site CORP.
+# loaded cross-origin from https://www.gstatic.com. Pages joins duplicate
+# headers instead of overriding, so the global same-site CORP is detached here.
 /cast/*
+  ! Cross-Origin-Resource-Policy
   Access-Control-Allow-Origin: *
-  Cross-Origin-Resource-Policy: cross-origin
   Cache-Control: public, max-age=3600
 
 
