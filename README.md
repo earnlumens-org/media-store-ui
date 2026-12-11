@@ -58,6 +58,7 @@ To create a production-ready build:
 ```bash
 npm run build
 ```
+The build first runs the locale validation (`npm run i18n:check-locales`) and the test suite (`npm run test`), and stops if either fails. Cloudflare Pages and the pull-request check run this same command.
 
 ## Security Architecture
 See full frontend security specification here:
