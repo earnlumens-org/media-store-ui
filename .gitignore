@@ -6,7 +6,9 @@ node_modules
 /dist-ssr
 
 # Local smoke/adhoc scripts (not committed)
-/scripts
+/scripts/*
+# Build-time scripts that ARE committed
+!/scripts/i18n-check-locales.mjs
 
 # local env files
 .env
