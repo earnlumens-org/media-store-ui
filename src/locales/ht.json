@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Playing via AirPlay",
     "errorLoading": "Unable to start remote playback. Please try again.",
+    "notAvailable": "Remote playback is not available for this content.",
     "mute": "Mute TV",
     "unmute": "Unmute TV"
   }

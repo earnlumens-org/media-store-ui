@@ -203,4 +203,26 @@ describe('Cast & AirPlay stream CDN URLs + Cast App ID', () => {
     expect(localEnv.cdnStreamHlsUrl('v1.pay.mac', 'a1b2c3d4e5f60718293a4b5c'))
       .toBe('https://cdn-dev.earnlumens.org/stream/v1.pay.mac/media/a1b2c3d4e5f60718293a4b5c/hls/master.m3u8')
   })
+  it('recognises signed stream URLs and what they play, whatever the token', async () => {
+    stubLocation('750.earnlumens.org', 'https://750.earnlumens.org')
+    const env = await loadEnv()
+    const id = 'a1b2c3d4e5f60718293a4b5c'
+
+    const signedHls = env.cdnStreamHlsUrl('v2.payload.mac', id)
+    const signedMedia = env.cdnStreamMediaUrl('v1.pay.mac', id)
+    expect(env.isStreamUrl(signedHls)).toBe(true)
+    expect(env.isStreamUrl(signedMedia)).toBe(true)
+    expect(env.isStreamUrl(env.cdnHlsUrl(id))).toBe(false)
+    expect(env.isStreamUrl(env.cdnMediaUrl(id))).toBe(false)
+    expect(env.isStreamUrl(undefined)).toBe(false)
+
+    // A renewed token and the cookie-backed URL are the same content…
+    expect(env.mediaTargetKey(signedHls)).toBe(env.mediaTargetKey(env.cdnStreamHlsUrl('v2.other.mac2', id)))
+    expect(env.mediaTargetKey(signedHls)).toBe(env.mediaTargetKey(env.cdnHlsUrl(id)))
+    expect(env.mediaTargetKey(signedMedia)).toBe(env.mediaTargetKey(env.cdnMediaUrl(id)))
+    // …another rendition or another entry is not
+    expect(env.mediaTargetKey(signedHls)).not.toBe(env.mediaTargetKey(signedMedia))
+    const otherEntry = env.cdnStreamMediaUrl('v1.pay.mac', 'ffffffffffffffffffffffff')
+    expect(env.mediaTargetKey(signedMedia)).not.toBe(env.mediaTargetKey(otherEntry))
+  })
 })

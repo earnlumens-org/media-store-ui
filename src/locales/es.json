@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Reproduciendo por AirPlay",
     "errorLoading": "No se pudo iniciar la reproducción en TV. Inténtalo de nuevo.",
+    "notAvailable": "La reproducción en TV no está disponible para este contenido.",
     "mute": "Silenciar TV",
     "unmute": "Activar sonido en TV"
   }

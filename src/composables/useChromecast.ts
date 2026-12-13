@@ -3,7 +3,7 @@ import { computed, ref } from 'vue'
 import { getCastAppId } from '@/config/env'
 
 import { getRemotePlaybackMode } from './useRemotePlaybackCapability'
-import { useStreamToken } from './useStreamToken'
+import { isStreamTokenDenial, type StreamSession, type StreamUrls, useStreamToken } from './useStreamToken'
 
 const CAST_SENDER_SDK_URL = 'https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1'
 
@@ -147,6 +147,20 @@ export interface CastMediaOptions {
   hlsReady?: boolean
   startTime?: number
   onDisconnectResume?: (lastTime: number) => void
+  /**
+   * Remote playback of this entry ended because its token could not be
+   * renewed. The cast session has been closed; `onDisconnectResume` runs too.
+   */
+  onUnavailable?: () => void
+}
+
+/** Thrown by `startOrManageCast` when the API refuses a token for the entry. */
+export class RemotePlaybackDeniedError extends Error {
+  constructor (cause: unknown) {
+    super('Remote playback is not available for this content')
+    this.name = 'RemotePlaybackDeniedError'
+    this.cause = cause
+  }
 }
 
 /* ── Singleton reactive state ───────────────────────────────────────── */
@@ -172,6 +186,44 @@ let remoteControllerRef: RemotePlayerControllerInstance | null = null
 let lastKnownRemoteTime = 0
 let disconnectCallback: ((lastTime: number) => void) | undefined
 let wasMediaActiveOnCurrentEntry = false
+/** Keeps the token of the entry on the receiver valid, and reloads it when it changes. */
+let streamSession: StreamSession | null = null
+let reloadOnReceiver: ((urls: StreamUrls) => Promise<void>) | null = null
+let recoveringFromRemoteError = false
+/** True while startOrManageCast is loading: it handles its own load failures. */
+let startingCast = false
+
+function endStreamSession () {
+  streamSession?.stop()
+  streamSession = null
+  reloadOnReceiver = null
+  recoveringFromRemoteError = false
+}
+
+/**
+ * The receiver stopped with an error while playing. A rejected token is the
+ * one cause the sender can fix: ask for a new one and load it again, once.
+ */
+async function recoverFromRemoteError () {
+  const session = streamSession
+  const reload = reloadOnReceiver
+  // A load in progress reports its failure to startOrManageCast, which
+  // retries it: the same failure must not be handled twice.
+  if (!session || !reload || recoveringFromRemoteError || startingCast) {
+    return
+  }
+  recoveringFromRemoteError = true
+  try {
+    const urls = await session.renewAfterRejection()
+    if (urls && streamSession === session) {
+      await reload(urls)
+    }
+  } catch (error) {
+    console.warn('[useChromecast] Could not reload after a receiver error:', error)
+  } finally {
+    recoveringFromRemoteError = false
+  }
+}
 
 function getCastWindow (): CastGlobalsWindow | null {
   return typeof window === 'undefined' ? null : (window as CastGlobalsWindow)
@@ -202,6 +254,9 @@ function syncFromRemotePlayer () {
   if (nextState === 'PLAYING' || nextState === 'PAUSED' || nextState === 'BUFFERING') {
     wasMediaActiveOnCurrentEntry = true
   }
+  if (nextState === 'PLAYING' && prevState !== 'PLAYING') {
+    streamSession?.reportPlaying()
+  }
 
   const session = castContextRef?.getCurrentSession()
   const mediaSession = session?.getMediaSession()
@@ -223,6 +278,10 @@ function syncFromRemotePlayer () {
     wasMediaActiveOnCurrentEntry = false
     remoteFinishedSeq.value += 1
   }
+
+  if (prevState !== 'IDLE' && nextState === 'IDLE' && idleReason === 'ERROR') {
+    void recoverFromRemoteError()
+  }
 }
 
 function syncSessionDevice () {
@@ -233,6 +292,8 @@ function syncSessionDevice () {
 function handleSessionEnded () {
   const resumeFn = disconnectCallback
   const resumeAt = lastKnownRemoteTime
+
+  endStreamSession()
 
   disconnectCallback = undefined
   wasMediaActiveOnCurrentEntry = false
@@ -378,10 +439,12 @@ export function resetChromecastStateForTests () {
   lastKnownRemoteTime = 0
   disconnectCallback = undefined
   wasMediaActiveOnCurrentEntry = false
+  startingCast = false
+  endStreamSession()
 }
 
 export function useChromecast () {
-  const { resolveStreamUrls } = useStreamToken()
+  const { createStreamSession } = useStreamToken()
 
   if (getRemotePlaybackMode() === 'chromecast') {
     void ensureCastSdkLoaded()
@@ -416,52 +479,127 @@ export function useChromecast () {
     castState.value = 'CONNECTED'
     syncSessionDevice()
 
-    const stream = await resolveStreamUrls(options.entryId)
-    const useHls = options.mediaType === 'video' && Boolean(options.hlsReady || stream.hlsReady)
+    /** Builds the load request for a set of signed URLs and sends it to the receiver. */
+    async function loadOnReceiver (stream: StreamUrls, startTime: number, autoplay: boolean) {
+      const target = castContextRef?.getCurrentSession()
+      if (!target) {
+        throw new Error('No cast session')
+      }
 
-    const streamUrl = useHls ? stream.hlsUrl : stream.mediaUrl
-    const mimeType = useHls
-      ? 'application/x-mpegurl'
-      : (stream.contentType || (options.mediaType === 'audio' ? 'audio/mpeg' : 'video/mp4'))
+      const useHls = options.mediaType === 'video' && Boolean(options.hlsReady || stream.hlsReady)
 
-    const mediaInfo = new chromeCast.media.MediaInfo(streamUrl, mimeType)
-    mediaInfo.streamType = chromeCast.media.StreamType.BUFFERED
-    mediaInfo.customData = { entryId: options.entryId }
+      const streamUrl = useHls ? stream.hlsUrl : stream.mediaUrl
+      const mimeType = useHls
+        ? 'application/x-mpegurl'
+        : (stream.contentType || (options.mediaType === 'audio' ? 'audio/mpeg' : 'video/mp4'))
 
-    if (useHls) {
-      mediaInfo.hlsSegmentFormat = chromeCast.media.HlsSegmentFormat.TS
-      mediaInfo.hlsVideoSegmentFormat = chromeCast.media.HlsVideoSegmentFormat.MPEG2_TS
+      const mediaInfo = new chromeCast!.media.MediaInfo(streamUrl, mimeType)
+      mediaInfo.streamType = chromeCast!.media.StreamType.BUFFERED
+      mediaInfo.customData = { entryId: options.entryId }
+
+      if (useHls) {
+        mediaInfo.hlsSegmentFormat = chromeCast!.media.HlsSegmentFormat.TS
+        mediaInfo.hlsVideoSegmentFormat = chromeCast!.media.HlsVideoSegmentFormat.MPEG2_TS
+      }
+
+      const images = options.thumbnailUrl
+        ? [new chromeCast!.Image(options.thumbnailUrl)]
+        : []
+
+      if (options.mediaType === 'audio') {
+        const meta = new chromeCast!.media.MusicTrackMediaMetadata()
+        meta.title = options.title
+        meta.artist = options.authorName || ''
+        meta.images = images
+        mediaInfo.metadata = meta
+      } else {
+        const meta = new chromeCast!.media.MovieMediaMetadata()
+        meta.title = options.title
+        meta.subtitle = options.authorName || ''
+        meta.images = images
+        mediaInfo.metadata = meta
+      }
+
+      const loadRequest = new chromeCast!.media.LoadRequest(mediaInfo)
+      loadRequest.autoplay = autoplay
+      loadRequest.currentTime = Math.max(0, startTime)
+
+      await target.loadMedia(loadRequest)
+      return loadRequest.currentTime
     }
 
-    const images = options.thumbnailUrl
-      ? [new chromeCast.Image(options.thumbnailUrl)]
-      : []
-
-    if (options.mediaType === 'audio') {
-      const meta = new chromeCast.media.MusicTrackMediaMetadata()
-      meta.title = options.title
-      meta.artist = options.authorName || ''
-      meta.images = images
-      mediaInfo.metadata = meta
-    } else {
-      const meta = new chromeCast.media.MovieMediaMetadata()
-      meta.title = options.title
-      meta.subtitle = options.authorName || ''
-      meta.images = images
-      mediaInfo.metadata = meta
+    endStreamSession()
+    const tokenSession = createStreamSession({
+      entryId: options.entryId,
+      // Renewed ahead of expiry: move the receiver to the new URL where it is.
+      onRenewed: async urls => {
+        if (streamSession !== tokenSession) {
+          return
+        }
+        try {
+          await loadOnReceiver(urls, lastKnownRemoteTime, !remoteIsPaused.value)
+        } catch (error) {
+          console.warn('[useChromecast] Could not move the receiver to the renewed token:', error)
+        }
+      },
+      onUnavailable: () => {
+        if (streamSession !== tokenSession) {
+          return
+        }
+        endStreamSession()
+        try {
+          options.onUnavailable?.()
+        } finally {
+          castContextRef?.endCurrentSession(true)
+        }
+      },
+    })
+    streamSession = tokenSession
+    reloadOnReceiver = async urls => {
+      await loadOnReceiver(urls, lastKnownRemoteTime, !remoteIsPaused.value)
     }
 
-    const loadRequest = new chromeCast.media.LoadRequest(mediaInfo)
-    loadRequest.autoplay = true
-    loadRequest.currentTime = Math.max(0, options.startTime ?? 0)
+    let stream: StreamUrls
+    try {
+      stream = await tokenSession.start()
+    } catch (error) {
+      if (streamSession === tokenSession) {
+        endStreamSession()
+      }
+      throw isStreamTokenDenial(error) ? new RemotePlaybackDeniedError(error) : error
+    }
 
+    const startTime = Math.max(0, options.startTime ?? 0)
     wasMediaActiveOnCurrentEntry = false
-    await session.loadMedia(loadRequest)
+    startingCast = true
+    try {
+      await loadOnReceiver(stream, startTime, true)
+    } catch (loadError) {
+      // The receiver could not load the URL. Discard the token, ask again and
+      // try once more; a second failure is final.
+      const renewed = await tokenSession.renewAfterRejection()
+      if (!renewed || streamSession !== tokenSession) {
+        if (streamSession === tokenSession) {
+          endStreamSession()
+        }
+        throw loadError
+      }
+      try {
+        await loadOnReceiver(renewed, startTime, true)
+      } catch (retryError) {
+        if (streamSession === tokenSession) {
+          endStreamSession()
+        }
+        throw retryError
+      }
+    } finally {
+      startingCast = false
+    }
 
     castEntryId.value = options.entryId
     disconnectCallback = options.onDisconnectResume
-    lastKnownRemoteTime = loadRequest.currentTime
-    remoteCurrentTime.value = loadRequest.currentTime
+    lastKnownRemoteTime = startTime
+    remoteCurrentTime.value = startTime
     remoteIsPaused.value = false
     syncFromRemotePlayer()
 

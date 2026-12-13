@@ -361,10 +361,10 @@
   import { computed, onBeforeUnmount, ref, watch } from 'vue'
 
   import { useAirPlayAudio } from '@/composables/useAirPlayAudio'
-  import { useChromecast } from '@/composables/useChromecast'
+  import { useAirPlayStreamSource } from '@/composables/useAirPlayStreamSource'
+  import { RemotePlaybackDeniedError, useChromecast } from '@/composables/useChromecast'
   import { useMediaSession } from '@/composables/useMediaSession'
   import { useRemotePlaybackCapability } from '@/composables/useRemotePlaybackCapability'
-  import { useStreamToken } from '@/composables/useStreamToken'
   import { cdnMediaUrl } from '@/config/env'
   import { getProfileBadgeSrc } from '@/lib/profileBadge'
   import { showGlobalNotification } from '@/services/globalNotification'
@@ -396,9 +396,14 @@
   const tenantStore = useTenantStore()
   const audioRef = ref<HTMLAudioElement | null>(null)
   const { isAirPlayCapable, isChromecastCapable } = useRemotePlaybackCapability()
-  const { resolveStreamUrls } = useStreamToken()
   const { isAirPlayAvailable, isAirPlayActive, openAirPlayPicker } = useAirPlayAudio(audioRef, {
     enabled: isAirPlayCapable,
+  })
+  // Signed, cookie-free source for AirPlay; keeps the position when it changes.
+  const airPlaySource = useAirPlayStreamSource({
+    pickUrl: urls => urls.mediaUrl,
+    mediaElement: audioRef,
+    isRemoteActive: () => isAirPlayActive.value,
   })
   const {
     isCastAvailable,
@@ -415,7 +420,7 @@
     seekTo: castSeekTo,
     stopCasting,
   } = useChromecast()
-  const airPlayStreamUrl = ref<string | null>(null)
+  const airPlayStreamUrl = airPlaySource.streamUrl
   const airPlayUrlReady = ref(!isAirPlayCapable.value)
   const isPlaying = ref(false)
   const isCastingThisEntry = computed(() =>
@@ -433,17 +438,14 @@
   watch(
     () => [props.entry?.id, props.entry?.locked] as const,
     async ([id, locked]) => {
-      airPlayStreamUrl.value = null
+      airPlaySource.close()
       if (!isAirPlayCapable.value || !id || locked) {
         airPlayUrlReady.value = true
         return
       }
       airPlayUrlReady.value = false
       try {
-        const stream = await resolveStreamUrls(id)
-        if (props.entry?.id === id) {
-          airPlayStreamUrl.value = stream.mediaUrl
-        }
+        await airPlaySource.open(id)
       } catch {
         // Graceful fallback to local cookie-backed URL
       } finally {
@@ -515,10 +517,11 @@
             currentTime.value = lastTime
           }
         },
+        onUnavailable: () => showGlobalNotification('Cast.notAvailable'),
       })
     } catch (err) {
       console.error('[AudioPlayerContent] Failed to start Chromecast audio:', err)
-      showGlobalNotification('Cast.errorLoading')
+      showGlobalNotification(err instanceof RemotePlaybackDeniedError ? 'Cast.notAvailable' : 'Cast.errorLoading')
     }
   }
 
@@ -684,6 +687,7 @@
 
   // Audio element event handlers
   function onTimeUpdate () {
+    airPlaySource.onPlaybackProgress()
     if (!audioRef.value || isSeeking.value) return
     currentTime.value = audioRef.value.currentTime
   }
@@ -706,7 +710,10 @@
     isPlaying.value = false
   }
 
-  function onAudioError (e: Event) {
+  async function onAudioError (e: Event) {
+    // A signed source that fails is retried once with a fresh token, then
+    // replaced by the cookie-backed URL.
+    if (await airPlaySource.onPlaybackError()) return
     console.error('[AudioPlayer] Playback error:', e)
     isPlaying.value = false
   }
@@ -731,6 +738,7 @@
 
   // Cleanup audio on unmount
   onBeforeUnmount(() => {
+    airPlaySource.close()
     const audio = audioRef.value
     if (audio) {
       audio.pause()

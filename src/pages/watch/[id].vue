@@ -245,6 +245,8 @@
               @cast-toggle-mute="castToggleMute"
               @cast-toggle-play="castTogglePlayPause"
               @cast-volume="castSetVolume"
+              @stream-rejected="airPlaySource.onPlaybackError"
+              @timeupdate="airPlaySource.onPlaybackProgress"
             />
 
             <!-- Video Metadata -->
@@ -460,7 +462,7 @@
 <script setup lang="ts">
   import type { PublicEntryModel } from '@/api/types/entry.types'
 
-  import { computed, defineAsyncComponent, onMounted, ref, watch } from 'vue'
+  import { computed, defineAsyncComponent, onBeforeUnmount, onMounted, ref, watch } from 'vue'
   import { useRoute, useRouter } from 'vue-router'
 
   import { api } from '@/api/api'
@@ -474,10 +476,10 @@
   import ReportDialog from '@/components/report/ReportDialog.vue'
   import ResellerButton from '@/components/reseller/ResellerButton.vue'
   import TipDialog from '@/components/checkout/TipDialog.vue'
-  import { useChromecast } from '@/composables/useChromecast'
+  import { useAirPlayStreamSource } from '@/composables/useAirPlayStreamSource'
+  import { RemotePlaybackDeniedError, useChromecast } from '@/composables/useChromecast'
   import { useMediaSession } from '@/composables/useMediaSession'
   import { useRemotePlaybackCapability } from '@/composables/useRemotePlaybackCapability'
-  import { useStreamToken } from '@/composables/useStreamToken'
   import { cdnHlsUrl, cdnMediaUrl } from '@/config/env'
   import { getCreatorRoleI18nKey, getProfileBadgeSrc } from '@/lib/profileBadge'
   import { showGlobalNotification } from '@/services/globalNotification'
@@ -496,7 +498,6 @@
   const authStore = useAuthStore()
   const tenantStore = useTenantStore()
   const { isAirPlayCapable, isChromecastCapable } = useRemotePlaybackCapability()
-  const { resolveStreamUrls } = useStreamToken()
   const {
     isCastAvailable,
     isCasting,
@@ -516,7 +517,14 @@
     stopCasting,
   } = useChromecast()
   const playerRef = ref<InstanceType<typeof ShakaVideoPlayer> | null>(null)
-  const airPlayStreamUrl = ref<string | null>(null)
+  // Signed, cookie-free source for AirPlay. The player restores the position
+  // itself when it changes (renewed token, or fallback to the cookie URL).
+  let airPlayPrefersHls = false
+  const airPlaySource = useAirPlayStreamSource({
+    pickUrl: urls => (urls.hlsReady || airPlayPrefersHls) ? urls.hlsUrl : urls.mediaUrl,
+    isRemoteActive: () => playerRef.value?.isRemotePlaybackActive() ?? false,
+  })
+  const airPlayStreamUrl = airPlaySource.streamUrl
   const isCastingThisEntry = computed(() =>
     isChromecastCapable.value && isCasting.value && Boolean(entry.value) && castEntryId.value === entry.value?.id,
   )
@@ -666,10 +674,11 @@
             playerRef.value?.seekTo(lastTime)
           }
         },
+        onUnavailable: () => showGlobalNotification('Cast.notAvailable'),
       })
     } catch (err) {
       console.error('[WatchPage] Failed to start Chromecast session:', err)
-      showGlobalNotification('Cast.errorLoading')
+      showGlobalNotification(err instanceof RemotePlaybackDeniedError ? 'Cast.notAvailable' : 'Cast.errorLoading')
     }
   }
 
@@ -691,7 +700,7 @@
     blocked.value = false
     blockedDisputeId.value = null
     errorMessage.value = ''
-    airPlayStreamUrl.value = null
+    airPlaySource.close()
 
     try {
       const data = await api.entries.getById(entryId.value)
@@ -726,10 +735,8 @@
 
       if (isAirPlayCapable.value) {
         try {
-          const stream = await resolveStreamUrls(data.id)
-          airPlayStreamUrl.value = (stream.hlsReady || data.hlsReady)
-            ? stream.hlsUrl
-            : stream.mediaUrl
+          airPlayPrefersHls = Boolean(data.hlsReady)
+          await airPlaySource.open(data.id)
         } catch (tokenErr: unknown) {
           const tokenStatus = tokenErr && typeof tokenErr === 'object' && 'status' in tokenErr
             ? (tokenErr as { status: number }).status
@@ -837,6 +844,10 @@
   // Initial load
   onMounted(() => {
     fetchEntry()
+  })
+
+  onBeforeUnmount(() => {
+    airPlaySource.close()
   })
 </script>
 

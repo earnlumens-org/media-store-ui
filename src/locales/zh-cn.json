@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "正在通过 AirPlay 播放",
     "errorLoading": "无法开始远程播放，请重试。",
+    "notAvailable": "此内容无法远程播放。",
     "mute": "电视静音",
     "unmute": "取消电视静音"
   }

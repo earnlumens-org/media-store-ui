@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Memutar melalui AirPlay",
     "errorLoading": "Tidak dapat memulai pemutaran jarak jauh. Silakan coba lagi.",
+    "notAvailable": "Pemutaran jarak jauh tidak tersedia untuk konten ini.",
     "mute": "Bisukan TV",
     "unmute": "Bunyikan TV"
   }

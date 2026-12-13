@@ -200,6 +200,8 @@
 <script setup lang="ts">
   import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
+  import { isStreamUrl, mediaTargetKey } from '@/config/env'
+
   import 'shaka-player/dist/controls.css'
 
   interface Props {
@@ -261,6 +263,12 @@
     ended: []
     timeupdate: [currentTime: number, duration: number]
     error: [message: string]
+    /**
+     * Playback of a token-signed source failed for good. The parent must
+     * change `src` — to a fresh token or to the cookie-backed URL — and the
+     * player then resumes at the same position.
+     */
+    'stream-rejected': []
     'cast-click': []
     'cast-toggle-play': []
     'cast-seek': [seconds: number]
@@ -554,6 +562,7 @@
         }
       }
     } catch (error: unknown) {
+      if (handOverStreamFailure(error)) return
       const message = error instanceof Error ? error.message : 'Failed to initialize video player'
       playerError.value = message
       errorDetail.value = formatErrorDetail(error)
@@ -562,6 +571,20 @@
     } finally {
       initializing = false
     }
+  }
+
+  /**
+   * A token-signed source that fails for good is the parent's to fix: its
+   * token may have been rejected, and the parent can renew it or change to
+   * the cookie-backed URL. Either way `src` changes and the watcher below
+   * reloads at the same position, so no error overlay is shown here.
+   */
+  function handOverStreamFailure (error: unknown): boolean {
+    if (!isStreamUrl(props.src)) return false
+    console.warn('[ShakaVideoPlayer] Signed source failed, asking the page for another:', formatErrorDetail(error))
+    isBuffering.value = true
+    emit('stream-rejected')
+    return true
   }
 
   /** Handle Shaka error events */
@@ -573,6 +596,7 @@
       console.warn('[ShakaVideoPlayer] Recoverable network error, auto-retrying:', detail)
       return
     }
+    if (handOverStreamFailure(detail)) return
     const code = detail?.code ?? 'UNKNOWN'
     const message = `Playback error (code: ${code})`
     playerError.value = message
@@ -681,6 +705,11 @@
     pause: () => videoRef.value?.pause(),
     /** Resume playback */
     play: () => videoRef.value?.play(),
+    /** True while the video is playing on a remote receiver (AirPlay) */
+    isRemotePlaybackActive: () => {
+      const video = videoRef.value as (HTMLVideoElement & { webkitCurrentPlaybackTargetIsWireless?: boolean }) | undefined
+      return Boolean(video?.webkitCurrentPlaybackTargetIsWireless) || video?.remote?.state === 'connected'
+    },
   })
 
   // Watch for src / crossorigin / AirPlay control changes
@@ -688,24 +717,32 @@
     [() => props.src, () => props.crossorigin, () => props.enableAirPlay],
     async ([newSrc, newCross, newAirPlay], [oldSrc, oldCross, oldAirPlay]) => {
       if (!newSrc) return
+      // The same content under another authorization (a renewed token, or the
+      // cookie-backed URL instead of the signed one): keep the position.
+      const sameContent = mediaTargetKey(newSrc) === mediaTargetKey(oldSrc)
       if (newCross !== oldCross || newAirPlay !== oldAirPlay) {
-        await initPlayer(newSrc === oldSrc ? lastPlaybackTime : 0)
+        await initPlayer(sameContent ? lastPlaybackTime : 0)
         return
       }
       if (newSrc !== oldSrc) {
-        lastPlaybackTime = 0
+        const resumeAt = sameContent ? lastPlaybackTime : 0
+        const wasPlaying = sameContent && !!videoRef.value && !videoRef.value.paused
+        lastPlaybackTime = resumeAt
         recoveryAttempts = 0
         clearRecoveryTimer()
         if (player) {
           try {
             playerError.value = null
-            await player.load(newSrc)
+            await player.load(newSrc, resumeAt > 0.25 ? resumeAt : undefined)
+            if (wasPlaying && !props.isCasting) {
+              await videoRef.value?.play().catch(() => {})
+            }
           } catch {
             // If load fails, try full re-init
-            await initPlayer()
+            await initPlayer(resumeAt)
           }
         } else {
-          await initPlayer()
+          await initPlayer(resumeAt)
         }
       }
     },
