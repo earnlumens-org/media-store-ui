@@ -309,6 +309,24 @@ export function cdnStreamHlsUrl (token: string, entryId: string): string {
   return `${getCdnBaseUrl()}/stream/${encodeURIComponent(token)}/media/${entryId}/hls/master.m3u8`
 }
 
+const STREAM_TOKEN_SEGMENT = /\/stream\/[^/?#]+\/media\//
+
+/** True for a token-authenticated CDN URL built by {@link cdnStreamMediaUrl} or {@link cdnStreamHlsUrl}. */
+export function isStreamUrl (url: string | null | undefined): boolean {
+  return typeof url === 'string' && STREAM_TOKEN_SEGMENT.test(url)
+}
+
+/**
+ * What a CDN media URL plays, whichever way it is authorized: the signed
+ * `/stream/<token>/media/<id>…` and the cookie-backed `/media/<id>…` of the
+ * same entry and rendition give the same key. Two URLs with the same key are
+ * the same content, so a player can change from one to the other and keep
+ * its position.
+ */
+export function mediaTargetKey (url: string | null | undefined): string {
+  return typeof url === 'string' ? url.replace(STREAM_TOKEN_SEGMENT, '/media/') : ''
+}
+
 /**
  * Returns the detected environment name (useful for debugging).
  */

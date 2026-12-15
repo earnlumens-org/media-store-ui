@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Wiedergabe über AirPlay",
     "errorLoading": "Remote-Wiedergabe konnte nicht gestartet werden. Bitte erneut versuchen.",
+    "notAvailable": "Die Remote-Wiedergabe ist für diesen Inhalt nicht verfügbar.",
     "mute": "TV stummschalten",
     "unmute": "TV-Ton aktivieren"
   }

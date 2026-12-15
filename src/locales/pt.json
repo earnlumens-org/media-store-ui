@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Reproduzindo via AirPlay",
     "errorLoading": "Não foi possível iniciar a reprodução remota. Tente novamente.",
+    "notAvailable": "A reprodução remota não está disponível para este conteúdo.",
     "mute": "Silenciar TV",
     "unmute": "Ativar som da TV"
   }

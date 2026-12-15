@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Afspelen via AirPlay",
     "errorLoading": "Kan afspelen op afstand niet starten. Probeer het opnieuw.",
+    "notAvailable": "Afspelen op afstand is niet beschikbaar voor deze content.",
     "mute": "Tv dempen",
     "unmute": "Geluid tv aan"
   }

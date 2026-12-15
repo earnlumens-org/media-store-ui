@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Reproduint per AirPlay",
     "errorLoading": "No s'ha pogut iniciar la reproducció remota. Torna-ho a provar.",
+    "notAvailable": "La reproducció remota no està disponible per a aquest contingut.",
     "mute": "Silencia el televisor",
     "unmute": "Activa el so del televisor"
   }

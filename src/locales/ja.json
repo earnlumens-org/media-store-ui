@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "AirPlay で再生中",
     "errorLoading": "リモート再生を開始できませんでした。もう一度お試しください。",
+    "notAvailable": "このコンテンツはリモート再生できません。",
     "mute": "テレビをミュート",
     "unmute": "テレビのミュートを解除"
   }

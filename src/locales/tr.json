@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "AirPlay ile oynatılıyor",
     "errorLoading": "Uzaktan oynatma başlatılamadı. Lütfen tekrar deneyin.",
+    "notAvailable": "Bu içerik için uzaktan oynatma kullanılamıyor.",
     "mute": "TV sesini kapat",
     "unmute": "TV sesini aç"
   }

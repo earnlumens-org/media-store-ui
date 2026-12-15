@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Lecture via AirPlay",
     "errorLoading": "Impossible de démarrer la lecture à distance. Veuillez réessayer.",
+    "notAvailable": "La lecture à distance n'est pas disponible pour ce contenu.",
     "mute": "Couper le son TV",
     "unmute": "Rétablir le son TV"
   }

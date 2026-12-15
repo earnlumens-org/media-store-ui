@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Odtwarzanie przez AirPlay",
     "errorLoading": "Nie udało się uruchomić zdalnego odtwarzania. Spróbuj ponownie.",
+    "notAvailable": "Zdalne odtwarzanie nie jest dostępne dla tej treści.",
     "mute": "Wycisz telewizor",
     "unmute": "Włącz dźwięk telewizora"
   }

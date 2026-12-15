@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "AirPlay로 재생 중",
     "errorLoading": "원격 재생을 시작할 수 없습니다. 다시 시도해 주세요.",
+    "notAvailable": "이 콘텐츠는 원격 재생을 사용할 수 없습니다.",
     "mute": "TV 음소거",
     "unmute": "TV 음소거 해제"
   }

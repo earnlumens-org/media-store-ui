@@ -1254,6 +1254,7 @@
     "airplay": "AirPlay",
     "airplayActive": "Đang phát qua AirPlay",
     "errorLoading": "Không thể bắt đầu phát từ xa. Vui lòng thử lại.",
+    "notAvailable": "Không thể phát từ xa nội dung này.",
     "mute": "Tắt tiếng TV",
     "unmute": "Bật tiếng TV"
   }
