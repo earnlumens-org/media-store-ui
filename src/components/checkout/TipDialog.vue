@@ -24,6 +24,7 @@
   import { VBottomSheet, VDialog } from 'vuetify/components'
 
   import { api } from '@/api/api'
+  import { waitForOrderConfirmation } from '@/lib/orderConfirmation'
   import { accountExists } from '@/services/stellar'
 
   import { useAppStore } from '@/stores/app'
@@ -201,7 +202,11 @@
     error.value = null
   }
 
-  onBeforeUnmount(stopCountdown)
+  let isMounted = true
+  onBeforeUnmount(() => {
+    isMounted = false
+    stopCountdown()
+  })
 
   // Tipping requires a session (prepareTip returns 401 otherwise), so an
   // anonymous open is redirected to the login popup and the tip dialog never
@@ -318,7 +323,7 @@
           countdownSeconds.value = null
           isConfirming.value = true
         }
-        result = await waitForOrderConfirmation(result.orderId)
+        result = await waitForOrderConfirmation(result.orderId, () => isMounted && dialogOpen.value && isLatest())
       }
 
       // 5. Success — tips unlock nothing; show positive feedback
@@ -355,30 +360,6 @@
         isConfirming.value = false
       }
     }
-  }
-
-  /**
-   * Polls the buyer's order after an async submit until a final verdict.
-   * COMPLETED resolves; FAILED/EXPIRED rejects. Transient errors are tolerated.
-   */
-  async function waitForOrderConfirmation (orderId: string) {
-    const POLL_INTERVAL_MS = 2000
-    const MAX_ATTEMPTS = 45 // ~90 s
-    for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
-      await new Promise(resolve => setTimeout(resolve, POLL_INTERVAL_MS))
-      try {
-        const order = await api.payment.getOrder(orderId)
-        if (order.status === 'COMPLETED') return order
-        if (order.status === 'FAILED' || order.status === 'EXPIRED') {
-          throw new Error('PAYMENT_NOT_CONFIRMED')
-        }
-      } catch (error_) {
-        if (error_ instanceof Error && error_.message === 'PAYMENT_NOT_CONFIRMED') {
-          throw error_
-        }
-      }
-    }
-    throw new Error('PAYMENT_CONFIRMATION_TIMEOUT')
   }
 
   function closeDialog () {

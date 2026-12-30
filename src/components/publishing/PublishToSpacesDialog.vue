@@ -22,6 +22,7 @@
 
   import { api } from '@/api/api'
   import type { PublishingEntityType, QueueItemStatusDto, SpaceQueuePreviewDto } from '@/api/modules/publishing.api'
+  import { waitForOrderConfirmation } from '@/lib/orderConfirmation'
   import { accountExists } from '@/services/stellar'
 
   import { useAppStore } from '@/stores/app'
@@ -125,7 +126,9 @@
       if (refresher) { clearInterval(refresher); refresher = null }
     }
   })
+  let isMounted = true
   onBeforeUnmount(() => {
+    isMounted = false
     if (clock) clearInterval(clock)
     if (refresher) clearInterval(refresher)
   })
@@ -167,6 +170,7 @@
       SPACE_NOT_FOUND: 'Publishing.errors.generic',
       SPLIT_WALLET_NOT_ACTIVE: 'Preview.contentWalletInactive',
       WALLET_NOT_ACTIVATED: 'Preview.walletNotActivated',
+      PAYMENT_IN_PROGRESS: 'Preview.paymentInProgress',
       PAYMENT_NOT_CONFIRMED: 'Preview.paymentFailed',
       PAYMENT_CONFIRMATION_TIMEOUT: 'Preview.paymentConfirmTimeout',
     }
@@ -240,7 +244,7 @@
       })
       let result = await api.payment.submit(prepared.orderId, signResult.signedTxXdr)
       if (result.status === 'PROCESSING') {
-        result = await waitForOrderConfirmation(result.orderId)
+        result = await waitForOrderConfirmation(result.orderId, () => isMounted && dialogOpen.value)
       }
       return true
     } catch (error_) {
@@ -249,24 +253,6 @@
     } finally {
       paying.value = false
     }
-  }
-
-  async function waitForOrderConfirmation (orderId: string) {
-    const POLL_INTERVAL_MS = 2000
-    const MAX_ATTEMPTS = 45
-    for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
-      await new Promise(resolve => setTimeout(resolve, POLL_INTERVAL_MS))
-      try {
-        const order = await api.payment.getOrder(orderId)
-        if (order.status === 'COMPLETED') return order
-        if (order.status === 'FAILED' || order.status === 'EXPIRED') {
-          throw new Error('PAYMENT_NOT_CONFIRMED')
-        }
-      } catch (error_) {
-        if (error_ instanceof Error && error_.message === 'PAYMENT_NOT_CONFIRMED') throw error_
-      }
-    }
-    throw new Error('PAYMENT_CONFIRMATION_TIMEOUT')
   }
 
   // Priority fee boost
