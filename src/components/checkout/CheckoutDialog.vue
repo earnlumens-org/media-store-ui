@@ -25,6 +25,7 @@
 
   import { api } from '@/api/api'
   import xIcon from '@/assets/twitterx.svg?raw'
+  import { waitForOrderConfirmation } from '@/lib/orderConfirmation'
   import { beginCriticalSection } from '@/services/criticalSection'
   import { accountExists } from '@/services/stellar'
 
@@ -349,34 +350,6 @@
       }
       releaseCritical()
     }
-  }
-
-  /**
-   * Polls the buyer's order after an async submit until the backend reaches a
-   * final verdict. COMPLETED resolves; FAILED/EXPIRED rejects. Transient
-   * polling errors are tolerated — the backend's reconciliation watchdog is
-   * the ultimate source of truth, so a timeout here is not a final "no".
-   */
-  async function waitForOrderConfirmation (orderId: string) {
-    const POLL_INTERVAL_MS = 2000
-    const MAX_ATTEMPTS = 45 // ~90 s — covers the backend's worst-case on-chain polling
-    for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
-      await new Promise(resolve => setTimeout(resolve, POLL_INTERVAL_MS))
-      try {
-        const order = await api.payment.getOrder(orderId)
-        if (order.status === 'COMPLETED') return order
-        if (order.status === 'FAILED' || order.status === 'EXPIRED') {
-          throw new Error('PAYMENT_NOT_CONFIRMED')
-        }
-        // PROCESSING — keep polling
-      } catch (error_) {
-        if (error_ instanceof Error && error_.message === 'PAYMENT_NOT_CONFIRMED') {
-          throw error_
-        }
-        // Transient network/API error — keep polling
-      }
-    }
-    throw new Error('PAYMENT_CONFIRMATION_TIMEOUT')
   }
 
   // Close dialog
