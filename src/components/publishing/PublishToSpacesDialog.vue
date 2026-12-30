@@ -170,6 +170,7 @@
       SPACE_NOT_FOUND: 'Publishing.errors.generic',
       SPLIT_WALLET_NOT_ACTIVE: 'Preview.contentWalletInactive',
       WALLET_NOT_ACTIVATED: 'Preview.walletNotActivated',
+      PAYMENT_IN_PROGRESS: 'Preview.paymentInProgress',
       PAYMENT_NOT_CONFIRMED: 'Preview.paymentFailed',
       PAYMENT_CONFIRMATION_TIMEOUT: 'Preview.paymentConfirmTimeout',
     }
